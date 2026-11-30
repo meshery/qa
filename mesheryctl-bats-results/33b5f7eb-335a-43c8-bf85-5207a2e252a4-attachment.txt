@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52561
+  Page: 1
+  DESIGN ID                             OWNER     NAME             CREATED     UPDATED
+  00f28ecf-33cc-428b-be2a-4f9f9ee55d64  2416a2a6  Untitled Design  11-30-2026  11-30-2026
+  214493ee-9ec1-4c2d-af93-0c6192c93b4b  dea82811  nginx            11-30-2026  11-30-2026
+  9806e450-b60f-4b9c-abda-6b3cdafceea3  dea82811  nginx            11-30-2026  11-30-2026
+  e260bd4b-1c38-4d3c-9f9f-7259c2d07d53  dea82811  nginx            11-29-2026  11-29-2026
+  0b247194-0bb3-44ae-ac5d-d4c70263eff9  dea82811  nginx            11-29-2026  11-29-2026
+  a4af96c3-7dd6-427b-8b29-cfef2be89bb0  dea82811  nginx            11-29-2026  11-29-2026
+  2a44d4a6-b2e7-4407-888f-286fe1f174d1  dea82811  nginx            11-29-2026  11-29-2026
+  b22a2e46-1e35-4f9c-a94d-2f3287ed0f52  de7f1b67  Untitled Design  11-29-2026  11-29-2026
+  f6ce20bd-fb3d-447e-851e-79c72c78cc8d  de7f1b67  Untitled Design  11-29-2026  11-29-2026
+  19606915-60fe-495a-bd1d-91bc970812c5  de7f1b67  Untitled Design  11-29-2026  11-29-2026
+--
+
+Last output:
+Total number of designs: 52561
+Page: 1
+DESIGN ID                             OWNER     NAME             CREATED     UPDATED
+00f28ecf-33cc-428b-be2a-4f9f9ee55d64  2416a2a6  Untitled Design  11-30-2026  11-30-2026
+214493ee-9ec1-4c2d-af93-0c6192c93b4b  dea82811  nginx            11-30-2026  11-30-2026
+9806e450-b60f-4b9c-abda-6b3cdafceea3  dea82811  nginx            11-30-2026  11-30-2026
+e260bd4b-1c38-4d3c-9f9f-7259c2d07d53  dea82811  nginx            11-29-2026  11-29-2026
+0b247194-0bb3-44ae-ac5d-d4c70263eff9  dea82811  nginx            11-29-2026  11-29-2026
+a4af96c3-7dd6-427b-8b29-cfef2be89bb0  dea82811  nginx            11-29-2026  11-29-2026
+2a44d4a6-b2e7-4407-888f-286fe1f174d1  dea82811  nginx            11-29-2026  11-29-2026
+b22a2e46-1e35-4f9c-a94d-2f3287ed0f52  de7f1b67  Untitled Design  11-29-2026  11-29-2026
+f6ce20bd-fb3d-447e-851e-79c72c78cc8d  de7f1b67  Untitled Design  11-29-2026  11-29-2026
+19606915-60fe-495a-bd1d-91bc970812c5  de7f1b67  Untitled Design  11-29-2026  11-29-2026
