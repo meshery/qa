@@ -1,0 +1,38 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (14 lines):
+  Total number of designs: 52602
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                        CREATED     UPDATED
+  38d11e24-a962-44a9-b0cc-2937f9a942b5  62354d95  Designnnn                                   11-30-2026  11-30-2026
+  7eb2273e-31a7-4ebf-b9d5-b9105876ebec  62354d95  Design_1                                    11-30-2026  11-30-2026
+  dd585eb5-5576-4f63-9012-2a4daa4317c3  e23a9e3d  Stateless NGINX Web App with ConfigMap and  11-30-2026  11-30-2026
+                                                  Ingress
+  32634c8b-8e98-4d81-b8d1-878e795a735d  dea82811  nginx                                       11-30-2026  11-30-2026
+  7808da23-4c19-4a45-9af4-61a1631e3568  dea82811  nginx                                       11-30-2026  11-30-2026
+  dee5d935-b8ae-473a-ab45-99c8650b31ce  00782cc5  adaptive-load-balancer-demo                 10-27-2026  11-30-2026
+  036f8151-add7-4305-8964-275273f52d08  dea82811  nginx                                       11-30-2026  11-30-2026
+  723a8dda-b540-4763-bde9-67a723edff67  dea82811  nginx                                       11-30-2026  11-30-2026
+  68afd214-1437-4186-b594-4307482b1ff2  dea82811  nginx                                       11-30-2026  11-30-2026
+  3af54f21-2282-4417-ab50-2bd11d92d343  dea82811  nginx                                       11-30-2026  11-30-2026
+--
+
+Last output:
+Total number of designs: 52602
+Page: 1
+DESIGN ID                             OWNER     NAME                                        CREATED     UPDATED
+38d11e24-a962-44a9-b0cc-2937f9a942b5  62354d95  Designnnn                                   11-30-2026  11-30-2026
+7eb2273e-31a7-4ebf-b9d5-b9105876ebec  62354d95  Design_1                                    11-30-2026  11-30-2026
+dd585eb5-5576-4f63-9012-2a4daa4317c3  e23a9e3d  Stateless NGINX Web App with ConfigMap and  11-30-2026  11-30-2026
+                                                Ingress
+32634c8b-8e98-4d81-b8d1-878e795a735d  dea82811  nginx                                       11-30-2026  11-30-2026
+7808da23-4c19-4a45-9af4-61a1631e3568  dea82811  nginx                                       11-30-2026  11-30-2026
+dee5d935-b8ae-473a-ab45-99c8650b31ce  00782cc5  adaptive-load-balancer-demo                 10-27-2026  11-30-2026
+036f8151-add7-4305-8964-275273f52d08  dea82811  nginx                                       11-30-2026  11-30-2026
+723a8dda-b540-4763-bde9-67a723edff67  dea82811  nginx                                       11-30-2026  11-30-2026
+68afd214-1437-4186-b594-4307482b1ff2  dea82811  nginx                                       11-30-2026  11-30-2026
+3af54f21-2282-4417-ab50-2bd11d92d343  dea82811  nginx                                       11-30-2026  11-30-2026
