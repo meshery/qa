@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52620
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                     CREATED     UPDATED
+  87de98f6-e877-43d2-b5a0-37b60d5fcfe8  dea82811  nginx                                    12-01-2026  12-01-2026
+  95adbf06-d99f-40b8-bef9-7a8105552bed  dea82811  nginx                                    12-01-2026  12-01-2026
+  7693789e-e11c-4917-a708-cad8a6a8c436  afd3e741  storefront-playground-demo               12-01-2026  12-01-2026
+  ef79ddae-5e27-4800-b620-e4e34fcb76da  afd3e741  storefront-playground-demo               12-01-2026  12-01-2026
+  d2bb6ac6-47d1-46ff-9c48-28bad70c4f70  10e3cf19  Untitled Design                          12-01-2026  12-01-2026
+  0673ab58-a23b-440c-9641-04a018659ddc  afd3e741  storefront-playground-demo               12-01-2026  12-01-2026
+  c246392c-e455-4842-b045-4061dc1506bc  afd3e741  Untitled Design                          12-01-2026  12-01-2026
+  c8b55ca2-3f4c-4252-b590-6cceb6e054d3  86590773  WordPress on Kubernetes with MySQL-copy  12-01-2026  12-01-2026
+  4b3a5198-089d-438b-aec2-306ece0a8cef  36ad01ba  nginx-deployment                         11-28-2026  12-01-2026
+  a3be228c-f7fe-4b12-9aa7-9fa00e14bc1a  27e39478  AWS Architecture Starter Template        12-01-2026  12-01-2026
+--
+
+Last output:
+Total number of designs: 52620
+Page: 1
+DESIGN ID                             OWNER     NAME                                     CREATED     UPDATED
+87de98f6-e877-43d2-b5a0-37b60d5fcfe8  dea82811  nginx                                    12-01-2026  12-01-2026
+95adbf06-d99f-40b8-bef9-7a8105552bed  dea82811  nginx                                    12-01-2026  12-01-2026
+7693789e-e11c-4917-a708-cad8a6a8c436  afd3e741  storefront-playground-demo               12-01-2026  12-01-2026
+ef79ddae-5e27-4800-b620-e4e34fcb76da  afd3e741  storefront-playground-demo               12-01-2026  12-01-2026
+d2bb6ac6-47d1-46ff-9c48-28bad70c4f70  10e3cf19  Untitled Design                          12-01-2026  12-01-2026
+0673ab58-a23b-440c-9641-04a018659ddc  afd3e741  storefront-playground-demo               12-01-2026  12-01-2026
+c246392c-e455-4842-b045-4061dc1506bc  afd3e741  Untitled Design                          12-01-2026  12-01-2026
+c8b55ca2-3f4c-4252-b590-6cceb6e054d3  86590773  WordPress on Kubernetes with MySQL-copy  12-01-2026  12-01-2026
+4b3a5198-089d-438b-aec2-306ece0a8cef  36ad01ba  nginx-deployment                         11-28-2026  12-01-2026
+a3be228c-f7fe-4b12-9aa7-9fa00e14bc1a  27e39478  AWS Architecture Starter Template        12-01-2026  12-01-2026
