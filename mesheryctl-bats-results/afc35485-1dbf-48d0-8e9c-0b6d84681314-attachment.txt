@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52668
+  Page: 1
+  DESIGN ID                             OWNER     NAME                               CREATED     UPDATED
+  3daafbbf-274a-446e-9fba-25e296921db0  9b9a3738  nginx-web-app                      12-02-2026  12-02-2026
+  4e948271-c3f4-4fbf-adcf-87fe28ed2656  9b9a3738  Untitled Design                    12-02-2026  12-02-2026
+  f3c0136b-2aa7-47bf-b6e1-b089c34a14b9  dea82811  nginx                              12-02-2026  12-02-2026
+  9cfadcd2-1840-4700-b04e-2f3ef449ec51  dea82811  nginx                              12-02-2026  12-02-2026
+  f6183240-b7c0-474a-bd5a-ed2862af17ae  08b79e07  Meshery harderened control plane   12-02-2026  12-02-2026
+  123a4b75-7cf9-4063-9c1b-16772db2eb47  dea82811  nginx                              12-02-2026  12-02-2026
+  4e4e9157-930e-4a43-bf84-91860a926320  dea82811  nginx                              12-02-2026  12-02-2026
+  f10d6db4-144a-45cf-bee0-1ba716bd6eaa  2c90e9a9  FinSync Cloud Native Architecture  12-02-2026  12-02-2026
+  481a83b5-509d-43b1-bbbc-a0dc435133c6  e915fe11  PR 24778                           12-02-2026  12-02-2026
+  61ca6bbd-07b5-43ba-acb0-6c7174f2a396  2c90e9a9  Finsync Cloud Native Architecture  12-02-2026  12-02-2026
+--
+
+Last output:
+Total number of designs: 52668
+Page: 1
+DESIGN ID                             OWNER     NAME                               CREATED     UPDATED
+3daafbbf-274a-446e-9fba-25e296921db0  9b9a3738  nginx-web-app                      12-02-2026  12-02-2026
+4e948271-c3f4-4fbf-adcf-87fe28ed2656  9b9a3738  Untitled Design                    12-02-2026  12-02-2026
+f3c0136b-2aa7-47bf-b6e1-b089c34a14b9  dea82811  nginx                              12-02-2026  12-02-2026
+9cfadcd2-1840-4700-b04e-2f3ef449ec51  dea82811  nginx                              12-02-2026  12-02-2026
+f6183240-b7c0-474a-bd5a-ed2862af17ae  08b79e07  Meshery harderened control plane   12-02-2026  12-02-2026
+123a4b75-7cf9-4063-9c1b-16772db2eb47  dea82811  nginx                              12-02-2026  12-02-2026
+4e4e9157-930e-4a43-bf84-91860a926320  dea82811  nginx                              12-02-2026  12-02-2026
+f10d6db4-144a-45cf-bee0-1ba716bd6eaa  2c90e9a9  FinSync Cloud Native Architecture  12-02-2026  12-02-2026
+481a83b5-509d-43b1-bbbc-a0dc435133c6  e915fe11  PR 24778                           12-02-2026  12-02-2026
+61ca6bbd-07b5-43ba-acb0-6c7174f2a396  2c90e9a9  Finsync Cloud Native Architecture  12-02-2026  12-02-2026
