@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52658
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                 CREATED     UPDATED
+  49a09238-82c4-4649-9a30-af14684375de  2c90e9a9  Finsync Cloud Native Infrastructure  12-02-2026  12-02-2026
+  a94364a6-6f9e-4ef1-bdde-75d7b0a4cf94  dea82811  nginx                                12-02-2026  12-02-2026
+  b3a6c61f-a6c3-4c53-b3c4-2af4df465b62  dea82811  nginx                                12-02-2026  12-02-2026
+  45554ebb-e225-4215-86d8-acbbbd2645e4  dea82811  nginx                                12-02-2026  12-02-2026
+  15c137de-99e9-4b7b-b912-dee8f5d60694  dea82811  nginx                                12-02-2026  12-02-2026
+  481a83b5-509d-43b1-bbbc-a0dc435133c6  e915fe11  PR 24778                             12-02-2026  12-02-2026
+  b611b27c-def3-463a-b3dc-ae97f7534123  8d1f650b  Sai Krishna Nginx Web App            11-13-2026  12-02-2026
+  14e1f12b-1664-4d16-8def-3f6291fe6d82  5da162a6  My First Meshery Design              10-13-2026  12-02-2026
+  1f804dd4-ea7d-471f-bba8-cc05b5114fde  27362b07  AETHER-copy                          12-02-2026  12-02-2026
+  9c6a4a14-ab36-40ab-88d4-5bfec54a3934  dea82811  nginx                                12-02-2026  12-02-2026
+--
+
+Last output:
+Total number of designs: 52658
+Page: 1
+DESIGN ID                             OWNER     NAME                                 CREATED     UPDATED
+49a09238-82c4-4649-9a30-af14684375de  2c90e9a9  Finsync Cloud Native Infrastructure  12-02-2026  12-02-2026
+a94364a6-6f9e-4ef1-bdde-75d7b0a4cf94  dea82811  nginx                                12-02-2026  12-02-2026
+b3a6c61f-a6c3-4c53-b3c4-2af4df465b62  dea82811  nginx                                12-02-2026  12-02-2026
+45554ebb-e225-4215-86d8-acbbbd2645e4  dea82811  nginx                                12-02-2026  12-02-2026
+15c137de-99e9-4b7b-b912-dee8f5d60694  dea82811  nginx                                12-02-2026  12-02-2026
+481a83b5-509d-43b1-bbbc-a0dc435133c6  e915fe11  PR 24778                             12-02-2026  12-02-2026
+b611b27c-def3-463a-b3dc-ae97f7534123  8d1f650b  Sai Krishna Nginx Web App            11-13-2026  12-02-2026
+14e1f12b-1664-4d16-8def-3f6291fe6d82  5da162a6  My First Meshery Design              10-13-2026  12-02-2026
+1f804dd4-ea7d-471f-bba8-cc05b5114fde  27362b07  AETHER-copy                          12-02-2026  12-02-2026
+9c6a4a14-ab36-40ab-88d4-5bfec54a3934  dea82811  nginx                                12-02-2026  12-02-2026
