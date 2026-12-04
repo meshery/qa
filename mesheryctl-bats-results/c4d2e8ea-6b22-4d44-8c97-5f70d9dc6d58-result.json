@@ -1,0 +1,37 @@
+{
+  "uuid": "c4d2e8ea-6b22-4d44-8c97-5f70d9dc6d58",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1796419287210,
+  "stop": 1796419287211,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 52796\n  Page: 1\n  DESIGN ID                             OWNER     NAME                     CREATED     UPDATED\n  6abea09f-5b19-4b24-9539-a04a643a6ab4  dea82811  nginx                    12-04-2026  12-04-2026\n  dd14c5e3-5adf-45c3-9b28-d069a3182d1f  dea82811  nginx                    12-04-2026  12-04-2026\n  731e38b7-e523-416e-affd-5c46fb747faa  a9b784e7  StudyFlow AI Corrected   12-04-2026  12-04-2026\n  d338a0bc-a01a-4392-a3ba-8e8bb8f558ad  a9b784e7  StudyFlow AI             12-04-2026  12-04-2026\n  a821fe06-5616-4f5a-8827-b33ccf7e2ef5  a9b784e7  Kubernetes Dry Run Test  12-04-2026  12-04-2026\n  61979289-3358-4038-a3ba-783782e53472  c1602f32  vLLM Inference Stack     12-04-2026  12-04-2026\n  9f75309a-4743-4fd4-93e5-e377b7ee68f5  dea82811  nginx                    12-04-2026  12-04-2026\n  d51a18d3-3ebe-4b71-aca6-4c95601e1979  dea82811  nginx                    12-04-2026  12-04-2026\n  15534142-3bdc-410d-8888-675cd8f64d27  247df647  Untitled Design          12-04-2026  12-04-2026\n  e6c279e3-397a-424e-9933-937696da8549  a4b060c9  Web app                  12-04-2026  12-04-2026\n--\n\nLast output:\nTotal number of designs: 52796\nPage: 1\nDESIGN ID                             OWNER     NAME                     CREATED     UPDATED\n6abea09f-5b19-4b24-9539-a04a643a6ab4  dea82811  nginx                    12-04-2026  12-04-2026\ndd14c5e3-5adf-45c3-9b28-d069a3182d1f  dea82811  nginx                    12-04-2026  12-04-2026\n731e38b7-e523-416e-affd-5c46fb747faa  a9b784e7  StudyFlow AI Corrected   12-04-2026  12-04-2026\nd338a0bc-a01a-4392-a3ba-8e8bb8f558ad  a9b784e7  StudyFlow AI             12-04-2026  12-04-2026\na821fe06-5616-4f5a-8827-b33ccf7e2ef5  a9b784e7  Kubernetes Dry Run Test  12-04-2026  12-04-2026\n61979289-3358-4038-a3ba-783782e53472  c1602f32  vLLM Inference Stack     12-04-2026  12-04-2026\n9f75309a-4743-4fd4-93e5-e377b7ee68f5  dea82811  nginx                    12-04-2026  12-04-2026\nd51a18d3-3ebe-4b71-aca6-4c95601e1979  dea82811  nginx                    12-04-2026  12-04-2026\n15534142-3bdc-410d-8888-675cd8f64d27  247df647  Untitled Design          12-04-2026  12-04-2026\ne6c279e3-397a-424e-9933-937696da8549  a4b060c9  Web app                  12-04-2026  12-04-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "c4d2e8ea-6b22-4d44-8c97-5f70d9dc6d58-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
