@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52814
+  Page: 1
+  DESIGN ID                             OWNER     NAME                               CREATED     UPDATED
+  1416ed05-ae99-4d4b-9c6f-d1d8b78a261a  dea82811  nginx                              12-05-2026  12-05-2026
+  ecb95718-0b3e-4311-a8cc-08b58d11c95e  dea82811  nginx                              12-05-2026  12-05-2026
+  f3db4845-79c1-4761-9503-9706798163b3  5396cabc  Untitled Design                    12-05-2026  12-05-2026
+  ecefae4f-4e35-4c34-bcad-81c8d077e429  dea82811  nginx                              12-05-2026  12-05-2026
+  904e5e1c-c3ba-4324-9a2e-e05a7cc2bdcd  dea82811  nginx                              12-05-2026  12-05-2026
+  b5584f65-fa2f-48f9-b814-27deec04a7c2  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026
+  c662bc13-428a-4597-bcf8-a2b153cb7347  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026
+  e5942289-7752-43b1-b1bb-5c16ede368e9  5f54907a  Untitled Design                    12-03-2026  12-05-2026
+  7e5c7962-3f43-4c5c-b81b-be68475ad53b  cbd43442  My First Cloud-Native Application  12-05-2026  12-05-2026
+  4024bbbd-21fa-44d9-97a8-bb8901caf4fc  955428ee  Flow AI                            12-05-2026  12-05-2026
+--
+
+Last output:
+Total number of designs: 52814
+Page: 1
+DESIGN ID                             OWNER     NAME                               CREATED     UPDATED
+1416ed05-ae99-4d4b-9c6f-d1d8b78a261a  dea82811  nginx                              12-05-2026  12-05-2026
+ecb95718-0b3e-4311-a8cc-08b58d11c95e  dea82811  nginx                              12-05-2026  12-05-2026
+f3db4845-79c1-4761-9503-9706798163b3  5396cabc  Untitled Design                    12-05-2026  12-05-2026
+ecefae4f-4e35-4c34-bcad-81c8d077e429  dea82811  nginx                              12-05-2026  12-05-2026
+904e5e1c-c3ba-4324-9a2e-e05a7cc2bdcd  dea82811  nginx                              12-05-2026  12-05-2026
+b5584f65-fa2f-48f9-b814-27deec04a7c2  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026
+c662bc13-428a-4597-bcf8-a2b153cb7347  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026
+e5942289-7752-43b1-b1bb-5c16ede368e9  5f54907a  Untitled Design                    12-03-2026  12-05-2026
+7e5c7962-3f43-4c5c-b81b-be68475ad53b  cbd43442  My First Cloud-Native Application  12-05-2026  12-05-2026
+4024bbbd-21fa-44d9-97a8-bb8901caf4fc  955428ee  Flow AI                            12-05-2026  12-05-2026

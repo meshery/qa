@@ -1,0 +1,37 @@
+{
+  "uuid": "40767e55-ae93-4e66-a647-33f6401512a1",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1796452311734,
+  "stop": 1796452311735,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 52814\n  Page: 1\n  DESIGN ID                             OWNER     NAME                               CREATED     UPDATED\n  1416ed05-ae99-4d4b-9c6f-d1d8b78a261a  dea82811  nginx                              12-05-2026  12-05-2026\n  ecb95718-0b3e-4311-a8cc-08b58d11c95e  dea82811  nginx                              12-05-2026  12-05-2026\n  f3db4845-79c1-4761-9503-9706798163b3  5396cabc  Untitled Design                    12-05-2026  12-05-2026\n  ecefae4f-4e35-4c34-bcad-81c8d077e429  dea82811  nginx                              12-05-2026  12-05-2026\n  904e5e1c-c3ba-4324-9a2e-e05a7cc2bdcd  dea82811  nginx                              12-05-2026  12-05-2026\n  b5584f65-fa2f-48f9-b814-27deec04a7c2  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026\n  c662bc13-428a-4597-bcf8-a2b153cb7347  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026\n  e5942289-7752-43b1-b1bb-5c16ede368e9  5f54907a  Untitled Design                    12-03-2026  12-05-2026\n  7e5c7962-3f43-4c5c-b81b-be68475ad53b  cbd43442  My First Cloud-Native Application  12-05-2026  12-05-2026\n  4024bbbd-21fa-44d9-97a8-bb8901caf4fc  955428ee  Flow AI                            12-05-2026  12-05-2026\n--\n\nLast output:\nTotal number of designs: 52814\nPage: 1\nDESIGN ID                             OWNER     NAME                               CREATED     UPDATED\n1416ed05-ae99-4d4b-9c6f-d1d8b78a261a  dea82811  nginx                              12-05-2026  12-05-2026\necb95718-0b3e-4311-a8cc-08b58d11c95e  dea82811  nginx                              12-05-2026  12-05-2026\nf3db4845-79c1-4761-9503-9706798163b3  5396cabc  Untitled Design                    12-05-2026  12-05-2026\necefae4f-4e35-4c34-bcad-81c8d077e429  dea82811  nginx                              12-05-2026  12-05-2026\n904e5e1c-c3ba-4324-9a2e-e05a7cc2bdcd  dea82811  nginx                              12-05-2026  12-05-2026\nb5584f65-fa2f-48f9-b814-27deec04a7c2  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026\nc662bc13-428a-4597-bcf8-a2b153cb7347  5f54907a  Three-Tier Application Fixed       12-05-2026  12-05-2026\ne5942289-7752-43b1-b1bb-5c16ede368e9  5f54907a  Untitled Design                    12-03-2026  12-05-2026\n7e5c7962-3f43-4c5c-b81b-be68475ad53b  cbd43442  My First Cloud-Native Application  12-05-2026  12-05-2026\n4024bbbd-21fa-44d9-97a8-bb8901caf4fc  955428ee  Flow AI                            12-05-2026  12-05-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "40767e55-ae93-4e66-a647-33f6401512a1-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
