@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52841
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                         CREATED     UPDATED
+  664c628e-2738-4b46-bd1d-db296a745e1e  dea82811  nginx                                        12-05-2026  12-05-2026
+  4380e296-933d-4c8c-b278-e6cf1f13c82f  dea82811  nginx                                        12-05-2026  12-05-2026
+  d15f4e7c-6b87-4813-98fe-2fa11a592420  18540573  Nginx Web Server with Service                12-05-2026  12-05-2026
+  f414cfee-4374-4fcb-b3a8-3c786844cf26  dea82811  nginx                                        12-05-2026  12-05-2026
+  685123b4-c174-4b03-a235-489292e9994f  dea82811  nginx                                        12-05-2026  12-05-2026
+  29b3e305-ea68-45ff-9267-3d330a90704d  dea82811  nginx                                        12-05-2026  12-05-2026
+  13f25f9e-2bd7-42a1-9f31-85d82c93c80c  dea82811  nginx                                        12-05-2026  12-05-2026
+  d38e0cd0-52a3-4712-b29a-7e3208d47711  dea82811  nginx                                        12-05-2026  12-05-2026
+  7e8af97e-6abd-4d54-a416-12efb75c9a9e  dea82811  nginx                                        12-05-2026  12-05-2026
+  c22544c0-3aa0-41bb-bd2b-792038cb9d77  6e9fd904  Meshery Playground - Kubernetes Deployments  12-05-2026  12-05-2026
+--
+
+Last output:
+Total number of designs: 52841
+Page: 1
+DESIGN ID                             OWNER     NAME                                         CREATED     UPDATED
+664c628e-2738-4b46-bd1d-db296a745e1e  dea82811  nginx                                        12-05-2026  12-05-2026
+4380e296-933d-4c8c-b278-e6cf1f13c82f  dea82811  nginx                                        12-05-2026  12-05-2026
+d15f4e7c-6b87-4813-98fe-2fa11a592420  18540573  Nginx Web Server with Service                12-05-2026  12-05-2026
+f414cfee-4374-4fcb-b3a8-3c786844cf26  dea82811  nginx                                        12-05-2026  12-05-2026
+685123b4-c174-4b03-a235-489292e9994f  dea82811  nginx                                        12-05-2026  12-05-2026
+29b3e305-ea68-45ff-9267-3d330a90704d  dea82811  nginx                                        12-05-2026  12-05-2026
+13f25f9e-2bd7-42a1-9f31-85d82c93c80c  dea82811  nginx                                        12-05-2026  12-05-2026
+d38e0cd0-52a3-4712-b29a-7e3208d47711  dea82811  nginx                                        12-05-2026  12-05-2026
+7e8af97e-6abd-4d54-a416-12efb75c9a9e  dea82811  nginx                                        12-05-2026  12-05-2026
+c22544c0-3aa0-41bb-bd2b-792038cb9d77  6e9fd904  Meshery Playground - Kubernetes Deployments  12-05-2026  12-05-2026
