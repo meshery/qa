@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52867
+  Page: 1
+  DESIGN ID                             OWNER     NAME                              CREATED     UPDATED
+  a59b05b1-5526-4c7b-8e84-357ccdb0bbfc  dea82811  nginx                             12-05-2026  12-05-2026
+  0ba9dead-3902-4d02-babc-3fa041d4476b  dea82811  nginx                             12-05-2026  12-05-2026
+  ba99b403-cd01-4547-84f4-8f22c839034e  7ffef49f  NGINX Kubernetes Web Application  12-05-2026  12-05-2026
+  6148c358-c11d-4607-ad70-90f085cabc49  7ffef49f  Untitled Design                   12-05-2026  12-05-2026
+  09e7c60a-d8c7-4db3-8067-fba14ed1b580  dea82811  nginx                             12-05-2026  12-05-2026
+  25e7f22d-d463-4583-9173-9aea7021b37c  dea82811  nginx                             12-05-2026  12-05-2026
+  c89c0c16-f2e5-4023-9f38-acce74044f0c  7ffef49f  Untitled Design                   12-05-2026  12-05-2026
+  608c0abb-ea64-4963-b2bc-39af264aea0c  14b197d7  design by Swatantra               12-05-2026  12-05-2026
+  b790dc84-9a6b-417e-9b3f-62d28a7dc064  14b197d7  design by swatantra               12-05-2026  12-05-2026
+  68e00723-b2ce-4fb9-b886-b68815bea4e8  bc7fbe6e  Care Compass Infrastructure       12-04-2026  12-05-2026
+--
+
+Last output:
+Total number of designs: 52867
+Page: 1
+DESIGN ID                             OWNER     NAME                              CREATED     UPDATED
+a59b05b1-5526-4c7b-8e84-357ccdb0bbfc  dea82811  nginx                             12-05-2026  12-05-2026
+0ba9dead-3902-4d02-babc-3fa041d4476b  dea82811  nginx                             12-05-2026  12-05-2026
+ba99b403-cd01-4547-84f4-8f22c839034e  7ffef49f  NGINX Kubernetes Web Application  12-05-2026  12-05-2026
+6148c358-c11d-4607-ad70-90f085cabc49  7ffef49f  Untitled Design                   12-05-2026  12-05-2026
+09e7c60a-d8c7-4db3-8067-fba14ed1b580  dea82811  nginx                             12-05-2026  12-05-2026
+25e7f22d-d463-4583-9173-9aea7021b37c  dea82811  nginx                             12-05-2026  12-05-2026
+c89c0c16-f2e5-4023-9f38-acce74044f0c  7ffef49f  Untitled Design                   12-05-2026  12-05-2026
+608c0abb-ea64-4963-b2bc-39af264aea0c  14b197d7  design by Swatantra               12-05-2026  12-05-2026
+b790dc84-9a6b-417e-9b3f-62d28a7dc064  14b197d7  design by swatantra               12-05-2026  12-05-2026
+68e00723-b2ce-4fb9-b886-b68815bea4e8  bc7fbe6e  Care Compass Infrastructure       12-04-2026  12-05-2026
