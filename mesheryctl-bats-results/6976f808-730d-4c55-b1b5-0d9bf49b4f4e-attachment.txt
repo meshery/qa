@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52888
+  Page: 1
+  DESIGN ID                             OWNER     NAME             CREATED     UPDATED
+  c980e1ca-9c4f-476a-8994-67830be50e7c  dea82811  nginx            12-06-2026  12-06-2026
+  c5871f3e-a029-49a0-b20b-42a4fe871d98  dea82811  nginx            12-06-2026  12-06-2026
+  a332f037-c0b8-48f3-8d1e-0e7182af2abe  dea82811  nginx            12-06-2026  12-06-2026
+  e212c603-514f-47c8-963c-69fadab491ee  dea82811  nginx            12-06-2026  12-06-2026
+  9521d375-bad7-4aa3-bf7f-73dac47727c2  dea82811  nginx            12-06-2026  12-06-2026
+  0bb3b547-a8ae-4be0-8858-d68445ae86a0  dea82811  nginx            12-06-2026  12-06-2026
+  8def33f5-16cb-46aa-b32c-03a09970a303  dea82811  nginx            12-06-2026  12-06-2026
+  cbbfc49b-39f1-4281-9cb6-0d78d6e6c383  dea82811  nginx            12-06-2026  12-06-2026
+  fe7d855c-8911-4122-8a95-e79851f6341b  a699b061  my-first-design  12-06-2026  12-06-2026
+  240f96a9-e93f-4264-90fe-dc5033a8941e  49d4a350  Untitled Design  12-06-2026  12-06-2026
+--
+
+Last output:
+Total number of designs: 52888
+Page: 1
+DESIGN ID                             OWNER     NAME             CREATED     UPDATED
+c980e1ca-9c4f-476a-8994-67830be50e7c  dea82811  nginx            12-06-2026  12-06-2026
+c5871f3e-a029-49a0-b20b-42a4fe871d98  dea82811  nginx            12-06-2026  12-06-2026
+a332f037-c0b8-48f3-8d1e-0e7182af2abe  dea82811  nginx            12-06-2026  12-06-2026
+e212c603-514f-47c8-963c-69fadab491ee  dea82811  nginx            12-06-2026  12-06-2026
+9521d375-bad7-4aa3-bf7f-73dac47727c2  dea82811  nginx            12-06-2026  12-06-2026
+0bb3b547-a8ae-4be0-8858-d68445ae86a0  dea82811  nginx            12-06-2026  12-06-2026
+8def33f5-16cb-46aa-b32c-03a09970a303  dea82811  nginx            12-06-2026  12-06-2026
+cbbfc49b-39f1-4281-9cb6-0d78d6e6c383  dea82811  nginx            12-06-2026  12-06-2026
+fe7d855c-8911-4122-8a95-e79851f6341b  a699b061  my-first-design  12-06-2026  12-06-2026
+240f96a9-e93f-4264-90fe-dc5033a8941e  49d4a350  Untitled Design  12-06-2026  12-06-2026
