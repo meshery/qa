@@ -1,0 +1,38 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (14 lines):
+  Total number of designs: 52873
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                             CREATED     UPDATED
+  06505c52-1f8b-43a6-9d57-dc56c67f7890  dea82811  nginx                                            12-06-2026  12-06-2026
+  2ecc892b-a8cb-486e-8f05-78d7b378c94d  dea82811  nginx                                            12-06-2026  12-06-2026
+  840ed36f-0299-40b4-994f-2425e4d3e062  f0c4411c  Untitled Design                                  12-06-2026  12-06-2026
+  f979fdae-502f-45a4-a399-1530907e5b51  7ffef49f  NGINX Kubernetes Web                             12-05-2026  12-05-2026
+                                                  Application-copy-copy-copy-copy
+  2d120942-40b0-4825-8527-5c1c1f540626  7ffef49f  NGINX Kubernetes Web Application-copy-copy-copy  12-05-2026  12-05-2026
+  b66ad65a-0e1c-4a9e-9815-bc90261092a3  7ffef49f  NGINX Kubernetes Web Application-copy-copy       12-05-2026  12-05-2026
+  cf19e272-e591-47ff-8c7c-204192861183  7ffef49f  NGINX Kubernetes Web Application-copy            12-05-2026  12-05-2026
+  ba99b403-cd01-4547-84f4-8f22c839034e  7ffef49f  NGINX Kubernetes Web Application                 12-05-2026  12-05-2026
+  69e8f19d-8f74-483e-8942-ff5298c77a11  dea82811  nginx                                            12-05-2026  12-05-2026
+  07f1e263-4c67-4b70-a41e-48cc8a82a631  dea82811  nginx                                            12-05-2026  12-05-2026
+--
+
+Last output:
+Total number of designs: 52873
+Page: 1
+DESIGN ID                             OWNER     NAME                                             CREATED     UPDATED
+06505c52-1f8b-43a6-9d57-dc56c67f7890  dea82811  nginx                                            12-06-2026  12-06-2026
+2ecc892b-a8cb-486e-8f05-78d7b378c94d  dea82811  nginx                                            12-06-2026  12-06-2026
+840ed36f-0299-40b4-994f-2425e4d3e062  f0c4411c  Untitled Design                                  12-06-2026  12-06-2026
+f979fdae-502f-45a4-a399-1530907e5b51  7ffef49f  NGINX Kubernetes Web                             12-05-2026  12-05-2026
+                                                Application-copy-copy-copy-copy
+2d120942-40b0-4825-8527-5c1c1f540626  7ffef49f  NGINX Kubernetes Web Application-copy-copy-copy  12-05-2026  12-05-2026
+b66ad65a-0e1c-4a9e-9815-bc90261092a3  7ffef49f  NGINX Kubernetes Web Application-copy-copy       12-05-2026  12-05-2026
+cf19e272-e591-47ff-8c7c-204192861183  7ffef49f  NGINX Kubernetes Web Application-copy            12-05-2026  12-05-2026
+ba99b403-cd01-4547-84f4-8f22c839034e  7ffef49f  NGINX Kubernetes Web Application                 12-05-2026  12-05-2026
+69e8f19d-8f74-483e-8942-ff5298c77a11  dea82811  nginx                                            12-05-2026  12-05-2026
+07f1e263-4c67-4b70-a41e-48cc8a82a631  dea82811  nginx                                            12-05-2026  12-05-2026
