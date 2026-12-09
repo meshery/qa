@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 52968
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                          CREATED     UPDATED
+  13a4ed56-d581-495e-9ce3-7bedc912200d  8b6a0bf5  Odins first design                            12-09-2026  12-09-2026
+  fd37bb46-8c78-4ea1-b96b-d4ffbec1343d  dea82811  nginx                                         12-09-2026  12-09-2026
+  7732eed2-21b3-44fc-95bf-792e4d5b927f  dea82811  nginx                                         12-09-2026  12-09-2026
+  eaa1ed3a-2f1e-41cd-9ee7-8609c85ed589  8b6a0bf5  First mesh                                    12-09-2026  12-09-2026
+  672416ad-7cd4-49d6-86a9-fb77c60bebdd  4e468d2d  meshery-design                                12-09-2026  12-09-2026
+  4025ea01-6602-462c-b937-18c55b411d18  fe2a9a74  Configuring Prometheus                        11-13-2026  12-09-2026
+  ce00cf14-a218-4ec4-af31-1ac996567514  066ef739  Marquez OpenLineage Reference Implementation  12-09-2026  12-09-2026
+  44016ff0-1983-4cc8-94d4-38e8a6f95528  066ef739  Marquez OpenLineage Reference Implementation  12-09-2026  12-09-2026
+  7a01a73b-f36f-4d81-b2ea-8ee3f24250be  066ef739  Marquez OpenLineage Reference Implementation  12-07-2026  12-08-2026
+  cfb66b9d-b7be-4507-8d1a-f1b6e37a7ab3  6989cfad  Meshery Playground Practice-copy              08-16-2026  12-08-2026
+--
+
+Last output:
+Total number of designs: 52968
+Page: 1
+DESIGN ID                             OWNER     NAME                                          CREATED     UPDATED
+13a4ed56-d581-495e-9ce3-7bedc912200d  8b6a0bf5  Odins first design                            12-09-2026  12-09-2026
+fd37bb46-8c78-4ea1-b96b-d4ffbec1343d  dea82811  nginx                                         12-09-2026  12-09-2026
+7732eed2-21b3-44fc-95bf-792e4d5b927f  dea82811  nginx                                         12-09-2026  12-09-2026
+eaa1ed3a-2f1e-41cd-9ee7-8609c85ed589  8b6a0bf5  First mesh                                    12-09-2026  12-09-2026
+672416ad-7cd4-49d6-86a9-fb77c60bebdd  4e468d2d  meshery-design                                12-09-2026  12-09-2026
+4025ea01-6602-462c-b937-18c55b411d18  fe2a9a74  Configuring Prometheus                        11-13-2026  12-09-2026
+ce00cf14-a218-4ec4-af31-1ac996567514  066ef739  Marquez OpenLineage Reference Implementation  12-09-2026  12-09-2026
+44016ff0-1983-4cc8-94d4-38e8a6f95528  066ef739  Marquez OpenLineage Reference Implementation  12-09-2026  12-09-2026
+7a01a73b-f36f-4d81-b2ea-8ee3f24250be  066ef739  Marquez OpenLineage Reference Implementation  12-07-2026  12-08-2026
+cfb66b9d-b7be-4507-8d1a-f1b6e37a7ab3  6989cfad  Meshery Playground Practice-copy              08-16-2026  12-08-2026
