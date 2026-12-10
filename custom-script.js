@@ -6,6 +6,7 @@
   const POWERED_BY_TEXT = 'Powered by Meshery Authors';
   const POWERED_BY_SELECTOR =
     'a[href="https://allurereport.org"], a[href="https://allurereport.org/"]';
+  const CUSTOM_NAV_ID = 'meshery-report-nav';
   const SECTION_ICON_SELECTOR =
     'button, [role="button"], [role="menuitemcheckbox"], [role="menuitem"], [class*="menu-item"]';
   const OBSERVER_OPTIONS = { childList: true, subtree: true };
@@ -68,6 +69,89 @@
     return changed;
   }
 
+  function normalizePathname(pathname) {
+    const resolvedPathname = new URL(pathname, window.location.href).pathname;
+    const withoutIndex = resolvedPathname.replace(/\/index\.html$/, '/');
+    return withoutIndex === '/' ? withoutIndex : withoutIndex.replace(/\/+$/, '');
+  }
+
+  function getReportNavigationItems() {
+    if (!Array.isArray(window.mesheryReportNav)) {
+      return [];
+    }
+
+    return window.mesheryReportNav.filter((item) => item && item.href && item.label);
+  }
+
+  function createReportNavigation() {
+    const navItems = getReportNavigationItems();
+
+    if (!navItems.length) {
+      return null;
+    }
+
+    const nav = document.createElement('nav');
+    nav.id = CUSTOM_NAV_ID;
+    nav.className = 'meshery-report-nav';
+    nav.setAttribute('aria-label', 'Dashboard navigation');
+
+    const list = document.createElement('div');
+    list.className = 'meshery-report-nav__list';
+
+    const currentPath = normalizePathname(window.location.pathname);
+
+    navItems.forEach((item) => {
+      const link = document.createElement('a');
+      const itemPath = normalizePathname(item.href);
+
+      link.className = 'meshery-report-nav__link';
+      link.href = item.href;
+      link.textContent = item.label;
+
+      if (itemPath === currentPath) {
+        link.classList.add('meshery-report-nav__link--active');
+        link.setAttribute('aria-current', 'page');
+      }
+
+      list.appendChild(link);
+    });
+
+    nav.appendChild(list);
+    return nav;
+  }
+
+  function syncReportNavigationHeight(nav) {
+    document.documentElement.style.setProperty(
+      '--meshery-report-nav-height',
+      `${nav.offsetHeight}px`
+    );
+  }
+
+  function insertReportNavigation() {
+    if (document.getElementById(CUSTOM_NAV_ID)) {
+      return false;
+    }
+
+    const nav = createReportNavigation();
+
+    if (!nav) {
+      return false;
+    }
+
+    const appRoot = document.getElementById('app');
+
+    if (appRoot && appRoot.parentNode) {
+      appRoot.parentNode.insertBefore(nav, appRoot);
+    } else {
+      document.body.prepend(nav);
+    }
+
+    syncReportNavigationHeight(nav);
+    window.addEventListener('resize', () => syncReportNavigationHeight(nav));
+
+    return true;
+  }
+
   function replaceLoaderLogo() {
     let changed = false;
 
@@ -110,6 +194,7 @@
   }
 
   function applyBranding() {
+    insertReportNavigation();
     replacePoweredBy();
     replaceLoaderLogo();
     replaceSectionPickerLogos();
