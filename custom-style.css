@@ -34,6 +34,17 @@
     outline-offset: 2px;
 }
 
+/* Allure sizes its layout to the full viewport; reserve the nav height
+   (set from the rendered nav, so wrapped links count) below it. */
+#app {
+    height: calc(100vh - var(--meshery-report-nav-height, 0px));
+}
+
+#app > * {
+    height: 100% !important;
+    max-height: 100%;
+}
+
 .meshery-report-nav__link--active {
     color: inherit;
     font-weight: 600;

@@ -7,8 +7,6 @@
   const POWERED_BY_SELECTOR =
     'a[href="https://allurereport.org"], a[href="https://allurereport.org/"]';
   const CUSTOM_NAV_ID = 'meshery-report-nav';
-  const LEGACY_NAV_BUTTON_TEXT = 'report';
-  const LEGACY_NAV_PANEL_TOKENS = ['report', 'graphs', 'timeline'];
   const SECTION_ICON_SELECTOR =
     'button, [role="button"], [role="menuitemcheckbox"], [role="menuitem"], [class*="menu-item"]';
   const OBSERVER_OPTIONS = { childList: true, subtree: true };
@@ -122,6 +120,13 @@
     return nav;
   }
 
+  function syncReportNavigationHeight(nav) {
+    document.documentElement.style.setProperty(
+      '--meshery-report-nav-height',
+      `${nav.offsetHeight}px`
+    );
+  }
+
   function insertReportNavigation() {
     if (document.getElementById(CUSTOM_NAV_ID)) {
       return false;
@@ -141,48 +146,10 @@
       document.body.prepend(nav);
     }
 
+    syncReportNavigationHeight(nav);
+    window.addEventListener('resize', () => syncReportNavigationHeight(nav));
+
     return true;
-  }
-
-  function hideLegacyReportMenu() {
-    let changed = false;
-
-    document.querySelectorAll('button').forEach((button) => {
-      if (button.dataset.mesheryLegacyNavHidden === 'true') {
-        return;
-      }
-
-      if (normalizeText(button.textContent) !== LEGACY_NAV_BUTTON_TEXT) {
-        return;
-      }
-
-      button.dataset.mesheryLegacyNavHidden = 'true';
-      button.hidden = true;
-      button.setAttribute('aria-hidden', 'true');
-      button.style.display = 'none';
-      changed = true;
-    });
-
-    document.querySelectorAll('[role="complementary"], aside').forEach((panel) => {
-      if (panel.dataset.mesheryLegacyNavHidden === 'true') {
-        return;
-      }
-
-      const panelText = normalizeText(panel.textContent);
-      const isLegacyNavPanel = LEGACY_NAV_PANEL_TOKENS.every((token) => panelText.includes(token));
-
-      if (!isLegacyNavPanel) {
-        return;
-      }
-
-      panel.dataset.mesheryLegacyNavHidden = 'true';
-      panel.hidden = true;
-      panel.setAttribute('aria-hidden', 'true');
-      panel.style.display = 'none';
-      changed = true;
-    });
-
-    return changed;
   }
 
   function replaceLoaderLogo() {
@@ -208,32 +175,7 @@
     return changed;
   }
 
-  function hasPendingLegacyNav() {
-    const pendingButton = Array.from(document.querySelectorAll('button')).some(
-      (button) =>
-        button.dataset.mesheryLegacyNavHidden !== 'true' &&
-        normalizeText(button.textContent) === LEGACY_NAV_BUTTON_TEXT
-    );
-
-    if (pendingButton) {
-      return true;
-    }
-
-    return Array.from(document.querySelectorAll('[role="complementary"], aside')).some((panel) => {
-      if (panel.dataset.mesheryLegacyNavHidden === 'true') {
-        return false;
-      }
-
-      const panelText = normalizeText(panel.textContent);
-      return LEGACY_NAV_PANEL_TOKENS.every((token) => panelText.includes(token));
-    });
-  }
-
   function hasPendingBrandingTargets() {
-    if (hasPendingLegacyNav()) {
-      return true;
-    }
-
     if (document.querySelector(`${POWERED_BY_SELECTOR}:not([data-meshery-powered-by="true"])`)) {
       return true;
     }
@@ -253,7 +195,6 @@
 
   function applyBranding() {
     insertReportNavigation();
-    hideLegacyReportMenu();
     replacePoweredBy();
     replaceLoaderLogo();
     replaceSectionPickerLogos();
