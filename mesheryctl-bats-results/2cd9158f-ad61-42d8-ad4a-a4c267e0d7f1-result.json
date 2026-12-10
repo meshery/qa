@@ -1,0 +1,37 @@
+{
+  "uuid": "2cd9158f-ad61-42d8-ad4a-a4c267e0d7f1",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1796906643498,
+  "stop": 1796906643499,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 52997\n  Page: 1\n  DESIGN ID                             OWNER     NAME                        CREATED     UPDATED\n  bfe27b47-e47d-4887-8232-feb0e5c3eb2a  dea82811  nginx                       12-10-2026  12-10-2026\n  d5ffbead-b7b6-4d98-99bf-671d5f628a9b  dea82811  nginx                       12-10-2026  12-10-2026\n  8fc4e819-cf5b-41b7-ab89-9de356e81b0e  b51ba3cc  k8s-app-design              12-10-2026  12-10-2026\n  64e4a744-41bf-4b71-b4ed-8cf8b70f6f1c  9f028c69  kube-design                 12-10-2026  12-10-2026\n  b6ffad3a-ff6d-4ad5-b554-62ea408a1dcf  f0e4c12b  Untitled Design             12-10-2026  12-10-2026\n  d5c51f03-0938-4f9d-8929-719ebee9e542  f0e4c12b  Untitled Design             12-10-2026  12-10-2026\n  3b289a59-3f66-4a3b-aaad-180473fe37cb  fc2a1a31  kubecon-olamade1506-design  12-10-2026  12-10-2026\n  3a8875e4-7265-425d-96ca-8bd67625b577  dea82811  nginx                       12-09-2026  12-09-2026\n  45176d6f-e4e1-497f-93a8-65f4ffae61fc  dea82811  nginx                       12-09-2026  12-09-2026\n  95d5c87f-e777-478d-a04a-8896c2ed2b2e  dea82811  nginx                       12-09-2026  12-09-2026\n--\n\nLast output:\nTotal number of designs: 52997\nPage: 1\nDESIGN ID                             OWNER     NAME                        CREATED     UPDATED\nbfe27b47-e47d-4887-8232-feb0e5c3eb2a  dea82811  nginx                       12-10-2026  12-10-2026\nd5ffbead-b7b6-4d98-99bf-671d5f628a9b  dea82811  nginx                       12-10-2026  12-10-2026\n8fc4e819-cf5b-41b7-ab89-9de356e81b0e  b51ba3cc  k8s-app-design              12-10-2026  12-10-2026\n64e4a744-41bf-4b71-b4ed-8cf8b70f6f1c  9f028c69  kube-design                 12-10-2026  12-10-2026\nb6ffad3a-ff6d-4ad5-b554-62ea408a1dcf  f0e4c12b  Untitled Design             12-10-2026  12-10-2026\nd5c51f03-0938-4f9d-8929-719ebee9e542  f0e4c12b  Untitled Design             12-10-2026  12-10-2026\n3b289a59-3f66-4a3b-aaad-180473fe37cb  fc2a1a31  kubecon-olamade1506-design  12-10-2026  12-10-2026\n3a8875e4-7265-425d-96ca-8bd67625b577  dea82811  nginx                       12-09-2026  12-09-2026\n45176d6f-e4e1-497f-93a8-65f4ffae61fc  dea82811  nginx                       12-09-2026  12-09-2026\n95d5c87f-e777-478d-a04a-8896c2ed2b2e  dea82811  nginx                       12-09-2026  12-09-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "2cd9158f-ad61-42d8-ad4a-a4c267e0d7f1-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
