@@ -1,0 +1,37 @@
+{
+  "uuid": "18cafcc5-b8cd-4441-83eb-f581c2f9fe8d",
+  "name": "given a directory missing required csv files when running mesheryctl registry generate then an error message is displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1797015640200,
+  "stop": 1797015640201,
+  "statusDetails": {
+    "message": "`assert_output --partial \"error reading the directory\"' failed",
+    "trace": "(from function `assert_output' in file /usr/lib/bats-assert/src/assert_output.bash, line 186,\n in test file 006-registry/01-generate.bats, line 56)\n  `assert_output --partial \"error reading the directory\"' failed\n\n-- output does not contain substring --\nsubstring (1 lines):\n  error reading the directory\noutput (2 lines):\n  Error: mesheryctl registry generate must be executed from the root of the meshery/meshery repository fork (current directory: /home/runner/work/meshery/meshery/mesheryctl/tests/e2e, repo root: /home/runner/work/meshery/meshery) | Short Description: Prerequisite check failed for registry generate | Probable Cause: Command was not executed from the repository root | Suggested Remediation: Ensure the command is executed from the root of a cloned fork of https://github.com/meshery/meshery.Check your git remote configuration with 'git remote -v'.Navigate to the root directory of your Meshery fork before running this command\n  Error code: mesheryctl-1278\n--\n\nLast output:\nError: mesheryctl registry generate must be executed from the root of the meshery/meshery repository fork (current directory: /home/runner/work/meshery/meshery/mesheryctl/tests/e2e, repo root: /home/runner/work/meshery/meshery) | Short Description: Prerequisite check failed for registry generate | Probable Cause: Command was not executed from the repository root | Suggested Remediation: Ensure the command is executed from the root of a cloned fork of https://github.com/meshery/meshery.Check your git remote configuration with 'git remote -v'.Navigate to the root directory of your Meshery fork before running this command\nError code: mesheryctl-1278"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "18cafcc5-b8cd-4441-83eb-f581c2f9fe8d-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
