@@ -1,0 +1,45 @@
+{
+  "uuid": "9aa963d5-ee31-49e0-ad0c-cd5216576dd0",
+  "name": "given an invalid orgId provided as an argument when running mesheryctl workspace create --orgId invalid-org-id then an error message is displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1797037251519,
+  "stop": 1797037251520,
+  "statusDetails": {
+    "message": "`assert_output --partial \"Invalid value for --orgId 'foo': must be a valid UUID\"' failed",
+    "trace": "(from function `assert_output' in file /usr/lib/bats-assert/src/assert_output.bash, line 186,\n in test file 008-workspace/01-workspace-create.bats, line 14)\n  `assert_output --partial \"Invalid value for --orgId 'foo': must be a valid UUID\"' failed\n\n-- output does not contain substring --\nsubstring (1 lines):\n  Invalid value for --orgId 'foo': must be a valid UUID\noutput (2 lines):\n  Error: Invalid value for --orgid 'foo': must be a valid UUID, Invalid value for --name '' | Short Description: Invalid flag(s) provided | Probable Cause: The value for one or more flags provided is invalid. | Suggested Remediation: Provide valid flag value and try again.\n  Error code: mesheryctl-1155\n--\n\nLast output:\nError: Invalid value for --orgid 'foo': must be a valid UUID, Invalid value for --name '' | Short Description: Invalid flag(s) provided | Probable Cause: The value for one or more flags provided is invalid. | Suggested Remediation: Provide valid flag value and try again.\nError code: mesheryctl-1155"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Workspace"
+    },
+    {
+      "name": "testGroup",
+      "value": "Workspace Lifecycle"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "9aa963d5-ee31-49e0-ad0c-cd5216576dd0-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
