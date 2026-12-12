@@ -1,0 +1,37 @@
+{
+  "uuid": "4b73f678-a738-4b44-bb40-a43abe1a076e",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1797067787975,
+  "stop": 1797067787976,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 53051\n  Page: 1\n  DESIGN ID                             OWNER     NAME                                   CREATED     UPDATED\n  a580b4b6-d079-4c00-9319-e4341aa60c9b  19c13927  Untitled Design                        12-12-2026  12-12-2026\n  842ca78a-1d09-437c-982a-eca595fc908b  dea82811  nginx                                  12-12-2026  12-12-2026\n  2be15a93-a257-4b16-89aa-dd1597ac79eb  dea82811  nginx                                  12-12-2026  12-12-2026\n  68ae25dd-43ff-4c86-b160-a764622f7adb  19c13927  MyFirstDesign                          12-12-2026  12-12-2026\n  75fa8547-5b2c-44df-a4d4-95f21a96994e  dea82811  nginx                                  12-12-2026  12-12-2026\n  e7f16a2f-4990-41ae-a78f-098db5b18d2f  dea82811  nginx                                  12-12-2026  12-12-2026\n  27965adc-f09c-4e9b-98e1-2ab4a56ba4f8  62a3241e  CloudSecOps AI Home Lab                12-11-2026  12-12-2026\n  60211131-b12b-488a-90fb-98a05c8b791a  92acb895  danieladdy0-meshery-playground-design  12-12-2026  12-12-2026\n  2d2676f9-63a4-48c1-91ea-62a3fca07277  dea82811  nginx                                  12-12-2026  12-12-2026\n  351a706a-0299-4cc7-a746-f661fbcaa261  dea82811  nginx                                  12-12-2026  12-12-2026\n--\n\nLast output:\nTotal number of designs: 53051\nPage: 1\nDESIGN ID                             OWNER     NAME                                   CREATED     UPDATED\na580b4b6-d079-4c00-9319-e4341aa60c9b  19c13927  Untitled Design                        12-12-2026  12-12-2026\n842ca78a-1d09-437c-982a-eca595fc908b  dea82811  nginx                                  12-12-2026  12-12-2026\n2be15a93-a257-4b16-89aa-dd1597ac79eb  dea82811  nginx                                  12-12-2026  12-12-2026\n68ae25dd-43ff-4c86-b160-a764622f7adb  19c13927  MyFirstDesign                          12-12-2026  12-12-2026\n75fa8547-5b2c-44df-a4d4-95f21a96994e  dea82811  nginx                                  12-12-2026  12-12-2026\ne7f16a2f-4990-41ae-a78f-098db5b18d2f  dea82811  nginx                                  12-12-2026  12-12-2026\n27965adc-f09c-4e9b-98e1-2ab4a56ba4f8  62a3241e  CloudSecOps AI Home Lab                12-11-2026  12-12-2026\n60211131-b12b-488a-90fb-98a05c8b791a  92acb895  danieladdy0-meshery-playground-design  12-12-2026  12-12-2026\n2d2676f9-63a4-48c1-91ea-62a3fca07277  dea82811  nginx                                  12-12-2026  12-12-2026\n351a706a-0299-4cc7-a746-f661fbcaa261  dea82811  nginx                                  12-12-2026  12-12-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "4b73f678-a738-4b44-bb40-a43abe1a076e-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
