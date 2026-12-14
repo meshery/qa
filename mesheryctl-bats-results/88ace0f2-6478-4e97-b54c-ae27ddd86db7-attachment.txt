@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53099
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                      CREATED     UPDATED
+  a48e47d6-fe37-469e-8b71-73ab13fea5ee  dea82811  nginx                                     12-14-2026  12-14-2026
+  500e3578-54ab-4c90-b036-eeaad765ba18  dea82811  nginx                                     12-14-2026  12-14-2026
+  6ddbcde2-527b-4813-8458-2a3d9f1c6549  dea82811  nginx                                     12-14-2026  12-14-2026
+  1df9989c-28e8-450a-937d-ced1ce3370c0  dea82811  nginx                                     12-14-2026  12-14-2026
+  cac6c43c-a70c-472b-a4cc-2bfe2aeb5cee  3426d4d7  nginx                                     12-14-2026  12-14-2026
+  51535e94-b603-4d4a-9907-3dc359a12998  3426d4d7  NGINX on Kubernetes                       12-14-2026  12-14-2026
+  cdb30584-20de-4045-be87-96a5396cb37c  3426d4d7  [Tutorial] Exploring Kubernetes Pod-copy  12-14-2026  12-14-2026
+  8c621027-a766-4f9a-98e4-31868e113c97  dea82811  nginx                                     12-14-2026  12-14-2026
+  1304a41f-89d7-47ad-ac58-2d197e51057f  dea82811  nginx                                     12-14-2026  12-14-2026
+  9192dc32-7ab0-4523-bad2-3592d49fd840  dea82811  nginx                                     12-14-2026  12-14-2026
+--
+
+Last output:
+Total number of designs: 53099
+Page: 1
+DESIGN ID                             OWNER     NAME                                      CREATED     UPDATED
+a48e47d6-fe37-469e-8b71-73ab13fea5ee  dea82811  nginx                                     12-14-2026  12-14-2026
+500e3578-54ab-4c90-b036-eeaad765ba18  dea82811  nginx                                     12-14-2026  12-14-2026
+6ddbcde2-527b-4813-8458-2a3d9f1c6549  dea82811  nginx                                     12-14-2026  12-14-2026
+1df9989c-28e8-450a-937d-ced1ce3370c0  dea82811  nginx                                     12-14-2026  12-14-2026
+cac6c43c-a70c-472b-a4cc-2bfe2aeb5cee  3426d4d7  nginx                                     12-14-2026  12-14-2026
+51535e94-b603-4d4a-9907-3dc359a12998  3426d4d7  NGINX on Kubernetes                       12-14-2026  12-14-2026
+cdb30584-20de-4045-be87-96a5396cb37c  3426d4d7  [Tutorial] Exploring Kubernetes Pod-copy  12-14-2026  12-14-2026
+8c621027-a766-4f9a-98e4-31868e113c97  dea82811  nginx                                     12-14-2026  12-14-2026
+1304a41f-89d7-47ad-ac58-2d197e51057f  dea82811  nginx                                     12-14-2026  12-14-2026
+9192dc32-7ab0-4523-bad2-3592d49fd840  dea82811  nginx                                     12-14-2026  12-14-2026
