@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53090
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                    CREATED     UPDATED
+  9192dc32-7ab0-4523-bad2-3592d49fd840  dea82811  nginx                                   12-14-2026  12-14-2026
+  de027414-08de-4497-aaca-6632751497dd  dea82811  nginx                                   12-14-2026  12-14-2026
+  dc9bb7f5-8923-4596-be83-ebda383db2cb  dea82811  nginx                                   12-14-2026  12-14-2026
+  a591af00-40cb-456a-973d-11c8fbfe4193  dea82811  nginx                                   12-14-2026  12-14-2026
+  fa50f44a-6a5d-4313-a7e2-1f2737c3987e  20a55ac5  mikol-ux-lfx-design                     12-14-2026  12-14-2026
+  03b596f2-5897-42a9-912b-29b64731af4c  20a55ac5  mikol-ux-lfx-design                     12-14-2026  12-14-2026
+  59987f7f-46e9-4046-a2cc-90d1fddfffdc  cd112c14  Untitled Design                         12-13-2026  12-13-2026
+  1a05b958-a7a1-4e6f-b0c0-83dc1b528680  eb775b93  my web kubernetes application           12-13-2026  12-13-2026
+  62e21be5-68db-4aaa-97a7-bb8cd2426034  969bfd5e  demo cloudflare                         12-13-2026  12-13-2026
+  2e5d3120-38d5-410a-af59-c98940c699e7  4e015642  Bookstore Three-Tier App on Kubernetes  12-13-2026  12-13-2026
+--
+
+Last output:
+Total number of designs: 53090
+Page: 1
+DESIGN ID                             OWNER     NAME                                    CREATED     UPDATED
+9192dc32-7ab0-4523-bad2-3592d49fd840  dea82811  nginx                                   12-14-2026  12-14-2026
+de027414-08de-4497-aaca-6632751497dd  dea82811  nginx                                   12-14-2026  12-14-2026
+dc9bb7f5-8923-4596-be83-ebda383db2cb  dea82811  nginx                                   12-14-2026  12-14-2026
+a591af00-40cb-456a-973d-11c8fbfe4193  dea82811  nginx                                   12-14-2026  12-14-2026
+fa50f44a-6a5d-4313-a7e2-1f2737c3987e  20a55ac5  mikol-ux-lfx-design                     12-14-2026  12-14-2026
+03b596f2-5897-42a9-912b-29b64731af4c  20a55ac5  mikol-ux-lfx-design                     12-14-2026  12-14-2026
+59987f7f-46e9-4046-a2cc-90d1fddfffdc  cd112c14  Untitled Design                         12-13-2026  12-13-2026
+1a05b958-a7a1-4e6f-b0c0-83dc1b528680  eb775b93  my web kubernetes application           12-13-2026  12-13-2026
+62e21be5-68db-4aaa-97a7-bb8cd2426034  969bfd5e  demo cloudflare                         12-13-2026  12-13-2026
+2e5d3120-38d5-410a-af59-c98940c699e7  4e015642  Bookstore Three-Tier App on Kubernetes  12-13-2026  12-13-2026
