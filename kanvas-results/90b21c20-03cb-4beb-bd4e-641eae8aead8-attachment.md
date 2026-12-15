@@ -1,0 +1,166 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation:
+      - generic [ref=e4]:
+        - generic [ref=e6] [cursor=pointer]:
+          - img [ref=e7]
+          - img [ref=e8]
+        - list [ref=e9]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: /
+            - img [ref=e14]
+          - link "Expand" [ref=e19] [cursor=pointer]:
+            - /url: /management/connections
+            - img [ref=e22]
+            - button "Expand" [ref=e24]
+          - link "Expand" [ref=e26] [cursor=pointer]:
+            - /url: /configuration/designs
+            - img [ref=e29]
+            - button "Expand" [ref=e33]
+          - link "Expand" [ref=e35] [cursor=pointer]:
+            - /url: /telemetry
+            - img [ref=e38]
+            - button "Expand" [ref=e41]
+          - link "Expand" [ref=e43] [cursor=pointer]:
+            - /url: /performance
+            - img [ref=e46]
+            - button "Expand" [ref=e71]
+          - link [ref=e73] [cursor=pointer]:
+            - /url: /extensions
+            - img [ref=e76]
+          - generic [ref=e102]:
+            - separator [ref=e103]
+            - button "Kanvas icon" [ref=e105] [cursor=pointer]:
+              - link "Kanvas icon" [ref=e106]:
+                - /url: /extension/meshmap
+                - generic [ref=e109]:
+                  - img "Kanvas icon"
+          - separator [ref=e110]
+        - generic [ref=e111]:
+          - button "Toggle sidebar navigation" [ref=e112] [cursor=pointer]:
+            - img [ref=e114]
+          - group [ref=e116]:
+            - listitem [ref=e117]:
+              - button [ref=e118] [cursor=pointer]:
+                - img [ref=e119]
+          - listitem [ref=e122]:
+            - generic [ref=e123]: v1.0.88-1
+    - generic [ref=e124]:
+      - banner [ref=e125]:
+        - generic [ref=e127]:
+          - generic [ref=e129]:
+            - button [ref=e131] [cursor=pointer]:
+              - img [ref=e132]
+            - text: /
+            - button [ref=e141] [cursor=pointer]:
+              - img [ref=e142]
+            - group [ref=e146]:
+              - generic [ref=e151]:
+                - combobox [ref=e152] [cursor=pointer]:
+                  - generic [ref=e153]: My Workspace
+                - textbox: 4b0a7ffa-9e02-403d-8c3f-7e14adab80aa
+                - img
+                - group
+            - heading "KanvasBETA" [level=5] [ref=e154]:
+              - text: Kanvas
+              - superscript [ref=e155]: BETA
+          - generic [ref=e157]:
+            - button "contexts" [ref=e160] [cursor=pointer]:
+              - generic [ref=e161]:
+                - img [ref=e162]
+                - generic [ref=e163]: "100"
+            - button [ref=e166] [cursor=pointer]:
+              - generic [ref=e167]:
+                - img [ref=e168]
+                - generic [ref=e171]: 99+
+            - button [ref=e175] [cursor=pointer]:
+              - img [ref=e177]
+            - button [ref=e179] [cursor=pointer]:
+              - img [ref=e180]
+      - main [ref=e183]
+      - generic:
+        - generic [ref=e187]:
+          - img [ref=e188]
+          - paragraph [ref=e192]: Failed to retrieve the connection with id 57072d23-501e-cd3d-07e3-8e8a3da8a2b6 to update status.
+          - group [ref=e194]:
+            - button "Open" [ref=e195] [cursor=pointer]:
+              - img [ref=e196]
+            - button "Close" [ref=e200] [cursor=pointer]:
+              - img [ref=e201]
+        - generic [ref=e208]:
+          - img [ref=e209]
+          - paragraph [ref=e213]: Failed to retrieve the connection with id 5a86616e-8cdf-396c-e5e4-53a1ead7b451 to update status.
+          - group [ref=e215]:
+            - button "Open" [ref=e216] [cursor=pointer]:
+              - img [ref=e217]
+            - button "Close" [ref=e221] [cursor=pointer]:
+              - img [ref=e222]
+        - generic [ref=e229]:
+          - img [ref=e230]
+          - paragraph [ref=e234]: Failed to retrieve the connection with id 16559191-226c-9f69-0fd6-26f7cb1ff316 to update status.
+          - group [ref=e236]:
+            - button "Open" [ref=e237] [cursor=pointer]:
+              - img [ref=e238]
+            - button "Close" [ref=e242] [cursor=pointer]:
+              - img [ref=e243]
+        - generic [ref=e250]:
+          - img [ref=e251]
+          - paragraph [ref=e255]: Failed to retrieve the connection with id 1deb8622-89a4-b5fb-72cc-a910cabdfa3c to update status.
+          - group [ref=e257]:
+            - button "Open" [ref=e258] [cursor=pointer]:
+              - img [ref=e259]
+            - button "Close" [ref=e263] [cursor=pointer]:
+              - img [ref=e264]
+        - generic [ref=e271]:
+          - img [ref=e272]
+          - paragraph [ref=e276]: Failed to retrieve the connection with id 6f9a817d-c01b-3bd2-d348-fb31a1b91454 to update status.
+          - group [ref=e278]:
+            - button "Open" [ref=e279] [cursor=pointer]:
+              - img [ref=e280]
+            - button "Close" [ref=e284] [cursor=pointer]:
+              - img [ref=e285]
+        - generic [ref=e292]:
+          - img [ref=e293]
+          - paragraph [ref=e297]: Failed to retrieve the connection with id d655b1a5-5a4a-9790-8087-6dc7f81c76c2 to update status.
+          - group [ref=e299]:
+            - button "Open" [ref=e300] [cursor=pointer]:
+              - img [ref=e301]
+            - button "Close" [ref=e305] [cursor=pointer]:
+              - img [ref=e306]
+        - generic [ref=e313]:
+          - img [ref=e314]
+          - paragraph [ref=e318]: Failed to retrieve the connection with id ea20ab84-a537-db87-62f9-287919411d2a to update status.
+          - group [ref=e320]:
+            - button "Open" [ref=e321] [cursor=pointer]:
+              - img [ref=e322]
+            - button "Close" [ref=e326] [cursor=pointer]:
+              - img [ref=e327]
+        - generic [ref=e334]:
+          - img [ref=e335]
+          - paragraph [ref=e339]: Registration for Kubernetes context playground-context started
+          - group [ref=e341]:
+            - button "Open" [ref=e342] [cursor=pointer]:
+              - img [ref=e343]
+            - button "Close" [ref=e347] [cursor=pointer]:
+              - img [ref=e348]
+        - generic [ref=e355]:
+          - img [ref=e356]
+          - paragraph [ref=e360]: Registration for Kubernetes context playground-context started
+          - group [ref=e362]:
+            - button "Open" [ref=e363] [cursor=pointer]:
+              - img [ref=e364]
+            - button "Close" [ref=e368] [cursor=pointer]:
+              - img [ref=e369]
+        - generic [ref=e376]:
+          - img [ref=e377]
+          - paragraph [ref=e381]: Registration for Kubernetes context playground-context started
+          - group [ref=e383]:
+            - button "Open" [ref=e384] [cursor=pointer]:
+              - img [ref=e385]
+            - button "Close" [ref=e389] [cursor=pointer]:
+              - img [ref=e390]
+  - alert [ref=e393]
+```

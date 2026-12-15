@@ -1,0 +1,85 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation:
+      - generic [ref=e4]:
+        - generic [ref=e6] [cursor=pointer]:
+          - img [ref=e7]
+          - img [ref=e8]
+        - list [ref=e9]:
+          - link [ref=e11] [cursor=pointer]:
+            - /url: /
+            - img [ref=e14]
+          - link "Expand" [ref=e19] [cursor=pointer]:
+            - /url: /management/connections
+            - img [ref=e22]
+            - button "Expand" [ref=e24]
+          - link "Expand" [ref=e26] [cursor=pointer]:
+            - /url: /configuration/designs
+            - img [ref=e29]
+            - button "Expand" [ref=e33]
+          - link "Expand" [ref=e35] [cursor=pointer]:
+            - /url: /telemetry
+            - img [ref=e38]
+            - button "Expand" [ref=e41]
+          - link "Expand" [ref=e43] [cursor=pointer]:
+            - /url: /performance
+            - img [ref=e46]
+            - button "Expand" [ref=e71]
+          - link [ref=e73] [cursor=pointer]:
+            - /url: /extensions
+            - img [ref=e76]
+          - generic [ref=e102]:
+            - separator [ref=e103]
+            - button "Kanvas icon" [ref=e105] [cursor=pointer]:
+              - link "Kanvas icon" [ref=e106]:
+                - /url: /extension/meshmap
+                - generic [ref=e109]:
+                  - img "Kanvas icon"
+          - separator [ref=e110]
+        - generic [ref=e111]:
+          - button "Toggle sidebar navigation" [ref=e112] [cursor=pointer]:
+            - img [ref=e114]
+          - group [ref=e116]:
+            - listitem [ref=e117]:
+              - button [ref=e118] [cursor=pointer]:
+                - img [ref=e119]
+          - listitem [ref=e122]:
+            - generic [ref=e123]: v1.0.88-1
+    - generic [ref=e124]:
+      - banner [ref=e125]:
+        - generic [ref=e127]:
+          - generic [ref=e129]:
+            - button [ref=e131] [cursor=pointer]:
+              - img [ref=e132]
+            - text: /
+            - button [ref=e141] [cursor=pointer]:
+              - img [ref=e142]
+            - group [ref=e146]:
+              - generic [ref=e151]:
+                - combobox [ref=e152] [cursor=pointer]:
+                  - generic [ref=e153]: My Workspace
+                - textbox: 4b0a7ffa-9e02-403d-8c3f-7e14adab80aa
+                - img
+                - group
+            - heading "KanvasBETA" [level=5] [ref=e154]:
+              - text: Kanvas
+              - superscript [ref=e155]: BETA
+          - generic [ref=e157]:
+            - button "contexts" [ref=e160] [cursor=pointer]:
+              - generic [ref=e161]:
+                - img [ref=e162]
+                - generic [ref=e163]: "100"
+            - button [ref=e166] [cursor=pointer]:
+              - generic [ref=e167]:
+                - img [ref=e168]
+                - generic [ref=e171]: 99+
+            - button [ref=e175] [cursor=pointer]:
+              - img [ref=e177]
+            - button [ref=e179] [cursor=pointer]:
+              - img [ref=e180]
+      - main [ref=e183]
+  - alert [ref=e184]
+```
