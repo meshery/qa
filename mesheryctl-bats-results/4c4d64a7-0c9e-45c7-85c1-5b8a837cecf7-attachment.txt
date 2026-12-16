@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53229
+  Page: 1
+  DESIGN ID                             OWNER     NAME                             CREATED     UPDATED
+  63d68626-838a-4c2e-9305-d4e06cb151dc  1d1080ed  My First Web Application Design  12-15-2026  12-16-2026
+  a53314cb-5883-41b6-b2b8-950cc56b879e  dea82811  nginx                            12-16-2026  12-16-2026
+  5dd674b0-c387-4431-8272-b223c2ba6e19  dea82811  nginx                            12-16-2026  12-16-2026
+  cf1a6b82-814b-4a72-9b96-f650236e42e3  55033978  my_first_kubernetes_app          12-16-2026  12-16-2026
+  feb6b3c4-9c0d-4963-9c07-24dfaf73a946  dea82811  nginx                            12-16-2026  12-16-2026
+  884e0584-cddc-49c7-8dd0-08c617d17c9b  dea82811  nginx                            12-16-2026  12-16-2026
+  00196541-b48f-42d8-a784-f13e684dc893  2086cb4d  Untitled Design                  12-16-2026  12-16-2026
+  740981d7-dc73-4ce0-afd0-7b396a4a738f  2086cb4d  Untitled Design                  12-16-2026  12-16-2026
+  57d6bd51-28b8-4414-8e3e-baf3b5e939da  2d186ae2  Untitled Design                  12-16-2026  12-16-2026
+  079b8dda-289e-4854-916f-d36f1451f657  2086cb4d  Untitled Design                  12-16-2026  12-16-2026
+--
+
+Last output:
+Total number of designs: 53229
+Page: 1
+DESIGN ID                             OWNER     NAME                             CREATED     UPDATED
+63d68626-838a-4c2e-9305-d4e06cb151dc  1d1080ed  My First Web Application Design  12-15-2026  12-16-2026
+a53314cb-5883-41b6-b2b8-950cc56b879e  dea82811  nginx                            12-16-2026  12-16-2026
+5dd674b0-c387-4431-8272-b223c2ba6e19  dea82811  nginx                            12-16-2026  12-16-2026
+cf1a6b82-814b-4a72-9b96-f650236e42e3  55033978  my_first_kubernetes_app          12-16-2026  12-16-2026
+feb6b3c4-9c0d-4963-9c07-24dfaf73a946  dea82811  nginx                            12-16-2026  12-16-2026
+884e0584-cddc-49c7-8dd0-08c617d17c9b  dea82811  nginx                            12-16-2026  12-16-2026
+00196541-b48f-42d8-a784-f13e684dc893  2086cb4d  Untitled Design                  12-16-2026  12-16-2026
+740981d7-dc73-4ce0-afd0-7b396a4a738f  2086cb4d  Untitled Design                  12-16-2026  12-16-2026
+57d6bd51-28b8-4414-8e3e-baf3b5e939da  2d186ae2  Untitled Design                  12-16-2026  12-16-2026
+079b8dda-289e-4854-916f-d36f1451f657  2086cb4d  Untitled Design                  12-16-2026  12-16-2026

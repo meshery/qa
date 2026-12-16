@@ -1,0 +1,45 @@
+{
+  "uuid": "21e0d424-bf30-409d-8252-801ce0428060",
+  "name": "mesheryctl model view handles non-existent models gracefully",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1797446486189,
+  "stop": 1797446486190,
+  "statusDetails": {
+    "message": "`assert_output --partial \"No model(s) found for the given name  non-existent-model\"' failed",
+    "trace": "(from function `assert_output' in file /usr/lib/bats-assert/src/assert_output.bash, line 186,\n in test file 002-model/05-model-view.bats, line 47)\n  `assert_output --partial \"No model(s) found for the given name  non-existent-model\"' failed\n\n-- output does not contain substring --\nsubstring : No model(s) found for the given name  non-existent-model\noutput    : No model found with name or ID: non-existent-model\n--\n\nLast output:\nNo model found with name or ID: non-existent-model"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Model"
+    },
+    {
+      "name": "testGroup",
+      "value": "Model View"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "21e0d424-bf30-409d-8252-801ce0428060-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
