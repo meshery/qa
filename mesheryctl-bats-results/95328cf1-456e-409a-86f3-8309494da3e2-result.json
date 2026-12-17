@@ -1,0 +1,37 @@
+{
+  "uuid": "95328cf1-456e-409a-86f3-8309494da3e2",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1797508956142,
+  "stop": 1797508956143,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 53286\n  Page: 1\n  DESIGN ID                             OWNER     NAME                        CREATED     UPDATED\n  ead1e0b8-e129-4297-a4cf-d4afd1a36fe3  ee23720b  UnCode                      12-17-2026  12-17-2026\n  9e81a254-92d6-4ef2-b0ad-141ab4abfc10  46550b26  My First Playground Design  12-17-2026  12-17-2026\n  026a4a5f-172c-4641-ba58-317e636c0121  dea82811  nginx                       12-17-2026  12-17-2026\n  26927ab0-e3d1-47ac-b9db-19e63daea4d0  dea82811  nginx                       12-17-2026  12-17-2026\n  b1a4ed5c-72ec-4788-87ea-4c651ab9f618  ee23720b  first_web_application       12-17-2026  12-17-2026\n  d80134c3-d044-4c71-b2db-0086e44838a3  ee23720b  Untitled Design             12-17-2026  12-17-2026\n  6d814df2-8941-47ed-aa7e-1581b0c42a9c  dea82811  nginx                       12-17-2026  12-17-2026\n  3a776e83-449d-4fc9-b2b2-bc204b4ce1b3  dea82811  nginx                       12-17-2026  12-17-2026\n  b119398e-c82e-40b2-a1e4-572b7eec22de  dea82811  nginx                       12-17-2026  12-17-2026\n  21004d88-04fb-4b44-b8f4-6a9aa2112105  dea82811  nginx                       12-17-2026  12-17-2026\n--\n\nLast output:\nTotal number of designs: 53286\nPage: 1\nDESIGN ID                             OWNER     NAME                        CREATED     UPDATED\nead1e0b8-e129-4297-a4cf-d4afd1a36fe3  ee23720b  UnCode                      12-17-2026  12-17-2026\n9e81a254-92d6-4ef2-b0ad-141ab4abfc10  46550b26  My First Playground Design  12-17-2026  12-17-2026\n026a4a5f-172c-4641-ba58-317e636c0121  dea82811  nginx                       12-17-2026  12-17-2026\n26927ab0-e3d1-47ac-b9db-19e63daea4d0  dea82811  nginx                       12-17-2026  12-17-2026\nb1a4ed5c-72ec-4788-87ea-4c651ab9f618  ee23720b  first_web_application       12-17-2026  12-17-2026\nd80134c3-d044-4c71-b2db-0086e44838a3  ee23720b  Untitled Design             12-17-2026  12-17-2026\n6d814df2-8941-47ed-aa7e-1581b0c42a9c  dea82811  nginx                       12-17-2026  12-17-2026\n3a776e83-449d-4fc9-b2b2-bc204b4ce1b3  dea82811  nginx                       12-17-2026  12-17-2026\nb119398e-c82e-40b2-a1e4-572b7eec22de  dea82811  nginx                       12-17-2026  12-17-2026\n21004d88-04fb-4b44-b8f4-6a9aa2112105  dea82811  nginx                       12-17-2026  12-17-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "95328cf1-456e-409a-86f3-8309494da3e2-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
