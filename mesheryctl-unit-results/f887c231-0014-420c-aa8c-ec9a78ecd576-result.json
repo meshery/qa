@@ -1,0 +1,46 @@
+{
+  "uuid": "f887c231-0014-420c-aa8c-ec9a78ecd576",
+  "name": "TestContextFlagRejectsUnknownContext/dashboard",
+  "fullName": "github.com/meshery/meshery/mesheryctl/internal/cli/root/system::TestContextFlagRejectsUnknownContext/dashboard",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797520639615,
+  "stop": 1797520639618,
+  "statusDetails": {
+    "message": "Error: current context no-such-context does not exist | Short Description: Unable to get current-context | Probable Cause: Invalid context name provided | Suggested Remediation: Ensure a valid context name is provided. See https://docs.meshery.io/reference/mesheryctl/system/context for usage details.Also See that you have a correct context in your  meshconfig at `$HOME/.meshery/config.yaml`.\nUsage:\n  system dashboard [flags]\n\nExamples:\n\n// Open Meshery UI in browser\nmesheryctl system dashboard\n\n// Open Meshery UI in browser and use port-forwarding (if default port is taken already)\nmesheryctl system dashboard --port-forward\n\n// Open Meshery UI in browser and use port-forwarding, listen on port 9081 locally, forwarding traffic to meshery server in the pod\nmesheryctl system dashboard --port-forward -p 9081\n\n// (optional) skip opening of MesheryUI in browser.\nmesheryctl system dashboard --skip-browser\n\nNote: Meshery's web-based user interface is embedded in Meshery Server and is available as soon as Meshery starts. The location and port that Meshery UI is exposed varies depending upon your mode of deployment. See accessing \\\"Meshery UI\\\" for additional deployment-specific options: https://docs.meshery.io/installation/accessing-meshery-ui.\n\nFlags:\n  -h, --help           help for dashboard\n  -p, --port int       (optional) Local port for forwarding to the server in the Pod. If the default port is in use and --port is not specified, an available port is chosen. (default 9081)\n      --port-forward   (optional) Use port forwarding to access Meshery UI\n      --skip-browser   (optional) skip opening of MesheryUI in browser.\n\nGlobal Flags:\n  -c, --context string   (optional) temporarily change the current context.\n  -y, --yes              (optional) assume yes for user interactive prompts."
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mesheryctl/internal"
+    },
+    {
+      "name": "suite",
+      "value": "mesheryctl/internal/cli/root/system"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestContextFlagRejectsUnknownContext/dashboard"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
