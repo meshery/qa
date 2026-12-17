@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53318
+  Page: 1
+  DESIGN ID                             OWNER     NAME                          CREATED     UPDATED
+  c9fc1b63-f657-4349-aed8-2db0af416c45  70fea541  Traffic Split (Canary Lite)   12-17-2026  12-17-2026
+  e21bd407-e87b-4f3e-bf8e-838c0d599791  dea82811  nginx                         12-17-2026  12-17-2026
+  8be0064d-b6c1-4c7e-a356-2a93a99ea5c3  dea82811  nginx                         12-17-2026  12-17-2026
+  123128dc-96c0-45d2-a0fd-d5d2f33fed49  70fea541  Traffic Split (Canary Lite)   12-17-2026  12-17-2026
+  26952c88-f441-41b3-bbfc-efe667af2bec  dea82811  nginx                         12-17-2026  12-17-2026
+  1fdd1d95-1fdc-4f24-9f4e-3d9811f3fc71  dea82811  nginx                         12-17-2026  12-17-2026
+  dc7e6dec-4a5f-4ab2-b3d8-7c7eb52931ab  dea82811  nginx                         12-17-2026  12-17-2026
+  92d5c3f9-5902-4ba4-886a-8f347cd16d3d  dea82811  nginx                         12-17-2026  12-17-2026
+  647f28a1-57f6-43a1-9e4c-8dbe367e3dc0  dea82811  nginx                         12-17-2026  12-17-2026
+  edef11bc-1ee1-4fb6-9ddf-51c6678e9562  dea82811  nginx                         12-17-2026  12-17-2026
+--
+
+Last output:
+Total number of designs: 53318
+Page: 1
+DESIGN ID                             OWNER     NAME                          CREATED     UPDATED
+c9fc1b63-f657-4349-aed8-2db0af416c45  70fea541  Traffic Split (Canary Lite)   12-17-2026  12-17-2026
+e21bd407-e87b-4f3e-bf8e-838c0d599791  dea82811  nginx                         12-17-2026  12-17-2026
+8be0064d-b6c1-4c7e-a356-2a93a99ea5c3  dea82811  nginx                         12-17-2026  12-17-2026
+123128dc-96c0-45d2-a0fd-d5d2f33fed49  70fea541  Traffic Split (Canary Lite)   12-17-2026  12-17-2026
+26952c88-f441-41b3-bbfc-efe667af2bec  dea82811  nginx                         12-17-2026  12-17-2026
+1fdd1d95-1fdc-4f24-9f4e-3d9811f3fc71  dea82811  nginx                         12-17-2026  12-17-2026
+dc7e6dec-4a5f-4ab2-b3d8-7c7eb52931ab  dea82811  nginx                         12-17-2026  12-17-2026
+92d5c3f9-5902-4ba4-886a-8f347cd16d3d  dea82811  nginx                         12-17-2026  12-17-2026
+647f28a1-57f6-43a1-9e4c-8dbe367e3dc0  dea82811  nginx                         12-17-2026  12-17-2026
+edef11bc-1ee1-4fb6-9ddf-51c6678e9562  dea82811  nginx                         12-17-2026  12-17-2026
