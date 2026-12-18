@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53495
+  Page: 1
+  DESIGN ID                             OWNER     NAME                         CREATED     UPDATED
+  daa993e2-08c0-443d-bdc3-9ead31d2c871  dea82811  nginx                        12-18-2026  12-18-2026
+  e2e073a4-d6c6-4c65-9927-0eac57e44aa6  dea82811  nginx                        12-18-2026  12-18-2026
+  aa12f297-87d3-4c2e-88a8-af6a5b5e970f  dea82811  nginx                        12-18-2026  12-18-2026
+  8ac7c336-6e43-44fa-ba65-f1b8bac21305  083c949e  Untitled Design              12-18-2026  12-18-2026
+  cb621f50-8ed7-478d-89a0-fd00426e3a8c  dea82811  nginx                        12-18-2026  12-18-2026
+  eaa8b1c8-b008-4c39-a722-8be37753af83  dea82811  nginx                        12-18-2026  12-18-2026
+  63cdff2b-3b7a-4844-b4b8-fb6ad21a8c60  083c949e  Event ticket booking system  12-18-2026  12-18-2026
+  879f9ff2-9f68-4e51-85df-74d328c3f0fb  083c949e  Event ticket booking system  12-18-2026  12-18-2026
+  cbcc9511-b334-4cb4-966d-fe3043804bb4  0924677d  backend-kubernetes-starter   12-18-2026  12-18-2026
+  b9634234-802c-47df-a1fd-20864f261d6c  0d51a0d1  Event ticket booking system  12-18-2026  12-18-2026
+--
+
+Last output:
+Total number of designs: 53495
+Page: 1
+DESIGN ID                             OWNER     NAME                         CREATED     UPDATED
+daa993e2-08c0-443d-bdc3-9ead31d2c871  dea82811  nginx                        12-18-2026  12-18-2026
+e2e073a4-d6c6-4c65-9927-0eac57e44aa6  dea82811  nginx                        12-18-2026  12-18-2026
+aa12f297-87d3-4c2e-88a8-af6a5b5e970f  dea82811  nginx                        12-18-2026  12-18-2026
+8ac7c336-6e43-44fa-ba65-f1b8bac21305  083c949e  Untitled Design              12-18-2026  12-18-2026
+cb621f50-8ed7-478d-89a0-fd00426e3a8c  dea82811  nginx                        12-18-2026  12-18-2026
+eaa8b1c8-b008-4c39-a722-8be37753af83  dea82811  nginx                        12-18-2026  12-18-2026
+63cdff2b-3b7a-4844-b4b8-fb6ad21a8c60  083c949e  Event ticket booking system  12-18-2026  12-18-2026
+879f9ff2-9f68-4e51-85df-74d328c3f0fb  083c949e  Event ticket booking system  12-18-2026  12-18-2026
+cbcc9511-b334-4cb4-966d-fe3043804bb4  0924677d  backend-kubernetes-starter   12-18-2026  12-18-2026
+b9634234-802c-47df-a1fd-20864f261d6c  0d51a0d1  Event ticket booking system  12-18-2026  12-18-2026
