@@ -1,0 +1,46 @@
+{
+  "uuid": "e1b17c6d-3cf8-40c8-8085-29af502ea41d",
+  "name": "TestDeleteConnection_KubernetesKindRegisteredState_TransitionsToDeleted",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_KubernetesKindRegisteredState_TransitionsToDeleted",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797599091548,
+  "stop": 1797599091569,
+  "statusDetails": {
+    "message": "2026/12/18 13:04:51 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:67 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.045ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `k8s_contexts` JOIN connections ON connections.id = k8s_contexts.connection_id WHERE connections.status = \"connected\"\n\r\n2026/12/18 13:04:51 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:187 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.148ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"d4388af6-aab8-42ed-a094-b782392d1343\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/18 13:04:51 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:348 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.099ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"d4388af6-aab8-42ed-a094-b782392d1343\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_KubernetesKindRegisteredState_TransitionsToDeleted"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
