@@ -1,0 +1,46 @@
+{
+  "uuid": "ef6f42bd-4b5f-444a-bd52-215f807523bf",
+  "name": "TestDeleteConnection_ProviderDeleteFails_AllowsRetry",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_ProviderDeleteFails_AllowsRetry",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797600186608,
+  "stop": 1797600186668,
+  "statusDetails": {
+    "message": "2026/12/18 13:23:06 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:71 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.104ms] \u001b[34;1m[rows:1]\u001b[0m SELECT `k8s_contexts`.`id`,`k8s_contexts`.`name`,`k8s_contexts`.`auth`,`k8s_contexts`.`cluster`,`k8s_contexts`.`server`,`k8s_contexts`.`meshery_instance_id`,`k8s_contexts`.`kubernetes_server_id`,`k8s_contexts`.`deployment_type`,`k8s_contexts`.`version`,`k8s_contexts`.`updated_at`,`k8s_contexts`.`created_at`,`k8s_contexts`.`connection_id` FROM `k8s_contexts` JOIN connections ON connections.id = k8s_contexts.connection_id WHERE connections.status = \"connected\" ORDER BY `k8s_contexts`.`updated_at` DESC LIMIT 25\n\r\n2026/12/18 13:23:06 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:187 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.152ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"2f530064-bd52-4405-9316-7c44ec7ef4bc\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/18 13:23:06 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.092ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"2f530064-bd52-4405-9316-7c44ec7ef4bc\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/18 13:23:06 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.085ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"2f530064-bd52-4405-9316-7c44ec7ef4bc\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/18 13:23:06 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:348 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.122ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"2f530064-bd52-4405-9316-7c44ec7ef4bc\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_ProviderDeleteFails_AllowsRetry"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
