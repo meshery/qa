@@ -1,0 +1,46 @@
+{
+  "uuid": "2c4b2157-68bb-469f-8b98-c25bf9c3a68d",
+  "name": "TestProcessConnectionRegistration_KubernetesKindFreshRegistrationWithPersistedContext",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestProcessConnectionRegistration_KubernetesKindFreshRegistrationWithPersistedContext",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797615821778,
+  "stop": 1797615822121,
+  "statusDetails": {
+    "message": "2026/12/18 17:43:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:107 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.141ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"persisted-context-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/18 17:43:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:187 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.170ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"f7d06e76-6b03-4040-86c9-faa9595352ea\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/18 17:43:42 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_handlers.go:120 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[274.310ms] \u001b[33m[rows:1]\u001b[35m UPDATE `k8s_contexts` SET `connection_id`=\"f7d06e76-6b03-4040-86c9-faa9595352ea\",`updated_at`=\"2026-12-18 17:43:41.818\" WHERE id = \"persisted-context-id\" AND (connection_id IS NULL OR connection_id = '')\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProcessConnectionRegistration_KubernetesKindFreshRegistrationWithPersistedContext"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
