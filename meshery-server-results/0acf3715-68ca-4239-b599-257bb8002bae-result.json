@@ -1,0 +1,46 @@
+{
+  "uuid": "0acf3715-68ca-4239-b599-257bb8002bae",
+  "name": "TestDeleteMesheryPattern_ConcurrentDeletes/same_design",
+  "fullName": "github.com/meshery/meshery/server/models::TestDeleteMesheryPattern_ConcurrentDeletes/same_design",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797702760362,
+  "stop": 1797702761023,
+  "statusDetails": {
+    "message": "2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister_test.go:197 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[209.218ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_patterns` (`id`,`name`,`pattern_file`,`location`,`visibility`,`catalog_data`,`type`,`source_content`,`updated_at`,`created_at`,`view_count`,`share_count`,`download_count`,`clone_count`,`deployment_count`,`workspace_id`,`org_id`) VALUES (\"2643f556-e75e-419b-9735-955d925256a0\",\"persister-test\",\"name: persister-test\nid: 00000000-0000-0000-0000-000000000000\nschemaVersion: designs.meshery.io/v1beta1\nversion: 0.0.1\ncomponents: []\nrelationships: []\n\",\"{\"\"host\"\":\"\"github.com\"\",\"\"path\"\":\"\"demo.yaml\"\"}\",\"public\",\"{\"\"publishedVersion\"\":\"\"\"\",\"\"compatibility\"\":null,\"\"patternCaveats\"\":\"\"stored caveats\"\",\"\"patternInfo\"\":\"\"stored info\"\",\"\"type\"\":\"\"\"\"}\",\"Kubernetes Manifest\",\"<binary>\",\"2025-01-02 03:04:05\",\"2025-01-02 03:04:05\",5,0,0,2,0,\"00000000-0000-0000-0000-000000000000\",\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:268 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[229.387ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:268 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[229.818ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:268 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[229.585ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:268 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[230.723ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:268 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[230.731ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/19 17:52:40 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:268 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[232.111ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteMesheryPattern_ConcurrentDeletes/same_design"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
