@@ -1,0 +1,46 @@
+{
+  "uuid": "75b51d1f-dc07-4532-867d-43b4829ae4b0",
+  "name": "TestGetComponentMetadata_SQLQueryCountReduction",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetComponentMetadata_SQLQueryCountReduction",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797664116411,
+  "stop": 1797664116490,
+  "statusDetails": {
+    "message": "2026/12/19 07:08:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:558 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[2.175ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Pod\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/19 07:08:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:558 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.107ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Service\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/19 07:08:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:558 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.098ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/19 07:08:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:558 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.114ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"apps/v1\" AND component->>'kind' = \"Deployment\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/19 07:08:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:558 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.118ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"apps/v1\" AND component->>'kind' = \"ReplicaSet\" ORDER BY `component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetComponentMetadata_SQLQueryCountReduction"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
