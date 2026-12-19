@@ -1,0 +1,46 @@
+{
+  "uuid": "36783c1e-13f8-45ef-af6b-f4d4f2e7386b",
+  "name": "TestDeleteFilterNotFound",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteFilterNotFound",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797690249285,
+  "stop": 1797690249290,
+  "statusDetails": {
+    "message": "2026/12/19 14:24:09 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:67 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.042ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `k8s_contexts` JOIN connections ON connections.id = k8s_contexts.connection_id WHERE connections.status = \"connected\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteFilterNotFound"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
