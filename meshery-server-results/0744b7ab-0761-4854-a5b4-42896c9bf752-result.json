@@ -1,0 +1,46 @@
+{
+  "uuid": "0744b7ab-0761-4854-a5b4-42896c9bf752",
+  "name": "TestGetMeshSyncResourcesLabelFilterSortedByKind",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestGetMeshSyncResourcesLabelFilterSortedByKind",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797703149307,
+  "stop": 1797703150222,
+  "statusDetails": {
+    "message": "2026/12/19 17:59:09 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/meshsync_label_filter_test.go:25 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[244.149ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `kubernetes_resources` (`id` text,`api_version` text,`kind` text,`model` text,`cluster_id` text,`pattern_resource` text,`component_metadata` blob,`immutable` text,`data` text,`binary_data` text,`string_data` text,`type` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/19 17:59:10 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/meshsync_label_filter_test.go:25 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[203.347ms] \u001b[33m[rows:0]\u001b[35m CREATE INDEX `idx_kubernetes_resources_api_version` ON `kubernetes_resources`(`api_version`)\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetMeshSyncResourcesLabelFilterSortedByKind"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
