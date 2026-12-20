@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53623
+  Page: 1
+  DESIGN ID                             OWNER     NAME                             CREATED     UPDATED
+  48f589d6-070c-4249-a8c5-d0c2cd1e1ed2  0d693ed7  Hello Web with LoadBalancer      12-20-2026  12-20-2026
+  6ae83f98-ef12-451a-86ef-974c1e4f7b13  dea82811  nginx                            12-20-2026  12-20-2026
+  6c6e423c-a9e5-435e-a508-b2835a4d82da  dea82811  nginx                            12-20-2026  12-20-2026
+  1a0bb3ef-73b8-439e-aacd-2c04690a6f87  f238ba5f  Mihir-Cloud-Native-Architecture  12-20-2026  12-20-2026
+  e9c79afc-df99-4c8f-b2e7-44002c95b936  2f9d31b1  My First Web App                 12-20-2026  12-20-2026
+  38b8413a-1578-483f-a0d0-3792dc352f33  a5b4ee7d  nginx-starter-design             12-20-2026  12-20-2026
+  d3271758-e432-42c5-be2b-cc4508f08257  9449e42c  nginx-hello                      12-20-2026  12-20-2026
+  37d00f36-7e10-48de-9165-68410db0cf7c  9449e42c  Hello Kanvas App                 12-20-2026  12-20-2026
+  6644fc04-d54e-4712-9fae-643ce11dc8d9  739f4f38  LFXPROGRAM                       12-20-2026  12-20-2026
+  ec0a9ef5-4cc4-411a-9e0e-037bf9424d6e  dea82811  nginx                            12-20-2026  12-20-2026
+--
+
+Last output:
+Total number of designs: 53623
+Page: 1
+DESIGN ID                             OWNER     NAME                             CREATED     UPDATED
+48f589d6-070c-4249-a8c5-d0c2cd1e1ed2  0d693ed7  Hello Web with LoadBalancer      12-20-2026  12-20-2026
+6ae83f98-ef12-451a-86ef-974c1e4f7b13  dea82811  nginx                            12-20-2026  12-20-2026
+6c6e423c-a9e5-435e-a508-b2835a4d82da  dea82811  nginx                            12-20-2026  12-20-2026
+1a0bb3ef-73b8-439e-aacd-2c04690a6f87  f238ba5f  Mihir-Cloud-Native-Architecture  12-20-2026  12-20-2026
+e9c79afc-df99-4c8f-b2e7-44002c95b936  2f9d31b1  My First Web App                 12-20-2026  12-20-2026
+38b8413a-1578-483f-a0d0-3792dc352f33  a5b4ee7d  nginx-starter-design             12-20-2026  12-20-2026
+d3271758-e432-42c5-be2b-cc4508f08257  9449e42c  nginx-hello                      12-20-2026  12-20-2026
+37d00f36-7e10-48de-9165-68410db0cf7c  9449e42c  Hello Kanvas App                 12-20-2026  12-20-2026
+6644fc04-d54e-4712-9fae-643ce11dc8d9  739f4f38  LFXPROGRAM                       12-20-2026  12-20-2026
+ec0a9ef5-4cc4-411a-9e0e-037bf9424d6e  dea82811  nginx                            12-20-2026  12-20-2026
