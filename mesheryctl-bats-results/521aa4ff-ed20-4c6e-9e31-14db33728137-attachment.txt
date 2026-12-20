@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53634
+  Page: 1
+  DESIGN ID                             OWNER     NAME                           CREATED     UPDATED
+  1cd1783f-16c1-4bce-90b5-8b58f386c20b  8205d2c4  FastAPI Kubernetes Demo        12-20-2026  12-20-2026
+  16c41c41-1564-48b1-abd7-0642d1112684  dea82811  nginx                          12-20-2026  12-20-2026
+  23e621e3-4541-438d-b202-cfc9911a2d91  dea82811  nginx                          12-20-2026  12-20-2026
+  1c502207-2a95-4d62-a8b2-fd2fedadaf60  8205d2c4  FastAPI Backend on Kubernetes  12-20-2026  12-20-2026
+  f324073a-7720-45ac-8879-85f32c4c2c9c  2f9d31b1  LFX web-app                    12-20-2026  12-20-2026
+  1dc28edf-4efc-43fe-88b8-44aca63c0886  dea82811  nginx                          12-20-2026  12-20-2026
+  2803193d-61fe-42a1-9292-dac0903acfed  dea82811  nginx                          12-20-2026  12-20-2026
+  5fa5a5a3-0f2c-4fad-9fae-7ee74e0a7474  dea82811  nginx                          12-20-2026  12-20-2026
+  a169bdcb-12d4-4785-a235-fd61d190f01c  dea82811  nginx                          12-20-2026  12-20-2026
+  78a5baeb-b9e6-442f-9b36-db5fc7cba1de  dea82811  nginx                          12-20-2026  12-20-2026
+--
+
+Last output:
+Total number of designs: 53634
+Page: 1
+DESIGN ID                             OWNER     NAME                           CREATED     UPDATED
+1cd1783f-16c1-4bce-90b5-8b58f386c20b  8205d2c4  FastAPI Kubernetes Demo        12-20-2026  12-20-2026
+16c41c41-1564-48b1-abd7-0642d1112684  dea82811  nginx                          12-20-2026  12-20-2026
+23e621e3-4541-438d-b202-cfc9911a2d91  dea82811  nginx                          12-20-2026  12-20-2026
+1c502207-2a95-4d62-a8b2-fd2fedadaf60  8205d2c4  FastAPI Backend on Kubernetes  12-20-2026  12-20-2026
+f324073a-7720-45ac-8879-85f32c4c2c9c  2f9d31b1  LFX web-app                    12-20-2026  12-20-2026
+1dc28edf-4efc-43fe-88b8-44aca63c0886  dea82811  nginx                          12-20-2026  12-20-2026
+2803193d-61fe-42a1-9292-dac0903acfed  dea82811  nginx                          12-20-2026  12-20-2026
+5fa5a5a3-0f2c-4fad-9fae-7ee74e0a7474  dea82811  nginx                          12-20-2026  12-20-2026
+a169bdcb-12d4-4785-a235-fd61d190f01c  dea82811  nginx                          12-20-2026  12-20-2026
+78a5baeb-b9e6-442f-9b36-db5fc7cba1de  dea82811  nginx                          12-20-2026  12-20-2026
