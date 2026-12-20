@@ -1,0 +1,46 @@
+{
+  "uuid": "977dd8b2-dcef-458a-a9e3-b2c1522c81dd",
+  "name": "TestTelemetryClientForConnection_NonZeroMissingCredentialStillReturns404/prometheus",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestTelemetryClientForConnection_NonZeroMissingCredentialStillReturns404/prometheus",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797796602173,
+  "stop": 1797796602180,
+  "statusDetails": {
+    "message": "2026/12/20 19:56:42 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.096ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"3eff98e5-99fa-475e-b1ea-c77c24807035\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/20 19:56:42 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/default_local_provider.go:1992 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.106ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `credentials` WHERE id = \"e416560d-4548-4c08-a5ac-56c30cc22447\" AND deleted_at is NULL ORDER BY `credentials`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestTelemetryClientForConnection_NonZeroMissingCredentialStillReturns404/prometheus"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
