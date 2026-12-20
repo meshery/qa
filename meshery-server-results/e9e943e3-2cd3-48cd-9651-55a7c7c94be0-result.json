@@ -1,0 +1,46 @@
+{
+  "uuid": "e9e943e3-2cd3-48cd-9651-55a7c7c94be0",
+  "name": "TestNestedRegistryLookupsReturn500OnReadFailure/components_by_name_and_model",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestNestedRegistryLookupsReturn500OnReadFailure/components_by_name_and_model",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797733706590,
+  "stop": 1797733706590,
+  "statusDetails": {
+    "message": "2026/12/20 02:28:26 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/v1beta1/component_filter.go:155 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.076ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `component_definition_dbs` JOIN model_dbs ON component_definition_dbs.model_id = model_dbs.id JOIN category_dbs ON model_dbs.category_id = category_dbs.id JOIN connections ON connections.id = model_dbs.connection_id WHERE component_definition_dbs.status = \"enabled\" AND component_definition_dbs.component->>'kind'  = \"Pod\" AND model_dbs.name = \"kubernetes\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestNestedRegistryLookupsReturn500OnReadFailure/components_by_name_and_model"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
