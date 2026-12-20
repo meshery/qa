@@ -1,0 +1,46 @@
+{
+  "uuid": "6b448778-8727-4681-98b9-1bea7e99e7b0",
+  "name": "TestWorkspacePersisterGetWorkspaceViews_InvalidPagination/invalid_page",
+  "fullName": "github.com/meshery/meshery/server/models::TestWorkspacePersisterGetWorkspaceViews_InvalidPagination/invalid_page",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797749371730,
+  "stop": 1797749371731,
+  "statusDetails": {
+    "message": "2026/12/20 06:49:31 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/workspace_persister.go:874 \u001b[35;1mno such table: meshery_views\n\u001b[0m\u001b[33m[0.093ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM meshery_views AS v WHERE (EXISTS (SELECT 1 FROM workspaces_views_mappings AS wvm WHERE v.id = wvm.view_id AND wvm.workspace_id = \"c608ef7b-b4b9-4441-8489-cc9de7a8796a\" AND wvm.deleted_at IS NULL)) AND v.deleted_at IS NULL"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestWorkspacePersisterGetWorkspaceViews_InvalidPagination/invalid_page"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
