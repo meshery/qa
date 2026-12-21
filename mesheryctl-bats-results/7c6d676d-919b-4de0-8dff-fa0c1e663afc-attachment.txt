@@ -1,0 +1,40 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (15 lines):
+  Total number of designs: 53808
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                              CREATED     UPDATED
+  43812a48-1d47-4d9e-8862-c406586fae66  91ae17b9  Nginx web server with persistent logs and custom  12-21-2026  12-21-2026
+                                                  config
+  852e6448-6c6c-4ddb-afcd-f4efb60d8861  dea82811  nginx                                             12-21-2026  12-21-2026
+  d9487ced-86ea-4b2a-ad49-9fd789887c4e  dea82811  nginx                                             12-21-2026  12-21-2026
+  f8df55c3-a613-4f1d-9556-fa6bd6960a94  dea82811  nginx                                             12-21-2026  12-21-2026
+  a54dcf6f-ea89-4f1c-aad0-1600867e34dc  91ae17b9  NGINX Web Server with Persistent Logs and Custom  12-21-2026  12-21-2026
+                                                  Configuration
+  066b5cb1-dd51-440c-8670-ebefe2504ab9  07aced60  Untitled Design                                   12-21-2026  12-21-2026
+  8e1f0312-f651-4539-baef-6b14355f1cbe  dea82811  nginx                                             12-21-2026  12-21-2026
+  8d5fc220-77eb-4d71-aea0-4886cdeb1df7  dea82811  nginx                                             12-21-2026  12-21-2026
+  76115296-62ec-4f70-9196-108b83f7b30f  91ae17b9  Untitled Design                                   12-18-2026  12-21-2026
+  d1baa3a2-0254-43ae-b8a7-ef0664d0445d  dea82811  nginx                                             12-21-2026  12-21-2026
+--
+
+Last output:
+Total number of designs: 53808
+Page: 1
+DESIGN ID                             OWNER     NAME                                              CREATED     UPDATED
+43812a48-1d47-4d9e-8862-c406586fae66  91ae17b9  Nginx web server with persistent logs and custom  12-21-2026  12-21-2026
+                                                config
+852e6448-6c6c-4ddb-afcd-f4efb60d8861  dea82811  nginx                                             12-21-2026  12-21-2026
+d9487ced-86ea-4b2a-ad49-9fd789887c4e  dea82811  nginx                                             12-21-2026  12-21-2026
+f8df55c3-a613-4f1d-9556-fa6bd6960a94  dea82811  nginx                                             12-21-2026  12-21-2026
+a54dcf6f-ea89-4f1c-aad0-1600867e34dc  91ae17b9  NGINX Web Server with Persistent Logs and Custom  12-21-2026  12-21-2026
+                                                Configuration
+066b5cb1-dd51-440c-8670-ebefe2504ab9  07aced60  Untitled Design                                   12-21-2026  12-21-2026
+8e1f0312-f651-4539-baef-6b14355f1cbe  dea82811  nginx                                             12-21-2026  12-21-2026
+8d5fc220-77eb-4d71-aea0-4886cdeb1df7  dea82811  nginx                                             12-21-2026  12-21-2026
+76115296-62ec-4f70-9196-108b83f7b30f  91ae17b9  Untitled Design                                   12-18-2026  12-21-2026
+d1baa3a2-0254-43ae-b8a7-ef0664d0445d  dea82811  nginx                                             12-21-2026  12-21-2026
