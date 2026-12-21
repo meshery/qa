@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53698
+  Page: 1
+  DESIGN ID                             OWNER     NAME                              CREATED     UPDATED
+  e8f25fcd-062d-4e59-9322-3d9e3bc1a305  dea82811  nginx                             12-21-2026  12-21-2026
+  2454d1cd-f474-4bba-824f-543ed37455d1  dea82811  nginx                             12-21-2026  12-21-2026
+  39ae8157-88a1-44f6-9793-fecc07847d7d  dea82811  nginx                             12-21-2026  12-21-2026
+  7cba6904-dba7-4634-a8e8-0a4f86f9ac4d  dea82811  nginx                             12-20-2026  12-20-2026
+  1fd9e24c-d155-4c0c-a4c4-05ba16624836  dea82811  nginx                             12-20-2026  12-20-2026
+  14956ad4-8232-44b7-ae8d-489941f33935  d26290c2  nginx-design                      12-20-2026  12-20-2026
+  bb96149f-e763-467e-aced-47179cd1d68d  d26290c2  nginx-hello-world                 12-20-2026  12-20-2026
+  2c4f2525-abaa-4b6f-8572-7ef12872b911  048b8314  Devboard Deployment and Service   12-20-2026  12-20-2026
+  18e1818c-3510-4b71-ba74-f01be90aac4c  dea82811  nginx                             12-20-2026  12-20-2026
+  3f06e608-0ab9-4ca6-8a0b-da358f151e8b  dea82811  nginx                             12-20-2026  12-20-2026
+--
+
+Last output:
+Total number of designs: 53698
+Page: 1
+DESIGN ID                             OWNER     NAME                              CREATED     UPDATED
+e8f25fcd-062d-4e59-9322-3d9e3bc1a305  dea82811  nginx                             12-21-2026  12-21-2026
+2454d1cd-f474-4bba-824f-543ed37455d1  dea82811  nginx                             12-21-2026  12-21-2026
+39ae8157-88a1-44f6-9793-fecc07847d7d  dea82811  nginx                             12-21-2026  12-21-2026
+7cba6904-dba7-4634-a8e8-0a4f86f9ac4d  dea82811  nginx                             12-20-2026  12-20-2026
+1fd9e24c-d155-4c0c-a4c4-05ba16624836  dea82811  nginx                             12-20-2026  12-20-2026
+14956ad4-8232-44b7-ae8d-489941f33935  d26290c2  nginx-design                      12-20-2026  12-20-2026
+bb96149f-e763-467e-aced-47179cd1d68d  d26290c2  nginx-hello-world                 12-20-2026  12-20-2026
+2c4f2525-abaa-4b6f-8572-7ef12872b911  048b8314  Devboard Deployment and Service   12-20-2026  12-20-2026
+18e1818c-3510-4b71-ba74-f01be90aac4c  dea82811  nginx                             12-20-2026  12-20-2026
+3f06e608-0ab9-4ca6-8a0b-da358f151e8b  dea82811  nginx                             12-20-2026  12-20-2026
