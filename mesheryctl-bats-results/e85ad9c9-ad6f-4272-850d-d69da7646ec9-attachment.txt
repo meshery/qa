@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53794
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                 CREATED     UPDATED
+  76115296-62ec-4f70-9196-108b83f7b30f  91ae17b9  Untitled Design                      12-18-2026  12-21-2026
+  4ac62991-2496-4ae0-810b-d88818a740c4  91ae17b9  [Tutorial] Exploring Kubernetes Pod  12-18-2026  12-21-2026
+  a3a7cca6-5375-4c20-ad32-e5f7af3318dc  91ae17b9  [Tutorial] Exploring Kubernetes Pod  12-19-2026  12-21-2026
+  53a05667-4add-47c0-b02d-e7deee80b89e  dea82811  nginx                                12-21-2026  12-21-2026
+  0f649933-f46a-419b-a893-c057c16d7c79  dea82811  nginx                                12-21-2026  12-21-2026
+  6372c99d-752f-4df9-a018-9b571949dc7b  9431acfc  Untitled Design                      12-21-2026  12-21-2026
+  1718f862-f311-4cd6-a8ad-e480e8c9a46e  04fe978c  web design file                      12-20-2026  12-21-2026
+  44e8fb5c-cd2d-43a9-a043-5346d085c5d8  dea82811  nginx                                12-21-2026  12-21-2026
+  cd8844fa-aee6-4735-98c4-3c6f9f642123  dea82811  nginx                                12-21-2026  12-21-2026
+  4072166d-feb4-4c4e-b16c-61fec09bcc24  dea82811  nginx                                12-21-2026  12-21-2026
+--
+
+Last output:
+Total number of designs: 53794
+Page: 1
+DESIGN ID                             OWNER     NAME                                 CREATED     UPDATED
+76115296-62ec-4f70-9196-108b83f7b30f  91ae17b9  Untitled Design                      12-18-2026  12-21-2026
+4ac62991-2496-4ae0-810b-d88818a740c4  91ae17b9  [Tutorial] Exploring Kubernetes Pod  12-18-2026  12-21-2026
+a3a7cca6-5375-4c20-ad32-e5f7af3318dc  91ae17b9  [Tutorial] Exploring Kubernetes Pod  12-19-2026  12-21-2026
+53a05667-4add-47c0-b02d-e7deee80b89e  dea82811  nginx                                12-21-2026  12-21-2026
+0f649933-f46a-419b-a893-c057c16d7c79  dea82811  nginx                                12-21-2026  12-21-2026
+6372c99d-752f-4df9-a018-9b571949dc7b  9431acfc  Untitled Design                      12-21-2026  12-21-2026
+1718f862-f311-4cd6-a8ad-e480e8c9a46e  04fe978c  web design file                      12-20-2026  12-21-2026
+44e8fb5c-cd2d-43a9-a043-5346d085c5d8  dea82811  nginx                                12-21-2026  12-21-2026
+cd8844fa-aee6-4735-98c4-3c6f9f642123  dea82811  nginx                                12-21-2026  12-21-2026
+4072166d-feb4-4c4e-b16c-61fec09bcc24  dea82811  nginx                                12-21-2026  12-21-2026
