@@ -1,0 +1,46 @@
+{
+  "uuid": "0f533e1a-d0e9-41f8-a6b2-3769087a06fd",
+  "name": "TestGetComponentMetadata_FallbackTTLOnComponentAndModelMiss",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetComponentMetadata_FallbackTTLOnComponentAndModelMiss",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797865970290,
+  "stop": 1797865970302,
+  "statusDetails": {
+    "message": "2026/12/21 15:12:50 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:590 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.051ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `model_dbs` WHERE id = \"44444444-4444-4444-4444-444444444444\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2026/12/21 15:12:50 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:558 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.097ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"example.io/v1alpha1\" AND component->>'kind' = \"Widget\" ORDER BY `component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetComponentMetadata_FallbackTTLOnComponentAndModelMiss"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
