@@ -1,0 +1,46 @@
+{
+  "uuid": "b38c013e-ca27-487e-96e5-76cc95cdb582",
+  "name": "TestDeleteConnectionTeardownFailure/machine_context_never_assigned",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnectionTeardownFailure/machine_context_never_assigned",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797840705762,
+  "stop": 1797840705778,
+  "statusDetails": {
+    "message": "2026/12/21 08:11:45 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.101ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"ea7f2cd1-699c-4037-be0c-8d59b3bd205d\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/21 08:11:45 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.065ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"ea7f2cd1-699c-4037-be0c-8d59b3bd205d\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/21 08:11:45 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.085ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"ea7f2cd1-699c-4037-be0c-8d59b3bd205d\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/21 08:11:45 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.075ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"ea7f2cd1699c4037be0c8d59b3bd205d\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/21 08:11:45 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.079ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"ea7f2cd1699c4037be0c8d59b3bd205d\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/21 08:11:45 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:376 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.093ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"ea7f2cd1-699c-4037-be0c-8d59b3bd205d\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnectionTeardownFailure/machine_context_never_assigned"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
