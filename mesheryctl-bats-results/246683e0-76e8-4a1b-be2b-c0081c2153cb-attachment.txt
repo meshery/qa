@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 53890
+  Page: 1
+  DESIGN ID                             OWNER     NAME                        CREATED     UPDATED
+  3227b1a2-9f83-4270-bc45-3c75315d0ff7  dea82811  nginx                       12-22-2026  12-22-2026
+  c13060d7-e40a-458c-aa2f-a6770d20f7bd  dea82811  nginx                       12-22-2026  12-22-2026
+  9860eab8-5f36-4ccf-8789-9c207ba38e7c  dea82811  nginx                       12-22-2026  12-22-2026
+  07ed0efe-74bd-44c8-bec4-0cb2c5847f5a  dea82811  nginx                       12-22-2026  12-22-2026
+  eb0a9a76-feba-4ab3-be4d-d28b73cd3253  7d81cdc9  nginx-deployment            12-22-2026  12-22-2026
+  48ae0302-74fa-4bce-b676-c141c812f639  0c5fb6f8  Chaos Mesh Resilience Demo  12-22-2026  12-22-2026
+  5a27a1a0-72b9-48d1-83c4-7709a41f0a5d  0c5fb6f8  Chaos Mesh Resilience Demo  12-22-2026  12-22-2026
+  242420cf-f7e8-41e2-8a40-b85fac08fec3  0c5fb6f8  Chaos Mesh Resilience Demo  12-22-2026  12-22-2026
+  29417fcc-e36a-467f-96df-190a29d01290  dea82811  nginx                       12-22-2026  12-22-2026
+  5d1db6b5-1cc3-475b-9bf6-ed6a68cd1d1c  dea82811  nginx                       12-22-2026  12-22-2026
+--
+
+Last output:
+Total number of designs: 53890
+Page: 1
+DESIGN ID                             OWNER     NAME                        CREATED     UPDATED
+3227b1a2-9f83-4270-bc45-3c75315d0ff7  dea82811  nginx                       12-22-2026  12-22-2026
+c13060d7-e40a-458c-aa2f-a6770d20f7bd  dea82811  nginx                       12-22-2026  12-22-2026
+9860eab8-5f36-4ccf-8789-9c207ba38e7c  dea82811  nginx                       12-22-2026  12-22-2026
+07ed0efe-74bd-44c8-bec4-0cb2c5847f5a  dea82811  nginx                       12-22-2026  12-22-2026
+eb0a9a76-feba-4ab3-be4d-d28b73cd3253  7d81cdc9  nginx-deployment            12-22-2026  12-22-2026
+48ae0302-74fa-4bce-b676-c141c812f639  0c5fb6f8  Chaos Mesh Resilience Demo  12-22-2026  12-22-2026
+5a27a1a0-72b9-48d1-83c4-7709a41f0a5d  0c5fb6f8  Chaos Mesh Resilience Demo  12-22-2026  12-22-2026
+242420cf-f7e8-41e2-8a40-b85fac08fec3  0c5fb6f8  Chaos Mesh Resilience Demo  12-22-2026  12-22-2026
+29417fcc-e36a-467f-96df-190a29d01290  dea82811  nginx                       12-22-2026  12-22-2026
+5d1db6b5-1cc3-475b-9bf6-ed6a68cd1d1c  dea82811  nginx                       12-22-2026  12-22-2026
