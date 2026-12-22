@@ -1,0 +1,46 @@
+{
+  "uuid": "b891068b-82f3-45b8-9a23-f9f2a9aa0cad",
+  "name": "TestProcessConnectionRegistration_KubernetesKind_PersistConflictWithDifferentConnectionID",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestProcessConnectionRegistration_KubernetesKind_PersistConflictWithDifferentConnectionID",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797942462793,
+  "stop": 1797942463413,
+  "statusDetails": {
+    "message": "2026/12/22 12:27:43 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_register_test.go:762 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[279.005ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `k8s_contexts` (`id`,`name`,`auth`,`cluster`,`server`,`meshery_instance_id`,`kubernetes_server_id`,`deployment_type`,`version`,`updated_at`,`created_at`,`connection_id`) VALUES (\"ctx-race-id\",\"k8s-race\",\"null\",\"null\",\"\",NULL,NULL,\"\",\"\",\"2026-12-22 12:27:42.932\",\"2026-12-22 12:27:42.932\",\"e00c99da-c713-48cd-b359-8b95d59f2548\")\u001b[0m\n\r\n2026/12/22 12:27:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.269ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"0c44f2a4-e074-465f-b64b-06a4223c08d8\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProcessConnectionRegistration_KubernetesKind_PersistConflictWithDifferentConnectionID"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
