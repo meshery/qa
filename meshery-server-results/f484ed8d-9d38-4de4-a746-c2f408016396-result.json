@@ -1,0 +1,46 @@
+{
+  "uuid": "f484ed8d-9d38-4de4-a746-c2f408016396",
+  "name": "TestConvertFileToDesign_HelmDisabledResources/generated_annotation_when_spelling_out_the_default_namespace",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConvertFileToDesign_HelmDisabledResources/generated_annotation_when_spelling_out_the_default_namespace",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797972216117,
+  "stop": 1797972216440,
+  "statusDetails": {
+    "message": "2026/12/22 20:43:36 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/connection/connection_helper.go:60 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.094ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/22 20:43:36 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta2/model/model_helper.go:75 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.115ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `model_dbs` WHERE id = \"3c43ca9e-c426-7ef1-e413-e0e6b5dd412c\" and connection_id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2026/12/22 20:43:36 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/category/category_helper.go:63 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.083ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1\n\r\n2026/12/22 20:43:36 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta3/component/component_helper.go:76 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[246.759ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `component_definition_dbs` (`id`,`schema_version`,`version`,`display_name`,`description`,`format`,`styles`,`capabilities`,`status`,`metadata`,`configuration`,`component`,`created_at`,`updated_at`,`deleted_at`,`model_id`) VALUES (\"c33efe46-dbf5-45a2-8765-cfe41377b354\",\"core.meshery.io/v1beta1\",\"\",\"Deployment\",\"\",\"\",\"{\"\"background-color\"\":\"\"#123456\"\",\"\"primaryColor\"\":\"\"#123456\"\",\"\"shape\"\":\"\"round-rectangle\"\",\"\"svgColor\"\":\"\"\"\",\"\"svgComplete\"\":\"\"\"\",\"\"svgWhite\"\":\"\"\"\"}\",NULL,\"enabled\",\"{\"\"configurationUISchema\"\":\"\"\"\",\"\"genealogy\"\":\"\"\"\",\"\"instanceDetails\"\":null,\"\"isAnnotation\"\":false,\"\"isNamespaced\"\":true,\"\"published\"\":false}\",NULL,\"{\"\"version\"\":\"\"apps/v1\"\",\"\"kind\"\":\"\"Deployment\"\",\"\"schema\"\":\"\"{\\\"\"properties\\\"\":{}}\"\"}\",\"2026-12-22 20:43:36.14\",\"2026-12-22 20:43:36.14\",NULL,\"3c43ca9e-c426-7ef1-e413-e0e6b5dd412c\")\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConvertFileToDesign_HelmDisabledResources/generated_annotation_when_spelling_out_the_default_namespace"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
