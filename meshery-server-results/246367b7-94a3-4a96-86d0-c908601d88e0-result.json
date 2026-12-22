@@ -1,0 +1,46 @@
+{
+  "uuid": "246367b7-94a3-4a96-86d0-c908601d88e0",
+  "name": "TestPersistStoreUpdateFreshness/missing_live_version",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistStoreUpdateFreshness/missing_live_version",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797973851898,
+  "stop": 1797973851939,
+  "statusDetails": {
+    "message": "2026/12/22 21:10:51 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:640 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[2.331ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1242: stored resourceVersion=\"\" binaryData=\"\"\n    meshsync_events_test.go:1250: stored resourceVersion=\"\" binaryData=\"\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistStoreUpdateFreshness/missing_live_version"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
