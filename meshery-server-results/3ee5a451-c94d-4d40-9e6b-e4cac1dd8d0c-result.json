@@ -1,0 +1,46 @@
+{
+  "uuid": "3ee5a451-c94d-4d40-9e6b-e4cac1dd8d0c",
+  "name": "TestDeleteConnectionUntrackedMachine",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnectionUntrackedMachine",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1797971154059,
+  "stop": 1797971154087,
+  "statusDetails": {
+    "message": "2026/12/22 20:25:54 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.154ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"130ecd06-cb66-fa53-8563-41624ff5547c\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/22 20:25:54 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.116ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"130ecd06-cb66-fa53-8563-41624ff5547c\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/22 20:25:54 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.100ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"130ecd06-cb66-fa53-8563-41624ff5547c\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/22 20:25:54 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.101ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"130ecd06cb66fa53856341624ff5547c\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/22 20:25:54 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.092ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"130ecd06cb66fa53856341624ff5547c\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/22 20:25:54 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:376 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.130ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"130ecd06-cb66-fa53-8563-41624ff5547c\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnectionUntrackedMachine"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
