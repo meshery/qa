@@ -1,0 +1,46 @@
+{
+  "uuid": "b7cb336f-bb6a-4374-9188-d2663d63fd39",
+  "name": "TestRootCmdDashboardContextPropagation/cancelling_RootCmd_context_cancels_Kubernetes_endpoint_lookup",
+  "fullName": "github.com/meshery/meshery/mesheryctl/internal/cli/root::TestRootCmdDashboardContextPropagation/cancelling_RootCmd_context_cancels_Kubernetes_endpoint_lookup",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798067778773,
+  "stop": 1798067778800,
+  "statusDetails": {
+    "message": "Error: Get \"http://127.0.0.1:33741/api/v1/namespaces/meshery/services/meshery\": context canceled | Short Description: Error discovering service | Probable Cause: Network not reachable to the service | Suggested Remediation: Make sure the endpoint is reachable\nUsage:\n  mesheryctl system dashboard [flags]\n\nExamples:\n\n// Open Meshery UI in browser\nmesheryctl system dashboard\n\n// Open Meshery UI in browser and use port-forwarding (if default port is taken already)\nmesheryctl system dashboard --port-forward\n\n// Open Meshery UI in browser and use port-forwarding, listen on port 9081 locally, forwarding traffic to meshery server in the pod\nmesheryctl system dashboard --port-forward -p 9081\n\n// (optional) skip opening of MesheryUI in browser.\nmesheryctl system dashboard --skip-browser\n\nNote: Meshery's web-based user interface is embedded in Meshery Server and is available as soon as Meshery starts. The location and port that Meshery UI is exposed varies depending upon your mode of deployment. See accessing \\\"Meshery UI\\\" for additional deployment-specific options: https://docs.meshery.io/installation/accessing-meshery-ui.\n\nFlags:\n  -h, --help           help for dashboard\n  -p, --port int       (optional) Local port for forwarding to the server in the Pod. If the default port is in use and --port is not specified, an available port is chosen. (default 9081)\n      --port-forward   (optional) Use port forwarding to access Meshery UI\n      --skip-browser   (optional) skip opening of MesheryUI in browser.\n\nGlobal Flags:\n      --config string    path to config file (default \"/home/runner/.meshery/config.yaml\")\n  -c, --context string   (optional) temporarily change the current context.\n  -v, --verbose          verbose output\n  -y, --yes              (optional) assume yes for user interactive prompts."
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mesheryctl/internal"
+    },
+    {
+      "name": "suite",
+      "value": "mesheryctl/internal/cli/root"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestRootCmdDashboardContextPropagation/cancelling_RootCmd_context_cancels_Kubernetes_endpoint_lookup"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
