@@ -1,0 +1,46 @@
+{
+  "uuid": "872c1c68-01bb-4aba-857b-d3711896e13b",
+  "name": "TestProcessConnectionRegistration_KubernetesKindFullLifecycleFromSaveK8sContext",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestProcessConnectionRegistration_KubernetesKindFullLifecycleFromSaveK8sContext",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798031047552,
+  "stop": 1798031047792,
+  "statusDetails": {
+    "message": "2026/12/23 13:04:07 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_register_test.go:648 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[212.733ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `connections` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 13:04:07 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.175ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"2790391b-6088-f615-bba4-f1b21da92766\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/23 13:04:07 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:107 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.125ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"2790391b6088f615bba4f1b21da92766\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/23 13:04:07 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.119ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"2790391b-6088-f615-bba4-f1b21da92766\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProcessConnectionRegistration_KubernetesKindFullLifecycleFromSaveK8sContext"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

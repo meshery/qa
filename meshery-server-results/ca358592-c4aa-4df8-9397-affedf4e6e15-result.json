@@ -1,0 +1,46 @@
+{
+  "uuid": "ca358592-c4aa-4df8-9397-affedf4e6e15",
+  "name": "TestProcessConnectionRegistration_RemoteProviderUsesConnectionUUIDEvenWithMetadataContextID",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestProcessConnectionRegistration_RemoteProviderUsesConnectionUUIDEvenWithMetadataContextID",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798031046693,
+  "stop": 1798031047552,
+  "statusDetails": {
+    "message": "2026/12/23 13:04:07 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_register_test.go:558 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[344.364ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `connections` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 13:04:07 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_register_test.go:558 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[223.547ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `events` (`acted_upon` text,`action` text,`category` text,`created_at` datetime,`deleted_at` datetime,`description` text,`id` text,`metadata` blob,`operation_id` text,`severity` text,`status` text,`system_id` text,`updated_at` datetime,`owner` text,`idempotency_key` text,`correlation_key` text,`occurrence_count` integer,`first_seen_at` datetime,`last_seen_at` datetime,`resolved_at` datetime,`source` text,`type` text,`specversion` text,`trace_id` text,`parent_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 13:04:07 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:107 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.315ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"42f4db09-4f9a-4ad7-a2d1-7d319e2758d6\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/23 13:04:07 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.176ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"42f4db09-4f9a-4ad7-a2d1-7d319e2758d6\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProcessConnectionRegistration_RemoteProviderUsesConnectionUUIDEvenWithMetadataContextID"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
