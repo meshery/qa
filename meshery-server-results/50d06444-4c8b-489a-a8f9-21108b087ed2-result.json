@@ -1,0 +1,46 @@
+{
+  "uuid": "50d06444-4c8b-489a-a8f9-21108b087ed2",
+  "name": "TestFilterPOSTResponseCarriesUnsavedFilter",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestFilterPOSTResponseCarriesUnsavedFilter",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798066303564,
+  "stop": 1798066304529,
+  "statusDetails": {
+    "message": "2026/12/23 22:51:44 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[374.642ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `policy_definitions` (`id` text,`kind` text,`version` text,`modelID` text,`sub_type` text,`expression` blob,`created_at` datetime,`updated_at` datetime,PRIMARY KEY (`id`),CONSTRAINT `fk_policy_definitions_model` FOREIGN KEY (`modelID`) REFERENCES `model_dbs`(`id`))\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestFilterPOSTResponseCarriesUnsavedFilter"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
