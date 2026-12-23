@@ -1,0 +1,46 @@
+{
+  "uuid": "6fc974d6-59c2-40f1-ac9b-0a2e9b7baded",
+  "name": "TestGetConnectionsByKind_NilProvider_ReturnsInternalServerError",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestGetConnectionsByKind_NilProvider_ReturnsInternalServerError",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798002918505,
+  "stop": 1798002919287,
+  "statusDetails": {
+    "message": "2026/12/23 05:15:18 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[241.527ms] \u001b[33m[rows:0]\u001b[35m CREATE INDEX `idx_events_owner_idempotency_key` ON `events`(`owner`,`idempotency_key`)\u001b[0m\n\r\n2026/12/23 05:15:19 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[514.751ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `k8s_contexts` (`id` text,`name` text,`auth` text,`cluster` text,`server` text,`meshery_instance_id` text,`kubernetes_server_id` text,`deployment_type` text,`version` text,`updated_at` datetime,`created_at` datetime,`connection_id` text,PRIMARY KEY (`id`))\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetConnectionsByKind_NilProvider_ReturnsInternalServerError"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

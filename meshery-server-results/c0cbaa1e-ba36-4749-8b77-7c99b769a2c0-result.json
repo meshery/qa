@@ -1,0 +1,46 @@
+{
+  "uuid": "c0cbaa1e-ba36-4749-8b77-7c99b769a2c0",
+  "name": "TestConvertFileToDesign_HelmDisabledResources/two_flags_in_the_same_block",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConvertFileToDesign_HelmDisabledResources/two_flags_in_the_same_block",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798003007641,
+  "stop": 1798003008093,
+  "statusDetails": {
+    "message": "2026/12/23 05:16:48 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[380.333ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `component_definition_dbs` (`id` text,`schema_version` text,`version` text,`display_name` text,`description` text,`format` text,`styles` blob,`capabilities` blob,`status` text,`metadata` blob,`configuration` blob,`component` blob,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`model_id` text,PRIMARY KEY (`id`),CONSTRAINT `fk_component_definition_dbs_model` FOREIGN KEY (`model_id`) REFERENCES `model_dbs`(`id`))\u001b[0m\n\r\n2026/12/23 05:16:48 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/connection/connection_helper.go:60 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.129ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/23 05:16:48 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta2/model/model_helper.go:75 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.120ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `model_dbs` WHERE id = \"3c43ca9e-c426-7ef1-e413-e0e6b5dd412c\" and connection_id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2026/12/23 05:16:48 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/category/category_helper.go:63 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.112ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConvertFileToDesign_HelmDisabledResources/two_flags_in_the_same_block"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

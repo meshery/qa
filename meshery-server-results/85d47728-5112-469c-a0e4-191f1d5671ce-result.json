@@ -1,0 +1,46 @@
+{
+  "uuid": "85d47728-5112-469c-a0e4-191f1d5671ce",
+  "name": "TestProcessConnectionRegistration_KubernetesKindFreshRegistrationWithPersistedContext",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestProcessConnectionRegistration_KubernetesKindFreshRegistrationWithPersistedContext",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798002929717,
+  "stop": 1798002930220,
+  "statusDetails": {
+    "message": "2026/12/23 05:15:29 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_register_test.go:305 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[230.417ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `events` (`acted_upon` text,`action` text,`category` text,`created_at` datetime,`deleted_at` datetime,`description` text,`id` text,`metadata` blob,`operation_id` text,`severity` text,`status` text,`system_id` text,`updated_at` datetime,`owner` text,`idempotency_key` text,`correlation_key` text,`occurrence_count` integer,`first_seen_at` datetime,`last_seen_at` datetime,`resolved_at` datetime,`source` text,`type` text,`specversion` text,`trace_id` text,`parent_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 05:15:30 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_register_test.go:305 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[239.815ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `k8s_contexts` (`id` text,`name` text,`auth` text,`cluster` text,`server` text,`meshery_instance_id` text,`kubernetes_server_id` text,`deployment_type` text,`version` text,`updated_at` datetime,`created_at` datetime,`connection_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 05:15:30 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:107 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.232ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"persisted-context-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/23 05:15:30 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.152ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"f6e38b51-e5a2-4a62-8eea-2ff059005d40\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProcessConnectionRegistration_KubernetesKindFreshRegistrationWithPersistedContext"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
