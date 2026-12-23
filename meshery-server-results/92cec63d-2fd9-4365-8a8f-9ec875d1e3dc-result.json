@@ -1,0 +1,46 @@
+{
+  "uuid": "92cec63d-2fd9-4365-8a8f-9ec875d1e3dc",
+  "name": "TestDeleteMesheryPattern_ConcurrentDeletes/same_design",
+  "fullName": "github.com/meshery/meshery/server/models::TestDeleteMesheryPattern_ConcurrentDeletes/same_design",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798069175342,
+  "stop": 1798069177039,
+  "statusDetails": {
+    "message": "2026/12/23 23:39:35 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister_test.go:197 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[224.452ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_patterns` (`id`,`name`,`pattern_file`,`location`,`visibility`,`catalog_data`,`type`,`source_content`,`updated_at`,`created_at`,`view_count`,`share_count`,`download_count`,`clone_count`,`deployment_count`,`workspace_id`,`org_id`) VALUES (\"4a8d2c54-a3b6-4882-904d-eb89fb92a204\",\"persister-test\",\"name: persister-test\nid: 00000000-0000-0000-0000-000000000000\nschemaVersion: designs.meshery.io/v1beta1\nversion: 0.0.1\ncomponents: []\nrelationships: []\n\",\"{\"\"host\"\":\"\"github.com\"\",\"\"path\"\":\"\"demo.yaml\"\"}\",\"public\",\"{\"\"publishedVersion\"\":\"\"\"\",\"\"compatibility\"\":null,\"\"patternCaveats\"\":\"\"stored caveats\"\",\"\"patternInfo\"\":\"\"stored info\"\",\"\"type\"\":\"\"\"\"}\",\"Kubernetes Manifest\",\"<binary>\",\"2025-01-02 03:04:05\",\"2025-01-02 03:04:05\",5,0,0,2,0,\"00000000-0000-0000-0000-000000000000\",\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/23 23:39:36 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister_test.go:197 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[222.580ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_patterns` (`id`,`name`,`pattern_file`,`location`,`visibility`,`catalog_data`,`type`,`source_content`,`updated_at`,`created_at`,`view_count`,`share_count`,`download_count`,`clone_count`,`deployment_count`,`workspace_id`,`org_id`) VALUES (\"97f5b369-b09e-479b-949f-e360d5ff2888\",\"persister-test\",\"name: persister-test\nid: 00000000-0000-0000-0000-000000000000\nschemaVersion: designs.meshery.io/v1beta1\nversion: 0.0.1\ncomponents: []\nrelationships: []\n\",\"{\"\"host\"\":\"\"github.com\"\",\"\"path\"\":\"\"demo.yaml\"\"}\",\"public\",\"{\"\"publishedVersion\"\":\"\"\"\",\"\"compatibility\"\":null,\"\"patternCaveats\"\":\"\"stored caveats\"\",\"\"patternInfo\"\":\"\"stored info\"\",\"\"type\"\":\"\"\"\"}\",\"Kubernetes Manifest\",\"<binary>\",\"2025-01-02 03:04:05\",\"2025-01-02 03:04:05\",5,0,0,2,0,\"00000000-0000-0000-0000-000000000000\",\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/23 23:39:36 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[229.009ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"97f5b369-b09e-479b-949f-e360d5ff2888\"\u001b[0m\n\r\n2026/12/23 23:39:36 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[329.079ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"97f5b369-b09e-479b-949f-e360d5ff2888\"\u001b[0m\n\r\n2026/12/23 23:39:37 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[230.100ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"fcc4712c-fc64-4811-a0f2-5eda8ce18508\"\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteMesheryPattern_ConcurrentDeletes/same_design"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

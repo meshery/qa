@@ -1,0 +1,46 @@
+{
+  "uuid": "390a6a12-c59d-44b1-b1d5-a473bec0469a",
+  "name": "TestGetAllMeshmodelComponentsDistinguishesEmptyRegistryFromReadFailure",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestGetAllMeshmodelComponentsDistinguishesEmptyRegistryFromReadFailure",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798069085827,
+  "stop": 1798069086589,
+  "statusDetails": {
+    "message": "2026/12/23 23:38:06 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[215.214ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `relationship_definition_dbs` (`id` text,`capabilities` blob,`evaluation_query` text,`kind` text,`metadata` blob,`model` blob,`model_id` text,`schema_version` text,`selectors` blob,`sub_type` text,`status` text,`type` text,`version` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 23:38:06 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/v1beta1/component_filter.go:155 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.090ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `component_definition_dbs` JOIN model_dbs ON component_definition_dbs.model_id = model_dbs.id JOIN category_dbs ON model_dbs.category_id = category_dbs.id JOIN connections ON connections.id = model_dbs.connection_id WHERE component_definition_dbs.status = \"enabled\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetAllMeshmodelComponentsDistinguishesEmptyRegistryFromReadFailure"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

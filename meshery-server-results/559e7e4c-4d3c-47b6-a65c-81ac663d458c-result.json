@@ -1,0 +1,46 @@
+{
+  "uuid": "559e7e4c-4d3c-47b6-a65c-81ac663d458c",
+  "name": "TestUpdateConnectionById_NilSystemID_DoesNotPanic",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestUpdateConnectionById_NilSystemID_DoesNotPanic",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798069092267,
+  "stop": 1798069093733,
+  "statusDetails": {
+    "message": "2026/12/23 23:38:13 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[593.727ms] \u001b[33m[rows:0]\u001b[35m CREATE INDEX `idx_events_owner_idempotency_key` ON `events`(`owner`,`idempotency_key`)\u001b[0m\n\r\n2026/12/23 23:38:13 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[379.328ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `k8s_contexts` (`id` text,`name` text,`auth` text,`cluster` text,`server` text,`meshery_instance_id` text,`kubernetes_server_id` text,`deployment_type` text,`version` text,`updated_at` datetime,`created_at` datetime,`connection_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/23 23:38:13 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.245ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"8b336784-09d7-4f2a-8c8d-cc365beb59d2\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/23 23:38:13 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.198ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"8b336784-09d7-4f2a-8c8d-cc365beb59d2\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/23 23:38:13 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.152ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"8b336784-09d7-4f2a-8c8d-cc365beb59d2\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/23 23:38:13 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.085ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"8b33678409d74f2a8c8dcc365beb59d2\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/23 23:38:13 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.086ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"8b33678409d74f2a8c8dcc365beb59d2\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestUpdateConnectionById_NilSystemID_DoesNotPanic"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
