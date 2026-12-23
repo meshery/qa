@@ -1,0 +1,37 @@
+{
+  "uuid": "e3138afb-621a-4bd5-a35b-6f17da6989f2",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798057253833,
+  "stop": 1798057253834,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 54064\n  Page: 1\n  DESIGN ID                             OWNER     NAME                     CREATED     UPDATED\n  ad7b1205-3a2e-4352-b7ec-b57174066bf2  dea82811  nginx                    12-23-2026  12-23-2026\n  c1d62fe9-9ecd-47f8-9b45-05a70071918a  dea82811  nginx                    12-23-2026  12-23-2026\n  7a007472-7b73-4fce-80d7-40d639838baf  dea82811  nginx                    12-23-2026  12-23-2026\n  843b0256-1980-4e43-a4e6-20fa99e51d5a  935fafe0  nginx-demo               12-23-2026  12-23-2026\n  1f8b32a4-1c1e-4413-9980-a0aaf5efa522  935fafe0  nginx-demo               12-23-2026  12-23-2026\n  707afb66-96f4-42de-a0cc-4e492bcad53f  dea82811  nginx                    12-23-2026  12-23-2026\n  a56da013-7ff9-4b54-871f-728a45cb3c98  dea82811  nginx                    12-23-2026  12-23-2026\n  124f5def-7215-49cf-b370-c4ffafca014b  1d1080ed  Configuring Prometheus-  12-23-2026  12-23-2026\n  7dbce1be-1425-4d2d-9f69-caa362555d40  dea82811  nginx                    12-23-2026  12-23-2026\n  f3d85967-83bb-4ff6-a549-387f60d8ec03  dea82811  nginx                    12-23-2026  12-23-2026\n--\n\nLast output:\nTotal number of designs: 54064\nPage: 1\nDESIGN ID                             OWNER     NAME                     CREATED     UPDATED\nad7b1205-3a2e-4352-b7ec-b57174066bf2  dea82811  nginx                    12-23-2026  12-23-2026\nc1d62fe9-9ecd-47f8-9b45-05a70071918a  dea82811  nginx                    12-23-2026  12-23-2026\n7a007472-7b73-4fce-80d7-40d639838baf  dea82811  nginx                    12-23-2026  12-23-2026\n843b0256-1980-4e43-a4e6-20fa99e51d5a  935fafe0  nginx-demo               12-23-2026  12-23-2026\n1f8b32a4-1c1e-4413-9980-a0aaf5efa522  935fafe0  nginx-demo               12-23-2026  12-23-2026\n707afb66-96f4-42de-a0cc-4e492bcad53f  dea82811  nginx                    12-23-2026  12-23-2026\na56da013-7ff9-4b54-871f-728a45cb3c98  dea82811  nginx                    12-23-2026  12-23-2026\n124f5def-7215-49cf-b370-c4ffafca014b  1d1080ed  Configuring Prometheus-  12-23-2026  12-23-2026\n7dbce1be-1425-4d2d-9f69-caa362555d40  dea82811  nginx                    12-23-2026  12-23-2026\nf3d85967-83bb-4ff6-a549-387f60d8ec03  dea82811  nginx                    12-23-2026  12-23-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "e3138afb-621a-4bd5-a35b-6f17da6989f2-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
