@@ -1,0 +1,37 @@
+{
+  "uuid": "dc607899-dc56-4560-a056-671cc691b44c",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1797988814854,
+  "stop": 1797988814855,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 53905\n  Page: 1\n  DESIGN ID                             OWNER     NAME             CREATED     UPDATED\n  85206bed-299d-4870-8df1-e011fe86d613  dea82811  nginx            12-23-2026  12-23-2026\n  c5d1baee-47a5-4003-b4f0-5d98920de22e  dea82811  nginx            12-23-2026  12-23-2026\n  14aa9ca6-15e8-4240-8784-82b1fbfe7a2c  14560fb0  Untitled Design  12-22-2026  12-22-2026\n  c93c37c6-1d25-4e61-9380-0ecee7c4b7fe  395d0215  my-first-design  12-05-2026  12-22-2026\n  66f9ff27-3766-4736-a307-dcfb52d3578e  dea82811  nginx            12-22-2026  12-22-2026\n  f2fb3b80-65fa-475f-9588-dd8db9d420fb  dea82811  nginx            12-22-2026  12-22-2026\n  92f4d9d8-784d-4476-b1c9-cef5122cfb18  dea82811  nginx            12-22-2026  12-22-2026\n  9ac376d7-abde-4098-a8a7-9a19da2f56fd  dea82811  nginx            12-22-2026  12-22-2026\n  b86dd2e6-ab86-43c4-a468-36ad7bb01d9a  dea82811  nginx            12-22-2026  12-22-2026\n  f25c852a-1366-4355-8ddd-4e5c992cab6a  dea82811  nginx            12-22-2026  12-22-2026\n--\n\nLast output:\nTotal number of designs: 53905\nPage: 1\nDESIGN ID                             OWNER     NAME             CREATED     UPDATED\n85206bed-299d-4870-8df1-e011fe86d613  dea82811  nginx            12-23-2026  12-23-2026\nc5d1baee-47a5-4003-b4f0-5d98920de22e  dea82811  nginx            12-23-2026  12-23-2026\n14aa9ca6-15e8-4240-8784-82b1fbfe7a2c  14560fb0  Untitled Design  12-22-2026  12-22-2026\nc93c37c6-1d25-4e61-9380-0ecee7c4b7fe  395d0215  my-first-design  12-05-2026  12-22-2026\n66f9ff27-3766-4736-a307-dcfb52d3578e  dea82811  nginx            12-22-2026  12-22-2026\nf2fb3b80-65fa-475f-9588-dd8db9d420fb  dea82811  nginx            12-22-2026  12-22-2026\n92f4d9d8-784d-4476-b1c9-cef5122cfb18  dea82811  nginx            12-22-2026  12-22-2026\n9ac376d7-abde-4098-a8a7-9a19da2f56fd  dea82811  nginx            12-22-2026  12-22-2026\nb86dd2e6-ab86-43c4-a468-36ad7bb01d9a  dea82811  nginx            12-22-2026  12-22-2026\nf25c852a-1366-4355-8ddd-4e5c992cab6a  dea82811  nginx            12-22-2026  12-22-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "dc607899-dc56-4560-a056-671cc691b44c-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
