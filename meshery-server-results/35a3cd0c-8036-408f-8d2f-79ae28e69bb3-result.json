@@ -1,0 +1,46 @@
+{
+  "uuid": "35a3cd0c-8036-408f-8d2f-79ae28e69bb3",
+  "name": "TestDeleteConnection_KubernetesKindRegisteredState_TransitionsToDeleted",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_KubernetesKindRegisteredState_TransitionsToDeleted",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798024089571,
+  "stop": 1798024089601,
+  "statusDetails": {
+    "message": "2026/12/23 11:08:09 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/events_persister.go:141 \u001b[35;1mattempt to write a readonly database\n\u001b[0m\u001b[33m[8.571ms] \u001b[34;1m[rows:0]\u001b[0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"00000000-0000-0000-0000-000000000000\",\"flush\",\"meshsync\",\"2026-12-23 11:08:09.566\",NULL,\"No Kubernetes context specified, please choose a context from context switcher\",\"97a05f59-1e36-495a-acd2-2ca8bf960b3e\",NULL,\"efef843b-e80b-491c-89fa-1b506c1342ca\",\"error\",\"unread\",\"00000000-0000-0000-0000-000000000000\",\"2026-12-23 11:08:09.567\",NULL,NULL,NULL,NULL,NULL,NULL,NULL,\"meshery-server\",NULL,NULL,NULL,NULL)\n\r\n2026/12/23 11:08:09 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.151ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"c3d04c0b-cc89-4405-83eb-c355bca26676\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/23 11:08:09 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:376 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.151ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"c3d04c0b-cc89-4405-83eb-c355bca26676\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_KubernetesKindRegisteredState_TransitionsToDeleted"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
