@@ -1,0 +1,46 @@
+{
+  "uuid": "89ed8336-c8c2-4f8e-910b-15c80f3e8580",
+  "name": "TestLoadTestHandler_ClientDisconnect_NoPanic/RealHTTPServerDisconnect",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestLoadTestHandler_ClientDisconnect_NoPanic/RealHTTPServerDisconnect",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798119213482,
+  "stop": 1798119214686,
+  "statusDetails": {
+    "message": "{\"ts\":1798119213.483777,\"level\":\"info\",\"r\":8465,\"file\":\"httprunner.go\",\"line\":121,\"msg\":\"Starting http test\",\"run\":0,\"url\":\"http://127.0.0.1:37761\",\"threads\":1,\"qps\":\"5.0\",\"warmup\":\"parallel\",\"conn-reuse\":\"\"}\nStarting at 5 qps with 1 thread(s) [gomax 4] for 1s : 5 calls each (total 5)\n{\"ts\":1798119214.486215,\"level\":\"info\",\"r\":8465,\"file\":\"periodic.go\",\"line\":882,\"msg\":\"T000 ended after 1.001134308s : 5 calls. qps=4.994334885984149\"}\nEnded after 1.001264898s : 5 calls. qps=4.9937\n{\"ts\":1798119214.486421,\"level\":\"info\",\"r\":8465,\"file\":\"periodic.go\",\"line\":598,\"msg\":\"Run ended\",\"run\":0,\"elapsed\":1001264898,\"calls\":5,\"qps\":4.99368349972856}\nSleep times : count 4 avg 0.24884712 +/- 0.0003293 min 0.248373551 max 0.249254304 sum 0.995388478\nAggregated Function Time : count 5 avg 0.0007635094 +/- 0.0001391 min 0.000534009 max 0.000947599 sum 0.003817547\n# range, mid point, percentile, count\n>= 0.000534009 <= 0.000947599 , 0.000740804 , 100.00, 5\n# target 50% 0.000689105\n# target 75% 0.000818352\n# target 90% 0.0008959\n# target 99% 0.000942429\n# target 99.9% 0.000947082\nError cases : no data\n# Socket and IP used for each connection:\n[0]   1 socket used, resolved to 127.0.0.1:37761, connection timing : count 1 avg 0.000493424 +/- 0 min 0.000493424 max 0.000493424 sum 0.000493424\nConnection time histogram (s) : count 1 avg 0.000493424 +/- 0 min 0.000493424 max 0.000493424 sum 0.000493424\n# range, mid point, percentile, count\n>= 0.000493424 <= 0.000493424 , 0.000493424 , 100.00, 1\n# target 50% 0.000493424\n# target 75% 0.000493424\n# target 90% 0.000493424\n# target 99% 0.000493424\n# target 99.9% 0.000493424\nSockets used: 1 (for perfect keepalive, would be 1)\nUniform: false, Jitter: false, Catchup allowed: true\nIP addresses distribution:\n127.0.0.1:37761: 1\nCode 200 : 5 (100.0 %)\nResponse Header Sizes : count 5 avg 0 +/- 0 min 0 max 0 sum 0\nResponse Body/Total Sizes : count 5 avg 0 +/- 0 min 0 max 0 sum 0"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestLoadTestHandler_ClientDisconnect_NoPanic/RealHTTPServerDisconnect"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
