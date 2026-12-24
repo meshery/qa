@@ -1,0 +1,46 @@
+{
+  "uuid": "f10b3127-c8c8-4b9d-b6b1-745044f051dd",
+  "name": "TestExtensionMutationPersistenceFailureRestoresInMemoryState",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestExtensionMutationPersistenceFailureRestoresInMemoryState",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798112678028,
+  "stop": 1798112678034,
+  "statusDetails": {
+    "message": "2026/12/24 11:44:38 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/capabilities_persister.go:31 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.069ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `user_capabilities` WHERE id = \"a449604d-3f10-58f4-95ff-a9385c2fad6a\" ORDER BY `user_capabilities`.`id` LIMIT 1\n\r\n2026/12/24 11:44:38 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/capabilities_persister.go:61 \u001b[35;1mcapabilities write rejected\n\u001b[0m\u001b[33m[0.227ms] \u001b[34;1m[rows:0]\u001b[0m UPDATE `user_capabilities` SET `id`=\"a449604d-3f10-58f4-95ff-a9385c2fad6a\",`capabilities`=\"{\"\"providerType\"\":\"\"local\"\",\"\"providerName\"\":\"\"Local\"\",\"\"providerDescription\"\":[\"\"Built-in - no external services required\"\",\"\"On-disk persistence for designs, filters, and credentials\"\",\"\"Anonymous, single-user session (no login)\"\",\"\"Always free, always available\"\"],\"\"extensions\"\":{\"\"navigator\"\":[{\"\"title\"\":\"\"kanvas\"\",\"\"href\"\":{\"\"uri\"\":\"\"/kanvas\"\"},\"\"component\"\":\"\"/provider/navigator/kanvas/index.js\"\",\"\"allowedTo\"\":{\"\"designer\"\":{}}},{\"\"title\"\":\"\"snapshot\"\",\"\"href\"\":{\"\"uri\"\":\"\"/snapshot\"\"},\"\"component\"\":\"\"/provider/navigator/snapshot/index.js\"\",\"\"allowedTo\"\":{\"\"designer\"\":{}}}]},\"\"capabilities\"\":[{\"\"feature\"\":\"\"persist-meshery-patterns\"\"},{\"\"feature\"\":\"\"persist-meshery-applications\"\"},{\"\"feature\"\":\"\"persist-meshery-filters\"\"},{\"\"feature\"\":\"\"persist-credentials\"\"}],\"\"restrictedAccess\"\":{\"\"isMesheryUIRestricted\"\":false,\"\"allowedComponents\"\":{\"\"navigator\"\":{\"\"lifecycle\"\":{},\"\"configuration\"\":{}},\"\"header\"\":{}}}}\" WHERE id = \"a449604d-3f10-58f4-95ff-a9385c2fad6a\"\n\r\n2026/12/24 11:44:38 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/capabilities_persister.go:61 \u001b[35;1mcapabilities write rejected\n\u001b[0m\u001b[33m[0.295ms] \u001b[34;1m[rows:0]\u001b[0m UPDATE `user_capabilities` SET `id`=\"a449604d-3f10-58f4-95ff-a9385c2fad6a\",`capabilities`=\"{\"\"providerType\"\":\"\"local\"\",\"\"providerName\"\":\"\"Local\"\",\"\"providerDescription\"\":[\"\"Built-in - no external services required\"\",\"\"On-disk persistence for designs, filters, and credentials\"\",\"\"Anonymous, single-user session (no login)\"\",\"\"Always free, always available\"\"],\"\"extensions\"\":{},\"\"capabilities\"\":[{\"\"feature\"\":\"\"persist-meshery-patterns\"\"},{\"\"feature\"\":\"\"persist-meshery-applications\"\"},{\"\"feature\"\":\"\"persist-meshery-filters\"\"},{\"\"feature\"\":\"\"persist-credentials\"\"}],\"\"restrictedAccess\"\":{\"\"isMesheryUIRestricted\"\":false,\"\"allowedComponents\"\":{\"\"navigator\"\":{\"\"lifecycle\"\":{},\"\"configuration\"\":{}},\"\"header\"\":{}}}}\" WHERE id = \"a449604d-3f10-58f4-95ff-a9385c2fad6a\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestExtensionMutationPersistenceFailureRestoresInMemoryState"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
