@@ -40,6 +40,10 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v6.0.2
+        with:
+          # A queued run must start from the branch tip, not from the commit that
+          # triggered it, or it misses the history commit of the previous run.
+          ref: ${{ github.ref_name }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v6.4.0
@@ -64,7 +68,7 @@ jobs:
       - name: Cap Allure trend history (post-generate)
         run: bash ./cap-history.sh
 
-      - name: Commit & push updated history
+      - name: Commit updated history
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "chore: update allure history"
@@ -72,6 +76,25 @@ jobs:
           file_pattern: history.jsonl
           commit_user_name: meshery-ci
           commit_user_email: ci@meshery.io
+          skip_fetch: true
+          skip_push: true
+
+      # Test results keep landing on the branch while the report is being built,
+      # so rebase the history commit onto the current tip before pushing it.
+      - name: Push updated history
+        env:
+          BRANCH: ${{ github.ref_name }}
+          GIT_COMMITTER_NAME: meshery-ci
+          GIT_COMMITTER_EMAIL: ci@meshery.io
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase --autostash origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            echo "Attempt $attempt to push history.jsonl failed."
+            git rebase --abort 2>/dev/null || true
+          done
+          exit 1
 
       - name: Setup Pages
         uses: actions/configure-pages@v6.0.0
