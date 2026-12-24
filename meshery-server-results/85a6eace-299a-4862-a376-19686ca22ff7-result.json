@@ -1,0 +1,46 @@
+{
+  "uuid": "85a6eace-299a-4862-a376-19686ca22ff7",
+  "name": "TestGetConnectionsPageSizeAllWithTiedCreatedAt",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestGetConnectionsPageSizeAllWithTiedCreatedAt",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798121513644,
+  "stop": 1798121516379,
+  "statusDetails": {
+    "message": "2026/12/24 14:11:54 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_pagesize_all_test.go:207 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[203.682ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `environment_connection_mappings` (`connection_id` text,`created_at` datetime,`deleted_at` datetime,`environment_id` text,`id` text,`updated_at` datetime,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/24 14:11:55 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_pagesize_all_test.go:295 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[335.951ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `connections` (`id`,`name`,`description`,`url`,`credential_id`,`type`,`sub_type`,`kind`,`model_reference`,`connection_schema`,`credential_schema`,`metadata`,`status`,`owner`,`created_at`,`updated_at`,`deleted_at`,`styles`,`transition_map`,`organization_id`) VALUES (\"78de9abc-9737-4c86-a609-194a58c91f52\",\"cluster-010\",NULL,NULL,NULL,\"\",\"\",\"kubernetes\",NULL,\"null\",\"null\",\"null\",\"connected\",NULL,\"2026-12-24 13:11:54.108\",\"2026-12-24 13:11:54.108\",NULL,NULL,NULL,\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/24 14:11:55 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_pagesize_all_test.go:295 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[304.927ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `connections` (`id`,`name`,`description`,`url`,`credential_id`,`type`,`sub_type`,`kind`,`model_reference`,`connection_schema`,`credential_schema`,`metadata`,`status`,`owner`,`created_at`,`updated_at`,`deleted_at`,`styles`,`transition_map`,`organization_id`) VALUES (\"1f14ab11-3f59-4211-b72f-97d5ea25dd09\",\"cluster-012\",NULL,NULL,NULL,\"\",\"\",\"kubernetes\",NULL,\"null\",\"null\",\"null\",\"connected\",NULL,\"2026-12-24 13:11:54.108\",\"2026-12-24 13:11:54.108\",NULL,NULL,NULL,\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/24 14:11:55 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/connections_pagesize_all_test.go:295 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[201.937ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `connections` (`id`,`name`,`description`,`url`,`credential_id`,`type`,`sub_type`,`kind`,`model_reference`,`connection_schema`,`credential_schema`,`metadata`,`status`,`owner`,`created_at`,`updated_at`,`deleted_at`,`styles`,`transition_map`,`organization_id`) VALUES (\"aae63b53-7ed4-47ff-b61f-be109417c181\",\"cluster-015\",NULL,NULL,NULL,\"\",\"\",\"kubernetes\",NULL,\"null\",\"null\",\"null\",\"connected\",NULL,\"2026-12-24 13:11:54.108\",\"2026-12-24 13:11:54.108\",NULL,NULL,NULL,\"00000000-0000-0000-0000-000000000000\")\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetConnectionsPageSizeAllWithTiedCreatedAt"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
