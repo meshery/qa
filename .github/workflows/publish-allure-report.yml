@@ -80,7 +80,8 @@ jobs:
           skip_push: true
 
       # Test results keep landing on the branch while the report is being built,
-      # so rebase the history commit onto the current tip before pushing it.
+      # so rebase the history commit onto the current tip before pushing it. Only
+      # the push is retried: a failed fetch or rebase ends the job right away.
       - name: Push updated history
         env:
           BRANCH: ${{ github.ref_name }}
@@ -88,11 +89,13 @@ jobs:
           GIT_COMMITTER_EMAIL: ci@meshery.io
         run: |
           for attempt in 1 2 3 4 5; do
-            if git pull --rebase --autostash origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
+            git fetch origin "$BRANCH"
+            git rebase FETCH_HEAD
+            if git push origin "HEAD:$BRANCH"; then
               exit 0
             fi
             echo "Attempt $attempt to push history.jsonl failed."
-            git rebase --abort 2>/dev/null || true
+            sleep 5
           done
           exit 1
 
