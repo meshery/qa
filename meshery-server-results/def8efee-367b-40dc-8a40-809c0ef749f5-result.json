@@ -1,0 +1,46 @@
+{
+  "uuid": "def8efee-367b-40dc-8a40-809c0ef749f5",
+  "name": "TestResyncCluster_HardResetSerializesConcurrentMutationAndClearsOnError/workspace_index_failure_preserves_reset_acknowledgment_and_restores_local_provider_state",
+  "fullName": "github.com/meshery/meshery/server/internal/graphql/resolver::TestResyncCluster_HardResetSerializesConcurrentMutationAndClearsOnError/workspace_index_failure_preserves_reset_acknowledgment_and_restores_local_provider_state",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798101828022,
+  "stop": 1798101828128,
+  "statusDetails": {
+    "message": "2026/12/24 08:43:48 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/capabilities_persister.go:31 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.054ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `user_capabilities` WHERE id = \"a449604d-3f10-58f4-95ff-a9385c2fad6a\" ORDER BY `user_capabilities`.`id` LIMIT 1\n\r\n2026/12/24 08:43:48 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/system_migration.go:97 \u001b[35;1minjected workspace index failure\n\u001b[0m\u001b[33m[0.002ms] \u001b[34;1m[rows:0]\u001b[0m CREATE INDEX IF NOT EXISTS idx_workspaces_designs_mappings_workspace_design ON workspaces_designs_mappings (workspace_id, design_id)"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/internal"
+    },
+    {
+      "name": "suite",
+      "value": "server/internal/graphql/resolver"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestResyncCluster_HardResetSerializesConcurrentMutationAndClearsOnError/workspace_index_failure_preserves_reset_acknowledgment_and_restores_local_provider_state"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
