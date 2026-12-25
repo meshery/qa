@@ -1,0 +1,46 @@
+{
+  "uuid": "82db9e5e-3bd1-4a2d-90ac-3e75ad85de1a",
+  "name": "TestDeleteConnection_KubernetesKindMetadataOwnershipMismatchFallsBackToLinkedContext",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_KubernetesKindMetadataOwnershipMismatchFallsBackToLinkedContext",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798164649277,
+  "stop": 1798164649299,
+  "statusDetails": {
+    "message": "2026/12/25 02:10:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.112ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"b9c5e166-45e7-49eb-a318-8dbd3afde711\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/25 02:10:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:191 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.115ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"ba810711-dae3-489e-8275-752f12c8a0c0\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/25 02:10:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.042ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"b9c5e166-45e7-49eb-a318-8dbd3afde711\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/25 02:10:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:376 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.081ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"b9c5e166-45e7-49eb-a318-8dbd3afde711\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_KubernetesKindMetadataOwnershipMismatchFallsBackToLinkedContext"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
