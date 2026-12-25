@@ -1,0 +1,46 @@
+{
+  "uuid": "f9c4f80e-92d2-4ea0-af7d-d2e14c0b68c9",
+  "name": "TestGetMeshModelSummary_ErrorsAndNilGuards/propagates_registry_query_errors_for_relationships",
+  "fullName": "github.com/meshery/meshery/server/internal/graphql/resolver::TestGetMeshModelSummary_ErrorsAndNilGuards/propagates_registry_query_errors_for_relationships",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798238862048,
+  "stop": 1798238862080,
+  "statusDetails": {
+    "message": "2026/12/25 22:47:42 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/v1alpha3/relationship_filter.go:94 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.110ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `relationship_definition_dbs` JOIN model_dbs ON relationship_definition_dbs.model_id = model_dbs.id JOIN category_dbs ON model_dbs.category_id = category_dbs.id WHERE model_dbs.status = \"enabled\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/internal"
+    },
+    {
+      "name": "suite",
+      "value": "server/internal/graphql/resolver"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetMeshModelSummary_ErrorsAndNilGuards/propagates_registry_query_errors_for_relationships"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
