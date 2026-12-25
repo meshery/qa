@@ -1,0 +1,46 @@
+{
+  "uuid": "9c8835fb-53d8-4b20-a81b-ee3ed765cd5b",
+  "name": "TestPersistEventRetryByIDBindsItsIdempotencyKey/uncorrelated",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistEventRetryByIDBindsItsIdempotencyKey/uncorrelated",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798184149867,
+  "stop": 1798184149921,
+  "statusDetails": {
+    "message": "2026/12/25 07:35:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/events_persister.go:141 \u001b[35;1mUNIQUE constraint failed: events.id\n\u001b[0m\u001b[33m[0.158ms] \u001b[34;1m[rows:0]\u001b[0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"00000000-0000-0000-0000-000000000000\",\"run\",\"perf\",\"2026-12-25 07:35:49.918\",NULL,\"run\",\"5b467905-8c7b-492b-aaac-37b794f0475b\",NULL,\"7eed86b1-3084-4767-bcbd-66fc6e5af6bc\",\"informational\",\"unread\",\"00000000-0000-0000-0000-000000000000\",\"2026-12-25 07:35:49.918\",\"51e9e7ff-2ceb-4e29-a771-5b6a1e00d8d5\",\"retry-1\",NULL,NULL,NULL,NULL,NULL,\"meshery-server\",NULL,NULL,NULL,NULL)"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistEventRetryByIDBindsItsIdempotencyKey/uncorrelated"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
