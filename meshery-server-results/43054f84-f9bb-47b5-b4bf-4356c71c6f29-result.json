@@ -1,0 +1,46 @@
+{
+  "uuid": "43054f84-f9bb-47b5-b4bf-4356c71c6f29",
+  "name": "TestGetAllMeshmodelComponentsDistinguishesEmptyRegistryFromReadFailure",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestGetAllMeshmodelComponentsDistinguishesEmptyRegistryFromReadFailure",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798195490256,
+  "stop": 1798195491365,
+  "statusDetails": {
+    "message": "2026/12/25 10:44:50 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[222.194ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `category_dbs` (`id` text,`name` text,`metadata` blob,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/25 10:44:51 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[377.044ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `component_definition_dbs` (`id` text,`schema_version` text,`version` text,`display_name` text,`description` text,`format` text,`styles` blob,`capabilities` blob,`status` text,`metadata` blob,`configuration` blob,`component` blob,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`model_id` text,PRIMARY KEY (`id`),CONSTRAINT `fk_component_definition_dbs_model` FOREIGN KEY (`model_id`) REFERENCES `model_dbs`(`id`))\u001b[0m\n\r\n2026/12/25 10:44:51 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/v1beta1/component_filter.go:155 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.099ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `component_definition_dbs` JOIN model_dbs ON component_definition_dbs.model_id = model_dbs.id JOIN category_dbs ON model_dbs.category_id = category_dbs.id JOIN connections ON connections.id = model_dbs.connection_id WHERE component_definition_dbs.status = \"enabled\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetAllMeshmodelComponentsDistinguishesEmptyRegistryFromReadFailure"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

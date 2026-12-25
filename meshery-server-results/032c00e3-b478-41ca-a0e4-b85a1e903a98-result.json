@@ -1,0 +1,46 @@
+{
+  "uuid": "032c00e3-b478-41ca-a0e4-b85a1e903a98",
+  "name": "TestCloneFilterNotFound",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestCloneFilterNotFound",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798195489359,
+  "stop": 1798195489571,
+  "statusDetails": {
+    "message": "2026/12/25 10:44:49 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/clone_filter_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[203.974ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `meshery_filters` (`id` text,`name` text,`filter_file` blob,`location` text,`visibility` text,`catalog_data` text,`filter_resource` text,`updated_at` datetime,`created_at` datetime,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/25 10:44:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_filter_persister.go:168 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.630ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `meshery_filters` WHERE `meshery_filters`.`id` = \"b2a54f03-91de-4639-822d-6ee39ca3215f\" ORDER BY `meshery_filters`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestCloneFilterNotFound"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
