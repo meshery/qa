@@ -1,0 +1,46 @@
+{
+  "uuid": "db5ba7dc-e0a8-4341-a4e3-1145dbe1c4de",
+  "name": "TestCloneFilterSuccess",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestCloneFilterSuccess",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798215795732,
+  "stop": 1798215796579,
+  "statusDetails": {
+    "message": "2026/12/25 16:23:16 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/clone_filter_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[368.053ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `meshery_filters` (`id` text,`name` text,`filter_file` blob,`location` text,`visibility` text,`catalog_data` text,`filter_resource` text,`updated_at` datetime,`created_at` datetime,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/25 16:23:16 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/clone_filter_test.go:163 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[249.846ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_filters` (`id`,`name`,`filter_file`,`location`,`visibility`,`catalog_data`,`filter_resource`,`updated_at`,`created_at`) VALUES (\"0dab4fa3-d2cb-46eb-82f3-7f907a1efead\",\"original-filter\",\"<binary>\",\"null\",\"published\",\"null\",\"\",\"2026-12-25 16:23:16.104\",\"2026-12-25 16:23:16.105\") ON CONFLICT (`id`) DO UPDATE SET `updated_at`=\"2026-12-25 16:23:16.105\",`name`=`excluded`.`name`,`filter_file`=`excluded`.`filter_file`,`location`=`excluded`.`location`,`visibility`=`excluded`.`visibility`,`catalog_data`=`excluded`.`catalog_data`,`filter_resource`=`excluded`.`filter_resource`\u001b[0m\n\r\n2026/12/25 16:23:16 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_filter_persister.go:250 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[221.226ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_filters` (`id`,`name`,`filter_file`,`location`,`visibility`,`catalog_data`,`filter_resource`,`updated_at`,`created_at`) VALUES (\"897ba8f8-6d43-4bc3-b15d-256240c2f14f\",\"cloned-filter\",\"<binary>\",\"null\",\"private\",\"null\",\"\",\"2026-12-25 16:23:16.356\",\"2026-12-25 16:23:16.356\") ON CONFLICT DO NOTHING\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestCloneFilterSuccess"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
