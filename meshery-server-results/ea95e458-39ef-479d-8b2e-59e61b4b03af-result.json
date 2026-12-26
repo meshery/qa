@@ -1,0 +1,46 @@
+{
+  "uuid": "ea95e458-39ef-479d-8b2e-59e61b4b03af",
+  "name": "TestExportModel_OCIReadError",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestExportModel_OCIReadError",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798243301246,
+  "stop": 1798243303225,
+  "statusDetails": {
+    "message": "2026/12/26 00:01:41 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[346.948ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `category_dbs` (`id` text,`name` text,`metadata` blob,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/26 00:01:42 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[399.117ms] \u001b[33m[rows:0]\u001b[35m CREATE INDEX `idx_component_definition_dbs_model_id` ON `component_definition_dbs`(`model_id`)\u001b[0m\n\r\n2026/12/26 00:01:42 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[428.898ms] \u001b[33m[rows:0]\u001b[35m CREATE INDEX `idx_relationship_definition_dbs_model_id` ON `relationship_definition_dbs`(`model_id`)\u001b[0m\n\r\n2026/12/26 00:01:42 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/connection/connection_helper.go:60 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.231ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"52bbae5b-e398-cd82-efdc-f902ec64a344\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/26 00:01:42 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/model/model_helper.go:75 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.260ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `model_dbs` WHERE id = \"9b061e13-d7e9-8c13-c9c1-2f072c73fa25\" and connection_id = \"52bbae5b-e398-cd82-efdc-f902ec64a344\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2026/12/26 00:01:42 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/category/category_helper.go:63 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.080ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1\n\r\n2026/12/26 00:01:43 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/category/category_helper.go:69 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[241.450ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `category_dbs` (`id`,`name`,`metadata`) VALUES (\"3514ec74-8381-c4eb-c822-89ad0ac66e39\",\"Orchestration\",NULL)\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestExportModel_OCIReadError"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
