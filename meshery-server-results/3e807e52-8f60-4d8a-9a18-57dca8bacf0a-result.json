@@ -1,0 +1,46 @@
+{
+  "uuid": "3e807e52-8f60-4d8a-9a18-57dca8bacf0a",
+  "name": "TestProvisionWithholdsDependentsOfAComponentThatFailedToApply",
+  "fullName": "github.com/meshery/meshery/server/models/pattern/stages::TestProvisionWithholdsDependentsOfAComponentThatFailedToApply",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798285511583,
+  "stop": 1798285512118,
+  "statusDetails": {
+    "message": "2026/12/26 11:45:12 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[238.992ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `component_definition_dbs` (`id` text,`schema_version` text,`version` text,`display_name` text,`description` text,`format` text,`styles` blob,`capabilities` blob,`status` text,`metadata` blob,`configuration` blob,`component` blob,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`model_id` text,PRIMARY KEY (`id`),CONSTRAINT `fk_component_definition_dbs_model` FOREIGN KEY (`model_id`) REFERENCES `model_dbs`(`id`))\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models/pattern/stages"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProvisionWithholdsDependentsOfAComponentThatFailedToApply"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
