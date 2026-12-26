@@ -1,0 +1,46 @@
+{
+  "uuid": "b171c33a-264a-496a-b0e9-ce043710e7b4",
+  "name": "TestDefaultConnectActionRunAgainWithoutSecretKeepsTheCredential/empty",
+  "fullName": "github.com/meshery/meshery/server/machines::TestDefaultConnectActionRunAgainWithoutSecretKeepsTheCredential/empty",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798308795156,
+  "stop": 1798308795539,
+  "statusDetails": {
+    "message": "2026/12/26 18:13:15 \u001b[32m/home/runner/work/meshery/meshery/server/models/default_local_provider.go:2027 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[225.142ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `credentials` (`id`,`name`,`user_id`,`org_owner`,`type`,`secret`,`created_at`,`updated_at`,`deleted_at`) VALUES (\"394febf5-fb8f-4321-b623-e60b5e4f3ead\",\"grafana-key\",\"97577b08-69a4-43b2-ac73-ecd35f4886f7\",NULL,\"grafana\",\"{\"\"name\"\":\"\"grafana-key\"\",\"\"secret\"\":\"\"first-secret\"\"}\",\"2026-12-26 18:13:15.304\",\"2026-12-26 18:13:15.304\",NULL)\u001b[0m\n\r\n2026/12/26 18:13:15 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:219 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.578ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"9377ebd4-6fab-435f-99a3-0e683f480615\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/machines"
+    },
+    {
+      "name": "suite",
+      "value": "server/machines"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDefaultConnectActionRunAgainWithoutSecretKeepsTheCredential/empty"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
