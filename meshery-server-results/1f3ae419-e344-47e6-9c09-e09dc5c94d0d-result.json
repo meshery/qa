@@ -1,0 +1,46 @@
+{
+  "uuid": "1f3ae419-e344-47e6-9c09-e09dc5c94d0d",
+  "name": "TestPersistStoreUpdateFreshness/same_name_and_UID_in_another_cluster",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistStoreUpdateFreshness/same_name_and_UID_in_another_cluster",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798283721066,
+  "stop": 1798283721117,
+  "statusDetails": {
+    "message": "2026/12/26 11:15:21 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:689 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[2.424ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1382: stored resourceVersion=\"101\" binaryData=\"\"\n\r\n2026/12/26 11:15:21 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:689 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.052ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY `component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1387: stored resourceVersion=\"100\" binaryData=\"{\\\"blob\\\":\\\"AQI=\\\"}\"\n    meshsync_events_test.go:1390: stored resourceVersion=\"101\" binaryData=\"\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistStoreUpdateFreshness/same_name_and_UID_in_another_cluster"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
