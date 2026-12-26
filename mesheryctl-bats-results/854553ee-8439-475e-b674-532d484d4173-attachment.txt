@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 54527
+  Page: 1
+  DESIGN ID                             OWNER     NAME                           CREATED     UPDATED
+  75441fa7-0c3a-4245-8d08-019b207e969c  2b401680  nginx_test                     12-26-2026  12-26-2026
+  5bd0610f-f3cb-4a13-b07b-bb7821fda828  2b401680  nginx-local                    12-26-2026  12-26-2026
+  f9aa6ffa-c26d-4380-b901-c67f8ce52ca4  dea82811  nginx                          12-26-2026  12-26-2026
+  19338e78-11f6-489f-91d5-4be807fbb71b  dea82811  nginx                          12-26-2026  12-26-2026
+  3acc4966-24be-475b-991f-4819334663db  13bb5c27  nginx-kubernetes-architecture  12-26-2026  12-26-2026
+  244c60dd-9b55-4f55-9833-eeb1987d045e  1272f945  Untitled Design                12-26-2026  12-26-2026
+  d6e07cb1-d37c-49a4-9e95-c1f4c7fb360a  0c538363  ahad-k8s-demo                  12-26-2026  12-26-2026
+  978d99f1-67c7-4184-a4b4-1b113ef2efee  50c3d8a8  nginx                          12-26-2026  12-26-2026
+  b9293bd5-2b54-4573-b312-7aadcf9921f5  50c3d8a8  NGINX Web Server               12-26-2026  12-26-2026
+  317e12e9-642d-4070-ace1-d2a19ebaa8f1  50c3d8a8  Node.js Backend Architecture   12-26-2026  12-26-2026
+--
+
+Last output:
+Total number of designs: 54527
+Page: 1
+DESIGN ID                             OWNER     NAME                           CREATED     UPDATED
+75441fa7-0c3a-4245-8d08-019b207e969c  2b401680  nginx_test                     12-26-2026  12-26-2026
+5bd0610f-f3cb-4a13-b07b-bb7821fda828  2b401680  nginx-local                    12-26-2026  12-26-2026
+f9aa6ffa-c26d-4380-b901-c67f8ce52ca4  dea82811  nginx                          12-26-2026  12-26-2026
+19338e78-11f6-489f-91d5-4be807fbb71b  dea82811  nginx                          12-26-2026  12-26-2026
+3acc4966-24be-475b-991f-4819334663db  13bb5c27  nginx-kubernetes-architecture  12-26-2026  12-26-2026
+244c60dd-9b55-4f55-9833-eeb1987d045e  1272f945  Untitled Design                12-26-2026  12-26-2026
+d6e07cb1-d37c-49a4-9e95-c1f4c7fb360a  0c538363  ahad-k8s-demo                  12-26-2026  12-26-2026
+978d99f1-67c7-4184-a4b4-1b113ef2efee  50c3d8a8  nginx                          12-26-2026  12-26-2026
+b9293bd5-2b54-4573-b312-7aadcf9921f5  50c3d8a8  NGINX Web Server               12-26-2026  12-26-2026
+317e12e9-642d-4070-ace1-d2a19ebaa8f1  50c3d8a8  Node.js Backend Architecture   12-26-2026  12-26-2026

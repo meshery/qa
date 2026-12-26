@@ -1,0 +1,14 @@
+(from function `assert_success' in file /usr/lib/bats-assert/src/assert_success.bash, line 42,
+ in test file 008-workspace/02-workspace-list.bats, line 32)
+  `assert_success' failed
+
+-- command failed --
+status : 1
+output (2 lines):
+  Error: failed to fetch data for page 1: Response Status Code 400. Server emitted an error: Unable to fetch workspaces: Status Code: 400 .failed to get workspaces | Short Description: Unable to fetch data from the Provider.Workspaces remote provider responded with HTTP 400 Bad Request (meshery-server-1452) | Short Description: Failed response server error | Probable Cause: Your account does not have permission to list workspaces in this organization. The organization identifier in the request does not exist or is not one you belong to. The provider could not be reached or returned an error. | Suggested Remediation: Confirm you are a member of the selected organization and that your role grants read access to workspaces. | Short Description: Failed to fetch paginated data from Meshery server. | Probable Cause: An error occurred while fetching paginated data from Meshery server. | Suggested Remediation: Please check if the server is running and the returned data is valid.
+  Error code: mesheryctl-1157
+--
+
+Last output:
+Error: failed to fetch data for page 1: Response Status Code 400. Server emitted an error: Unable to fetch workspaces: Status Code: 400 .failed to get workspaces | Short Description: Unable to fetch data from the Provider.Workspaces remote provider responded with HTTP 400 Bad Request (meshery-server-1452) | Short Description: Failed response server error | Probable Cause: Your account does not have permission to list workspaces in this organization. The organization identifier in the request does not exist or is not one you belong to. The provider could not be reached or returned an error. | Suggested Remediation: Confirm you are a member of the selected organization and that your role grants read access to workspaces. | Short Description: Failed to fetch paginated data from Meshery server. | Probable Cause: An error occurred while fetching paginated data from Meshery server. | Suggested Remediation: Please check if the server is running and the returned data is valid.
+Error code: mesheryctl-1157
