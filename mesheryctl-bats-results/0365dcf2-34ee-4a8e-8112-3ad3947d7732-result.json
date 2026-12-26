@@ -1,0 +1,45 @@
+{
+  "uuid": "0365dcf2-34ee-4a8e-8112-3ad3947d7732",
+  "name": "mesheryctl model import succeeds for URL of valid model as OCI artifact",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798270357864,
+  "stop": 1798270357865,
+  "statusDetails": {
+    "message": "`assert_success' failed",
+    "trace": "(from function `assert_success' in file /usr/lib/bats-assert/src/assert_success.bash, line 42,\n in test file 002-model/02-model-import.bats, line 69)\n  `assert_success' failed\n\n-- command failed --\nstatus : 1\noutput (2 lines):\n  Error: Response Status Code 400. Server emitted an error: unable to make GET request to https://github.com/meshery/meshery/raw/master/mesheryctl/tests/e2e/002-model/fixtures/model-import/valid-oci-model-archive.tar: failed to download file. Status code: 503 (meshery-server-1321) | Short Description: Failed response server error | Probable Cause: Requested resource is not reachable. Unable to instantiate TCP connection | Suggested Remediation: Ensure correct URL is specified Ensure network connectivity to the resource from your network\n  Error code: mesheryctl-1092\n--\n\nLast output:\nError: Response Status Code 400. Server emitted an error: unable to make GET request to https://github.com/meshery/meshery/raw/master/mesheryctl/tests/e2e/002-model/fixtures/model-import/valid-oci-model-archive.tar: failed to download file. Status code: 503 (meshery-server-1321) | Short Description: Failed response server error | Probable Cause: Requested resource is not reachable. Unable to instantiate TCP connection | Suggested Remediation: Ensure correct URL is specified Ensure network connectivity to the resource from your network\nError code: mesheryctl-1092"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Model"
+    },
+    {
+      "name": "testGroup",
+      "value": "Model Import"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "0365dcf2-34ee-4a8e-8112-3ad3947d7732-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
