@@ -1,0 +1,46 @@
+{
+  "uuid": "73a39cac-b19a-4fb4-9fb6-0d661fce186c",
+  "name": "TestSaveAndUpdateConnection_RejectUnsafeKubeCredential/matching_server_kubeconfig_remains_untrusted_on_direct_writes/PUT",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestSaveAndUpdateConnection_RejectUnsafeKubeCredential/matching_server_kubeconfig_remains_untrusted_on_direct_writes/PUT",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798250345107,
+  "stop": 1798250345452,
+  "statusDetails": {
+    "message": "2026/12/26 01:59:05 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:42 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[249.424ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `connections` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/26 01:59:05 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:219 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[3.220ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"8260b9c1-3e7d-47db-9446-b67d3d815cb3\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestSaveAndUpdateConnection_RejectUnsafeKubeCredential/matching_server_kubeconfig_remains_untrusted_on_direct_writes/PUT"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
