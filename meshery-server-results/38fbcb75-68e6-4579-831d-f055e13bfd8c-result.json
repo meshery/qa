@@ -1,0 +1,46 @@
+{
+  "uuid": "38fbcb75-68e6-4579-831d-f055e13bfd8c",
+  "name": "TestDeleteConnectionResolvesTheUnreachableCondition",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnectionResolvesTheUnreachableCondition",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798321293355,
+  "stop": 1798321293395,
+  "statusDetails": {
+    "message": "2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:219 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.115ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"006dcfa6-ab02-4c3a-9a7f-7b01c53621cb\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.154ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"006dcfa6-ab02-4c3a-9a7f-7b01c53621cb\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.166ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"006dcfa6-ab02-4c3a-9a7f-7b01c53621cb\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.107ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"006dcfa6ab024c3a9a7f7b01c53621cb\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.111ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"006dcfa6ab024c3a9a7f7b01c53621cb\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:219 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.156ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"e32a7d08-2e59-4d94-ba37-7628d90866d8\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.080ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"e32a7d08-2e59-4d94-ba37-7628d90866d8\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.099ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"e32a7d08-2e59-4d94-ba37-7628d90866d8\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.091ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"e32a7d082e594d94ba377628d90866d8\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/26 21:41:33 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.082ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"e32a7d082e594d94ba377628d90866d8\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnectionResolvesTheUnreachableCondition"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
