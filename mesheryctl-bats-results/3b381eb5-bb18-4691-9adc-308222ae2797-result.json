@@ -1,0 +1,53 @@
+{
+  "uuid": "3b381eb5-bb18-4691-9adc-308222ae2797",
+  "name": "given an empty ADAPTERS when running the installer then Meshery is started without creating a custom context",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798323424171,
+  "stop": 1798323424172,
+  "statusDetails": {
+    "message": "`assert_success' failed",
+    "trace": "(from function `assert_success' in file /usr/lib/bats-assert/src/assert_success.bash, line 42,\n in test file 010-install/00-install-adapters.bats, line 187)\n  `assert_success' failed\n\n-- command failed --\nstatus : 1\noutput (4 lines):\n\n  Downloading mesheryctl-v0.0.0-e2e for Linux...\n\n  Unable to verify 'mesheryctl_0.0.0-e2e_Linux_x86_64.tar.gz': it is not listed in https://github.com/meshery/meshery/releases/download/v0.0.0-e2e/checksums.txt. mesheryctl was not installed.\n--\n\nLast output:\n\nDownloading mesheryctl-v0.0.0-e2e for Linux...\n\nUnable to verify 'mesheryctl_0.0.0-e2e_Linux_x86_64.tar.gz': it is not listed in https://github.com/meshery/meshery/releases/download/v0.0.0-e2e/checksums.txt. mesheryctl was not installed."
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "testId",
+      "value": "TC-6"
+    },
+    {
+      "name": "tag",
+      "value": "TC-6"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Installer / Bash Script"
+    },
+    {
+      "name": "testGroup",
+      "value": "Installation"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "3b381eb5-bb18-4691-9adc-308222ae2797-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}

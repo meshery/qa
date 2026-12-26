@@ -1,0 +1,53 @@
+{
+  "uuid": "5ce75f06-eb77-4bec-a151-2ed5e51a7b3d",
+  "name": "given an unsupported adapter next to a supported one in ADAPTERS when running the installer then the unsupported one is skipped with a warning",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798323424171,
+  "stop": 1798323424172,
+  "statusDetails": {
+    "message": "`assert_success' failed",
+    "trace": "(from function `assert_success' in file /usr/lib/bats-assert/src/assert_success.bash, line 42,\n in test file 010-install/00-install-adapters.bats, line 174)\n  `assert_success' failed\n\n-- command failed --\nstatus : 1\noutput (5 lines):\n  WARNING: Adapter 'unknown' is not supported by this installer and will be skipped.\n\n  Downloading mesheryctl-v0.0.0-e2e for Linux...\n\n  Unable to verify 'mesheryctl_0.0.0-e2e_Linux_x86_64.tar.gz': it is not listed in https://github.com/meshery/meshery/releases/download/v0.0.0-e2e/checksums.txt. mesheryctl was not installed.\n--\n\nLast output:\nWARNING: Adapter 'unknown' is not supported by this installer and will be skipped.\n\nDownloading mesheryctl-v0.0.0-e2e for Linux...\n\nUnable to verify 'mesheryctl_0.0.0-e2e_Linux_x86_64.tar.gz': it is not listed in https://github.com/meshery/meshery/releases/download/v0.0.0-e2e/checksums.txt. mesheryctl was not installed."
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "testId",
+      "value": "TC-6"
+    },
+    {
+      "name": "tag",
+      "value": "TC-6"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Installer / Bash Script"
+    },
+    {
+      "name": "testGroup",
+      "value": "Installation"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "5ce75f06-eb77-4bec-a151-2ed5e51a7b3d-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
