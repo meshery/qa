@@ -1,0 +1,46 @@
+{
+  "uuid": "7245c378-dcd1-49e1-adc9-f68e25b1d768",
+  "name": "TestPersistStoreUpdateFreshness/newer_snapshot_repairs_cached_row",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistStoreUpdateFreshness/newer_snapshot_repairs_cached_row",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798328217392,
+  "stop": 1798328217416,
+  "statusDetails": {
+    "message": "2026/12/26 23:36:57 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:699 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[1.391ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1458: stored resourceVersion=\"99\" binaryData=\"\"\n\r\n2026/12/26 23:36:57 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:699 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.032ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1463: stored resourceVersion=\"100\" binaryData=\"{\\\"blob\\\":\\\"AQI=\\\"}\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistStoreUpdateFreshness/newer_snapshot_repairs_cached_row"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
