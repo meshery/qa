@@ -1,0 +1,46 @@
+{
+  "uuid": "2798926f-a207-4013-bd7c-0a975bdec24b",
+  "name": "TestResyncCluster_HardResetSerializesConcurrentMutationAndClearsOnError/mid-reset_error_leaves_in-memory_extensions_cleared",
+  "fullName": "github.com/meshery/meshery/server/internal/graphql/resolver::TestResyncCluster_HardResetSerializesConcurrentMutationAndClearsOnError/mid-reset_error_leaves_in-memory_extensions_cleared",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798320372364,
+  "stop": 1798320372461,
+  "statusDetails": {
+    "message": "2026/12/26 21:26:12 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/capabilities_persister.go:31 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.150ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `user_capabilities` WHERE id = \"a449604d-3f10-58f4-95ff-a9385c2fad6a\" ORDER BY `user_capabilities`.`id` LIMIT 1\n\r\n2026/12/26 21:26:12 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/system_migration.go:130 \u001b[35;1minjected graphql migration failure\n\u001b[0m\u001b[33m[0.017ms] \u001b[34;1m[rows:0]\u001b[0m CREATE UNIQUE INDEX IF NOT EXISTS idx_events_open_correlation\n\tON events (owner, correlation_key)\n\tWHERE correlation_key IS NOT NULL AND correlation_key <> ''\n\t\tAND owner IS NOT NULL AND owner <> '00000000-0000-0000-0000-000000000000'\n\t\tAND resolved_at IS NULL\n\r\n2026/12/26 21:26:12 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/capabilities_persister.go:31 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.106ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `user_capabilities` WHERE id = \"a449604d-3f10-58f4-95ff-a9385c2fad6a\" ORDER BY `user_capabilities`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/internal"
+    },
+    {
+      "name": "suite",
+      "value": "server/internal/graphql/resolver"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestResyncCluster_HardResetSerializesConcurrentMutationAndClearsOnError/mid-reset_error_leaves_in-memory_extensions_cleared"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
