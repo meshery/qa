@@ -1,0 +1,46 @@
+{
+  "uuid": "f8966cc2-0e19-423b-b016-24df7a8f95ae",
+  "name": "TestRegisterMeshmodelRelationships_ReportsInsertFailure",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestRegisterMeshmodelRelationships_ReportsInsertFailure",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798291010368,
+  "stop": 1798291010402,
+  "statusDetails": {
+    "message": "2026/12/26 13:16:50 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/connection/connection_helper.go:60 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.102ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/26 13:16:50 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/model/model_helper.go:75 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.107ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `model_dbs` WHERE id = \"18fb6c6f-b19e-a379-357e-0a21d56ac829\" and connection_id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2026/12/26 13:16:50 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1beta1/category/category_helper.go:63 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.115ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1\n\r\n2026/12/26 13:16:50 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.153/models/v1alpha3/relationship/relationship_helper.go:61 \u001b[35;1minsert rejected\n\u001b[0m\u001b[33m[0.309ms] \u001b[34;1m[rows:0]\u001b[0m INSERT INTO `relationship_definition_dbs` (`id`,`capabilities`,`evaluation_query`,`kind`,`metadata`,`model`,`model_id`,`schema_version`,`selectors`,`sub_type`,`status`,`type`,`version`) VALUES (\"53e5fa38-5ff2-4451-ac7e-93e255527ebc\",NULL,NULL,\"hierarchical\",NULL,\"{\"\"displayName\"\":\"\"Test Model\"\",\"\"id\"\":\"\"18fb6c6f-b19e-a379-357e-0a21d56ac829\"\",\"\"model\"\":{\"\"version\"\":\"\"v1.0.0\"\"},\"\"name\"\":\"\"kubernetes\"\",\"\"registrant\"\":{\"\"kind\"\":\"\"kubernetes\"\"},\"\"version\"\":\"\"v1.0.0\"\"}\",\"18fb6c6f-b19e-a379-357e-0a21d56ac829\",\"relationships.meshery.io/v1alpha3\",\"[{\"\"allow\"\":{\"\"from\"\":[{\"\"id\"\":null,\"\"kind\"\":\"\"Pod\"\",\"\"match_strategy_matrix\"\":null,\"\"model\"\":{\"\"displayName\"\":\"\"\"\",\"\"id\"\":\"\"00000000-0000-0000-0000-000000000000\"\",\"\"model\"\":{\"\"version\"\":\"\"\"\"},\"\"name\"\":\"\"kubernetes\"\",\"\"registrant\"\":{\"\"kind\"\":\"\"\"\"},\"\"version\"\":\"\"\"\"},\"\"patch\"\":{\"\"mutatedRef\"\":[[\"\"configuration\"\",\"\"metadata\"\",\"\"namespace\"\"]],\"\"patchStrategy\"\":\"\"replace\"\"}}],\"\"to\"\":[{\"\"id\"\":null,\"\"kind\"\":\"\"Namespace\"\",\"\"match_strategy_matrix\"\":null,\"\"model\"\":{\"\"displayName\"\":\"\"\"\",\"\"id\"\":\"\"00000000-0000-0000-0000-000000000000\"\",\"\"model\"\":{\"\"version\"\":\"\"\"\"},\"\"name\"\":\"\"kubernetes\"\",\"\"registrant\"\":{\"\"kind\"\":\"\"\"\"},\"\"version\"\":\"\"\"\"},\"\"patch\"\":{\"\"mutatorRef\"\":[[\"\"displayName\"\"]],\"\"patchStrategy\"\":\"\"replace\"\"}}]}}]\",\"inventory\",\"enabled\",\"parent\",\"v1.0.0\")\n    relationship_handlers_test.go:224: POST /api/registry/relationships -> 500 body=\"{\\\"error\\\":\\\"Could not register the relationship\\\",\\\"code\\\":\\\"meshery-server-1537\\\",\\\"severity\\\":\\\"ALERT\\\",\\\"probableCause\\\":[\\\"The registry datastore could not be written\\\"],\\\"suggestedRemediation\\\":[\\\"Check that the Meshery datastore is reachable and not locked, then retry\\\",\\\"If the failure persists, check the Meshery server logs for the underlying database error\\\"],\\\"longDescription\\\":[\\\"The relationship could not be written to the registry\\\"]}\\n\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestRegisterMeshmodelRelationships_ReportsInsertFailure"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
