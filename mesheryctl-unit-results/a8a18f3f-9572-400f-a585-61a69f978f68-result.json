@@ -1,0 +1,46 @@
+{
+  "uuid": "a8a18f3f-9572-400f-a585-61a69f978f68",
+  "name": "TestWorkspaceEnvironment/remove_failure_keeps_the_server's_message",
+  "fullName": "github.com/meshery/meshery/mesheryctl/internal/cli/root/workspaces::TestWorkspaceEnvironment/remove_failure_keeps_the_server's_message",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798331433919,
+  "stop": 1798331433922,
+  "statusDetails": {
+    "message": "Error: Meshery Server could not remove environment from workspace 3f6b1c2d-8e4a-4b5c-9d7e-1a2b3c4d5e6f (environment d56fb25b-f92c-4cd6-821b-2cfd6bb87259): Unable to remove an environment from workspace: environment not found (meshery-server-1457) | Short Description: Failed to remove environment from workspace | Probable Cause: The workspace or environment does not exist or is not visible to you. Meshery Server refused the request; its message is shown above | Suggested Remediation: Check the IDs with `mesheryctl workspace list --orgId [orgId]` and `mesheryctl environment list --orgId [orgId]`. Act on the server's message and try again\n    testing.go:693: golden mismatch\n        \tfirst difference at line 1:\n        \t  first differing column 149 of 566/636\n        \t  expected: ...c4d5e6f (environment d56fb25b-f92c-4cd6-821b-2cfd6bb87259): environment not found | Short Description: Failed to remove·...   [at column 149]\n        \t  actual:   ...c4d5e6f (environment d56fb25b-f92c-4cd6-821b-2cfd6bb87259): Unable to remove an environment from workspace: environment·...   [at column 149]\n        \tline counts: expected 1, actual 1\n        \tbyte counts: expected 566, actual 636\n        \n        \t--- expected ---\n        \t   1 | Meshery Server could not remove environment from workspace 3f6b1c2d-8e4a-4b5c-9d7e-1a2b3c4d5e6f (environment d56fb25b-f92c-4cd6-821b-2cfd6bb87259): environment not found | Short Description: Failed to remove environment from workspace | Probable Cause: The workspace or environment does not exist or is not visible to you. Meshery Server refused the request; its message is shown above | Suggested Remediation: Check the IDs with `mesheryctl workspace list --orgId [orgId]` and `mesheryctl environment list --orgId [orgId]`. Act on the server's message and try again\n        \n        \t--- actual ---\n        \t   1 | Meshery Server could not remove environment from workspace 3f6b1c2d-8e4a-4b5c-9d7e-1a2b3c4d5e6f (environment d56fb25b-f92c-4cd6-821b-2cfd6bb87259): Unable to remove an environment from workspace: environment not found (meshery-server-1457) | Short Description: Failed to remove environment from workspace | Probable Cause: The workspace or environment does not exist or is not visible to you. Meshery Server refused the request; its message is shown above | Suggested Remediation: Check the IDs with `mesheryctl workspace list --orgId [orgId]` and `mesheryctl environment list --orgId [orgId]`. Act on the server's message and try again"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mesheryctl/internal"
+    },
+    {
+      "name": "suite",
+      "value": "mesheryctl/internal/cli/root/workspaces"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestWorkspaceEnvironment/remove_failure_keeps_the_server's_message"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

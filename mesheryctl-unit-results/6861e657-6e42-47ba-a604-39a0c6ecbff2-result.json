@@ -1,0 +1,46 @@
+{
+  "uuid": "6861e657-6e42-47ba-a604-39a0c6ecbff2",
+  "name": "TestWorkspaceEnvironment/a_login_or_server_failure_keeps_its_own_error",
+  "fullName": "github.com/meshery/meshery/mesheryctl/internal/cli/root/workspaces::TestWorkspaceEnvironment/a_login_or_server_failure_keeps_its_own_error",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798331433922,
+  "stop": 1798331433931,
+  "statusDetails": {
+    "message": "Error: Unable to remove an environment from workspace: environment not found (meshery-server-1457) | Short Description: Internal Server Error | Probable Cause: The workspace or the resource being associated has been deleted, or they belong to different organizations. | Suggested Remediation: Confirm both the workspace and the resource still exist in the same organization and that your role grants write access to the workspace.\n    testing.go:696: \n        \tError Trace:\t/home/runner/work/meshery/meshery/mesheryctl/pkg/utils/testing.go:508\n        \t            \t\t\t\t/home/runner/work/meshery/meshery/mesheryctl/pkg/utils/testing.go:696\n        \tError:      \tNot equal: \n        \t            \texpected: &reflect.rtype{t:abi.Type{Size_:0x8, PtrBytes:0x8, Hash:0x41e11f0f, TFlag:0x29, Align_:0x8, FieldAlign_:0x8, Kind_:0x16, Equal:(func(unsafe.Pointer, unsafe.Pointer) bool)(0x1a3f800), GCData:(*uint8)(0x7576990), Str:395909, PtrToThis:1974432}}\n        \t            \tactual  : &reflect.rtype{t:abi.Type{Size_:0x8, PtrBytes:0x8, Hash:0x721a01e, TFlag:0x29, Align_:0x8, FieldAlign_:0x8, Kind_:0x16, Equal:(func(unsafe.Pointer, unsafe.Pointer) bool)(0x1a3f800), GCData:(*uint8)(0x7576990), Str:210848, PtrToThis:0}}\n        \t            \t\n        \t            \tDiff:\n        \t            \t--- Expected\n        \t            \t+++ Actual\n        \t            \t@@ -4,3 +4,3 @@\n        \t            \t   PtrBytes: (uintptr) 0x8,\n        \t            \t-  Hash: (uint32) 1105272591,\n        \t            \t+  Hash: (uint32) 119644190,\n        \t            \t   TFlag: (abi.TFlag) 41,\n        \t            \t@@ -11,4 +11,4 @@\n        \t            \t   GCData: (*uint8)(1),\n        \t            \t-  Str: (abi.NameOff) 395909,\n        \t            \t-  PtrToThis: (abi.TypeOff) 1974432\n        \t            \t+  Str: (abi.NameOff) 210848,\n        \t            \t+  PtrToThis: (abi.TypeOff) 0\n        \t            \t  }\n        \tTest:       \tTestWorkspaceEnvironment/a_login_or_server_failure_keeps_its_own_error\n        \tMessages:   \terror type mismatch\n    testing.go:696: \n        \tError Trace:\t/home/runner/work/meshery/meshery/mesheryctl/pkg/utils/testing.go:510\n        \t            \t\t\t\t/home/runner/work/meshery/meshery/mesheryctl/pkg/utils/testing.go:696\n        \tError:      \tNot equal: \n        \t            \texpected: \"Unable to remove an environment from workspace: environment not found (meshery-server-1457)\"\n        \t            \tactual  : \"{\\\"error\\\": \\\"Unable to remove an environment from workspace\\\", \\\"code\\\": \\\"meshery-server-1457\\\", \\\"severity\\\": \\\"ALERT\\\", \\\"probableCause\\\": [\\\"The workspace or the resource being associated has been deleted, or they belong to different organizations.\\\"], \\\"suggestedRemediation\\\": [\\\"Confirm both the workspace and the resource still exist in the same organization and that your role grants write access to the workspace.\\\"], \\\"longDescription\\\": [\\\"environment not found\\\"]}\\n\"\n        \t            \t\n        \t            \tDiff:\n        \t            \t--- Expected\n        \t            \t+++ Actual\n        \t            \t@@ -1 +1,2 @@\n        \t            \t-Unable to remove an environment from workspace: environment not found (meshery-server-1457)\n        \t            \t+{\"error\": \"Unable to remove an environment from workspace\", \"code\": \"meshery-server-1457\", \"severity\": \"ALERT\", \"probableCause\": [\"The workspace or the resource being associated has been deleted, or they belong to different organizations.\"], \"suggestedRemediation\": [\"Confirm both the workspace and the resource still exist in the same organization and that your role grants write access to the workspace.\"], \"longDescription\": [\"environment not found\"]}\n        \t            \t+\n        \tTest:       \tTestWorkspaceEnvironment/a_login_or_server_failure_keeps_its_own_error\n        \tMessages:   \tlong description mismatch"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "mesheryctl/internal"
+    },
+    {
+      "name": "suite",
+      "value": "mesheryctl/internal/cli/root/workspaces"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestWorkspaceEnvironment/a_login_or_server_failure_keeps_its_own_error"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
