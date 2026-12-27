@@ -1,0 +1,46 @@
+{
+  "uuid": "ce4580e3-19de-4b81-b04a-f0d3cfa768c5",
+  "name": "TestPersistStoreUpdateRecoversMissingRegistryMetadata",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistStoreUpdateRecoversMissingRegistryMetadata",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798412187084,
+  "stop": 1798412187127,
+  "statusDetails": {
+    "message": "2026/12/27 22:56:27 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:699 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.136ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/27 22:56:27 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:699 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.116ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistStoreUpdateRecoversMissingRegistryMetadata"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
