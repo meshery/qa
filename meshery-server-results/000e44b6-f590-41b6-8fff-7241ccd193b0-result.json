@@ -1,0 +1,46 @@
+{
+  "uuid": "000e44b6-f590-41b6-8fff-7241ccd193b0",
+  "name": "TestDeleteMesheryPattern_ConcurrentDeletes/different_designs",
+  "fullName": "github.com/meshery/meshery/server/models::TestDeleteMesheryPattern_ConcurrentDeletes/different_designs",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798376682061,
+  "stop": 1798376684612,
+  "statusDetails": {
+    "message": "2026/12/27 13:04:42 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[229.654ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"0aee6b74-df16-48bf-9250-6e76da05518e\"\u001b[0m\n\r\n2026/12/27 13:04:42 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[229.104ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/27 13:04:43 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister_test.go:197 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[205.892ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_patterns` (`id`,`name`,`pattern_file`,`location`,`visibility`,`catalog_data`,`type`,`source_content`,`updated_at`,`created_at`,`view_count`,`share_count`,`download_count`,`clone_count`,`deployment_count`,`workspace_id`,`org_id`) VALUES (\"40bca72b-006e-4b80-ad7f-5d3a2023fd2d\",\"persister-test\",\"name: persister-test\nid: 00000000-0000-0000-0000-000000000000\nschemaVersion: designs.meshery.io/v1beta1\nversion: 0.0.1\ncomponents: []\nrelationships: []\n\",\"{\"\"host\"\":\"\"github.com\"\",\"\"path\"\":\"\"demo.yaml\"\"}\",\"public\",\"{\"\"publishedVersion\"\":\"\"\"\",\"\"compatibility\"\":null,\"\"patternCaveats\"\":\"\"stored caveats\"\",\"\"patternInfo\"\":\"\"stored info\"\",\"\"type\"\":\"\"\"\"}\",\"Kubernetes Manifest\",\"<binary>\",\"2025-01-02 03:04:05\",\"2025-01-02 03:04:05\",5,0,0,2,0,\"00000000-0000-0000-0000-000000000000\",\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/27 13:04:43 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister_test.go:197 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[336.127ms] \u001b[33m[rows:1]\u001b[35m INSERT INTO `meshery_patterns` (`id`,`name`,`pattern_file`,`location`,`visibility`,`catalog_data`,`type`,`source_content`,`updated_at`,`created_at`,`view_count`,`share_count`,`download_count`,`clone_count`,`deployment_count`,`workspace_id`,`org_id`) VALUES (\"8f490a8e-f26b-4175-baad-2dad604c0752\",\"persister-test\",\"name: persister-test\nid: 00000000-0000-0000-0000-000000000000\nschemaVersion: designs.meshery.io/v1beta1\nversion: 0.0.1\ncomponents: []\nrelationships: []\n\",\"{\"\"host\"\":\"\"github.com\"\",\"\"path\"\":\"\"demo.yaml\"\"}\",\"public\",\"{\"\"publishedVersion\"\":\"\"\"\",\"\"compatibility\"\":null,\"\"patternCaveats\"\":\"\"stored caveats\"\",\"\"patternInfo\"\":\"\"stored info\"\",\"\"type\"\":\"\"\"\"}\",\"Kubernetes Manifest\",\"<binary>\",\"2025-01-02 03:04:05\",\"2025-01-02 03:04:05\",5,0,0,2,0,\"00000000-0000-0000-0000-000000000000\",\"00000000-0000-0000-0000-000000000000\")\u001b[0m\n\r\n2026/12/27 13:04:44 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[234.393ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/27 13:04:44 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[235.848ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteMesheryPattern_ConcurrentDeletes/different_designs"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
