@@ -1,0 +1,46 @@
+{
+  "uuid": "1912b3d3-cfdb-4c14-9b08-98f443ac8de0",
+  "name": "TestDeleteMesheryPattern_ConcurrentDeletes/different_designs",
+  "fullName": "github.com/meshery/meshery/server/models::TestDeleteMesheryPattern_ConcurrentDeletes/different_designs",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798361635250,
+  "stop": 1798361637977,
+  "statusDetails": {
+    "message": "2026/12/27 08:53:56 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[333.261ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/27 08:53:57 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[330.543ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"281fb523-0420-4610-918d-4d7227401891\"\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteMesheryPattern_ConcurrentDeletes/different_designs"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
