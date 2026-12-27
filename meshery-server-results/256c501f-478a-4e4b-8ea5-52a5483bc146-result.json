@@ -1,0 +1,46 @@
+{
+  "uuid": "256c501f-478a-4e4b-8ea5-52a5483bc146",
+  "name": "TestWorkspaceEnvironmentMappingIndexQueryPlan",
+  "fullName": "github.com/meshery/meshery/server/models::TestWorkspaceEnvironmentMappingIndexQueryPlan",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798409075210,
+  "stop": 1798409075247,
+  "statusDetails": {
+    "message": "workspace_environment_mapping_index_test.go:310: assigned plan: SCAN e\n    workspace_environment_mapping_index_test.go:310: assigned plan: CORRELATED SCALAR SUBQUERY 1\n    workspace_environment_mapping_index_test.go:310: assigned plan: SEARCH wem USING INDEX idx_workspaces_environments_mappings_workspace_environment (workspace_id=? AND environment_id=?)\n    workspace_environment_mapping_index_test.go:310: assigned plan: USE TEMP B-TREE FOR ORDER BY\n    workspace_environment_mapping_index_test.go:310: unassigned plan: SCAN e\n    workspace_environment_mapping_index_test.go:310: unassigned plan: CORRELATED SCALAR SUBQUERY 1\n    workspace_environment_mapping_index_test.go:310: unassigned plan: SEARCH wem USING INDEX idx_workspaces_environments_mappings_workspace_environment (workspace_id=? AND environment_id=?)\n    workspace_environment_mapping_index_test.go:310: unassigned plan: USE TEMP B-TREE FOR ORDER BY"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestWorkspaceEnvironmentMappingIndexQueryPlan"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
