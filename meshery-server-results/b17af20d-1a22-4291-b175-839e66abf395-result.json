@@ -1,0 +1,46 @@
+{
+  "uuid": "b17af20d-1a22-4291-b175-839e66abf395",
+  "name": "TestDeleteMesheryPattern_ConcurrentDeletes/different_designs",
+  "fullName": "github.com/meshery/meshery/server/models::TestDeleteMesheryPattern_ConcurrentDeletes/different_designs",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798378482251,
+  "stop": 1798378485445,
+  "statusDetails": {
+    "message": "2026/12/27 13:34:43 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[329.873ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/27 13:34:43 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[329.349ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"ab91868a-871f-46db-bf28-30d4843493e1\"\u001b[0m\n\r\n2026/12/27 13:34:43 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[332.721ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/27 13:34:43 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:269 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[632.909ms] \u001b[33m[rows:-]\u001b[35m SELECT count(*) FROM sqlite_master WHERE type='table' AND name=\"workspaces_designs_mappings\"\u001b[0m\n\r\n2026/12/27 13:34:44 \u001b[32m/home/runner/work/meshery/meshery/server/models/meshery_pattern_persister.go:272 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[259.808ms] \u001b[33m[rows:0]\u001b[35m DELETE FROM `workspaces_designs_mappings` WHERE design_id = \"f4659e4c-f181-4444-9e78-f3fa96cd3b7c\"\u001b[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteMesheryPattern_ConcurrentDeletes/different_designs"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
