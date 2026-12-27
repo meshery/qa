@@ -1,0 +1,37 @@
+{
+  "uuid": "894177eb-056b-4f23-9d02-ee64f7939b49",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798393572220,
+  "stop": 1798393572221,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 54845\n  Page: 1\n  DESIGN ID                             OWNER     NAME                                 CREATED     UPDATED\n  c272c7e4-3046-4c21-935b-f59b621b755c  dea82811  nginx                                12-27-2026  12-27-2026\n  dbd834a2-f80b-4351-8df3-afb76cf6bbc5  dea82811  nginx                                12-27-2026  12-27-2026\n  0c2e1d42-3b9c-4c4d-a23d-d80f6c03e534  626c0f47  Kubernetes Web Application - Jayant  12-27-2026  12-27-2026\n  1fa565a7-e664-4825-a0a7-0df9c3d98c60  dea82811  nginx                                12-27-2026  12-27-2026\n  c88d0c39-67bb-4edf-ab6e-47e320183e84  dea82811  nginx                                12-27-2026  12-27-2026\n  24a52af9-9a1b-4b6e-a07a-e6a36ee80a59  dea82811  nginx                                12-27-2026  12-27-2026\n  a5d56c4e-e3de-47e8-970b-b57d31cabcf7  dea82811  nginx                                12-27-2026  12-27-2026\n  f92ff78f-d012-4996-8c1d-2759a455d16b  dea82811  nginx                                12-27-2026  12-27-2026\n  130bab9c-6b4f-4ad1-a6e5-b06b2204cb1a  dea82811  nginx                                12-27-2026  12-27-2026\n  a0d1caa8-b986-48a9-8ca2-4da657fa9380  2586554a  Navleen's First Meshery Design       12-27-2026  12-27-2026\n--\n\nLast output:\nTotal number of designs: 54845\nPage: 1\nDESIGN ID                             OWNER     NAME                                 CREATED     UPDATED\nc272c7e4-3046-4c21-935b-f59b621b755c  dea82811  nginx                                12-27-2026  12-27-2026\ndbd834a2-f80b-4351-8df3-afb76cf6bbc5  dea82811  nginx                                12-27-2026  12-27-2026\n0c2e1d42-3b9c-4c4d-a23d-d80f6c03e534  626c0f47  Kubernetes Web Application - Jayant  12-27-2026  12-27-2026\n1fa565a7-e664-4825-a0a7-0df9c3d98c60  dea82811  nginx                                12-27-2026  12-27-2026\nc88d0c39-67bb-4edf-ab6e-47e320183e84  dea82811  nginx                                12-27-2026  12-27-2026\n24a52af9-9a1b-4b6e-a07a-e6a36ee80a59  dea82811  nginx                                12-27-2026  12-27-2026\na5d56c4e-e3de-47e8-970b-b57d31cabcf7  dea82811  nginx                                12-27-2026  12-27-2026\nf92ff78f-d012-4996-8c1d-2759a455d16b  dea82811  nginx                                12-27-2026  12-27-2026\n130bab9c-6b4f-4ad1-a6e5-b06b2204cb1a  dea82811  nginx                                12-27-2026  12-27-2026\na0d1caa8-b986-48a9-8ca2-4da657fa9380  2586554a  Navleen's First Meshery Design       12-27-2026  12-27-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "894177eb-056b-4f23-9d02-ee64f7939b49-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
