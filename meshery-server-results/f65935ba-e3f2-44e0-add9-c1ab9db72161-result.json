@@ -1,0 +1,46 @@
+{
+  "uuid": "f65935ba-e3f2-44e0-add9-c1ab9db72161",
+  "name": "TestLoadTestHandlerPreservesDefaultQueryParams/non-positive_t_c_qps_clamp_to_defaults",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestLoadTestHandlerPreservesDefaultQueryParams/non-positive_t_c_qps_clamp_to_defaults",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798486825137,
+  "stop": 1798486826148,
+  "statusDetails": {
+    "message": "{\"ts\":1798486825.138149,\"level\":\"info\",\"r\":16645,\"file\":\"httprunner.go\",\"line\":121,\"msg\":\"Starting http test\",\"run\":0,\"url\":\"http://127.0.0.1:35037\",\"threads\":1,\"qps\":\"-1.0\",\"warmup\":\"parallel\",\"conn-reuse\":\"\"}\nStarting at max qps with 1 thread(s) [gomax 4] for 1s\n{\"ts\":1798486826.139309,\"level\":\"info\",\"r\":16645,\"file\":\"periodic.go\",\"line\":882,\"msg\":\"T000 ended after 1.000005852s : 4127 calls. qps=4126.975848937333\"}\nEnded after 1.000145933s : 4127 calls. qps=4126.4\n{\"ts\":1798486826.139517,\"level\":\"info\",\"r\":16645,\"file\":\"periodic.go\",\"line\":598,\"msg\":\"Run ended\",\"run\":0,\"elapsed\":1000145933,\"calls\":4127,\"qps\":4126.397822386586}\nAggregated Function Time : count 4127 avg 0.00024075669 +/- 0.0002909 min 0.000110576 max 0.0162086 sum 0.993602848\n# range, mid point, percentile, count\n>= 0.000110576 <= 0.001 , 0.000555288 , 99.61, 4111\n> 0.001 <= 0.002 , 0.0015 , 99.76, 6\n> 0.002 <= 0.003 , 0.0025 , 99.88, 5\n> 0.003 <= 0.004 , 0.0035 , 99.95, 3\n> 0.004 <= 0.005 , 0.0045 , 99.98, 1\n> 0.016 <= 0.0162086 , 0.0161043 , 100.00, 1\n# target 50% 0.000556911\n# target 75% 0.000780187\n# target 90% 0.000914152\n# target 99% 0.000994531\n# target 99.9% 0.003291\nError cases : no data\n# Socket and IP used for each connection:\n[0]   1 socket used, resolved to 127.0.0.1:35037, connection timing : count 1 avg 0.00039101 +/- 0 min 0.00039101 max 0.00039101 sum 0.00039101\nConnection time histogram (s) : count 1 avg 0.00039101 +/- 0 min 0.00039101 max 0.00039101 sum 0.00039101\n# range, mid point, percentile, count\n>= 0.00039101 <= 0.00039101 , 0.00039101 , 100.00, 1\n# target 50% 0.00039101\n# target 75% 0.00039101\n# target 90% 0.00039101\n# target 99% 0.00039101\n# target 99.9% 0.00039101\nSockets used: 1 (for perfect keepalive, would be 1)\nUniform: false, Jitter: false, Catchup allowed: true\nIP addresses distribution:\n127.0.0.1:35037: 1\nCode 200 : 4127 (100.0 %)\nResponse Header Sizes : count 4127 avg 0 +/- 0 min 0 max 0 sum 0\nResponse Body/Total Sizes : count 4127 avg 0 +/- 0 min 0 max 0 sum 0"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestLoadTestHandlerPreservesDefaultQueryParams/non-positive_t_c_qps_clamp_to_defaults"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
