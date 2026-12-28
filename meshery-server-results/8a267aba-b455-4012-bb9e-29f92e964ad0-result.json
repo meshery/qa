@@ -1,0 +1,46 @@
+{
+  "uuid": "8a267aba-b455-4012-bb9e-29f92e964ad0",
+  "name": "TestDeleteConnectionUntrackedMachine",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnectionUntrackedMachine",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798456776966,
+  "stop": 1798456776991,
+  "statusDetails": {
+    "message": "2026/12/28 11:19:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.472ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"ede77d82-2020-45db-5c29-f073dc895de8\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/28 11:19:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.145ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"ede77d82-2020-45db-5c29-f073dc895de8\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/28 11:19:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.164ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"ede77d82-2020-45db-5c29-f073dc895de8\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/28 11:19:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.130ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"ede77d82202045db5c29f073dc895de8\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/28 11:19:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.137ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"ede77d82202045db5c29f073dc895de8\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnectionUntrackedMachine"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
