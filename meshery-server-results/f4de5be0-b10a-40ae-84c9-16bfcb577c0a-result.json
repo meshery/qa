@@ -1,0 +1,46 @@
+{
+  "uuid": "f4de5be0-b10a-40ae-84c9-16bfcb577c0a",
+  "name": "TestConnectFailureDoesNotExposeCredentialsInTheURL/grafana_unparseable",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConnectFailureDoesNotExposeCredentialsInTheURL/grafana_unparseable",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798486427560,
+  "stop": 1798486427622,
+  "statusDetails": {
+    "message": "2026/12/28 19:33:47 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/events_persister.go:141 \u001b[35;1mattempt to write a readonly database\n\u001b[0m\u001b[33m[2.919ms] \u001b[34;1m[rows:0]\u001b[0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"51f29914-77e2-452b-905b-d8563a43b86b\",\"update\",\"connection\",\"2026-12-28 19:33:47.558\",NULL,\"Failed to interact with the connection.\",\"c67684a0-deb0-496a-a7d8-4bd07d7d8bc7\",\"{\"\"error\"\":{\"\"Code\"\":\"\"meshery-server-1546\"\",\"\"Severity\"\":2,\"\"ShortDescription\"\":[\"\"Unable to read the stored connection to check it before connecting\"\"],\"\"LongDescription\"\":[\"\"Connection 9713e196-ec90-4a53-8651-5eaa5f672dcb: credential with id 070f2f94-b6a3-4483-afe1-587ead55de5d not found\"\"],\"\"ProbableCause\"\":[\"\"The connection was not registered, was deleted, or its credential could not be read\"\"],\"\"SuggestedRemediation\"\":[\"\"Register the connection again, then connect it\"\"]}}\",\"a306750e-302a-4e78-af3f-d5785c8a559b\",\"error\",\"unread\",\"93acb01f-d954-41e6-b4f8-c913c53c3863\",\"2026-12-28 19:33:47.561\",\"51f29914-77e2-452b-905b-d8563a43b86b\",NULL,NULL,NULL,NULL,NULL,NULL,\"meshery-server\",NULL,NULL,NULL,NULL)\n\r\n2026/12/28 19:33:47 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.150ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"02816493-deb4-4ac3-8459-ebf9e3dead92\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConnectFailureDoesNotExposeCredentialsInTheURL/grafana_unparseable"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
