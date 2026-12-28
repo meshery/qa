@@ -1,0 +1,46 @@
+{
+  "uuid": "869fb001-dee1-4383-8026-074e46906429",
+  "name": "TestUpdateConnectionByID_DeletedDuringUpdateReturnsNotFound",
+  "fullName": "github.com/meshery/meshery/server/models::TestUpdateConnectionByID_DeletedDuringUpdateReturnsNotFound",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798440711600,
+  "stop": 1798440711678,
+  "statusDetails": {
+    "message": "2026/12/28 06:51:51 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.198ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"54485dcd-7e7c-4f39-9ebb-9f246785afd4\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/28 06:51:51 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:644 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[1.407ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"54485dcd-7e7c-4f39-9ebb-9f246785afd4\" AND deleted_at IS NULL ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestUpdateConnectionByID_DeletedDuringUpdateReturnsNotFound"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
