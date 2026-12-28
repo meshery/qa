@@ -1,0 +1,46 @@
+{
+  "uuid": "2888f7a4-e05e-4b46-8ec0-e712bb1ad20b",
+  "name": "TestDeleteConnectionProviderRefusalAfterTeardownFailure",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnectionProviderRefusalAfterTeardownFailure",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798463525041,
+  "stop": 1798463525490,
+  "statusDetails": {
+    "message": "2026/12/28 13:12:05 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:56 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[344.126ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `connections` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/28 13:12:05 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.099ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"37f1b6d0-6b13-b598-b1b2-929c1789654b\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnectionProviderRefusalAfterTeardownFailure"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
