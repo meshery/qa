@@ -1,0 +1,46 @@
+{
+  "uuid": "ebae6efe-7332-4d95-bc6c-fb90c08dbc4f",
+  "name": "TestDefaultRegisterActionRegisteredAgainWithoutSecretKeepsTheCredential/empty",
+  "fullName": "github.com/meshery/meshery/server/machines::TestDefaultRegisterActionRegisteredAgainWithoutSecretKeepsTheCredential/empty",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798479055531,
+  "stop": 1798479056325,
+  "statusDetails": {
+    "message": "2026/12/28 17:30:56 \u001b[32m/home/runner/work/meshery/meshery/server/machines/actions_test.go:27 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[502.837ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `connections` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/28 17:30:56 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.174ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"5e0f3255-f4b2-4c2c-a68e-dcc4fbb022a2\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/machines"
+    },
+    {
+      "name": "suite",
+      "value": "server/machines"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDefaultRegisterActionRegisteredAgainWithoutSecretKeepsTheCredential/empty"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
