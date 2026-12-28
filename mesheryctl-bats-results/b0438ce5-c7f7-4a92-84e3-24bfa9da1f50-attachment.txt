@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 54893
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                CREATED     UPDATED
+  391e8590-34ac-44bc-abe3-2681b281a7e6  dea82811  nginx                               12-28-2026  12-28-2026
+  34022ddf-61b4-4e58-9e0d-56c036072731  dea82811  nginx                               12-28-2026  12-28-2026
+  adb76adc-3e10-45b7-818e-5a9b339e36d5  dea82811  nginx                               12-28-2026  12-28-2026
+  aa29a041-6159-4f31-97ae-8a0eeeeefe90  dea82811  nginx                               12-28-2026  12-28-2026
+  e7fa7609-eccc-466c-9556-0578716963c9  dea82811  nginx                               12-28-2026  12-28-2026
+  d4be9100-1d4b-4d19-a9da-e7b8aa5bf4ed  7de5540d  Web App with Prometheus Monitoring  12-28-2026  12-28-2026
+  2eaa09ae-7037-4af9-8895-b24a81f16fd5  90464ad8  whereami                            12-27-2026  12-28-2026
+  f6be8b14-59d8-4976-9fd5-c770f81e1e74  dea82811  nginx                               12-27-2026  12-27-2026
+  12990b68-87db-4eaf-aea4-0b2bbe442767  dea82811  nginx                               12-27-2026  12-27-2026
+  c0f509ed-caea-456b-ad0a-655ec4443a1b  dea82811  nginx                               12-27-2026  12-27-2026
+--
+
+Last output:
+Total number of designs: 54893
+Page: 1
+DESIGN ID                             OWNER     NAME                                CREATED     UPDATED
+391e8590-34ac-44bc-abe3-2681b281a7e6  dea82811  nginx                               12-28-2026  12-28-2026
+34022ddf-61b4-4e58-9e0d-56c036072731  dea82811  nginx                               12-28-2026  12-28-2026
+adb76adc-3e10-45b7-818e-5a9b339e36d5  dea82811  nginx                               12-28-2026  12-28-2026
+aa29a041-6159-4f31-97ae-8a0eeeeefe90  dea82811  nginx                               12-28-2026  12-28-2026
+e7fa7609-eccc-466c-9556-0578716963c9  dea82811  nginx                               12-28-2026  12-28-2026
+d4be9100-1d4b-4d19-a9da-e7b8aa5bf4ed  7de5540d  Web App with Prometheus Monitoring  12-28-2026  12-28-2026
+2eaa09ae-7037-4af9-8895-b24a81f16fd5  90464ad8  whereami                            12-27-2026  12-28-2026
+f6be8b14-59d8-4976-9fd5-c770f81e1e74  dea82811  nginx                               12-27-2026  12-27-2026
+12990b68-87db-4eaf-aea4-0b2bbe442767  dea82811  nginx                               12-27-2026  12-27-2026
+c0f509ed-caea-456b-ad0a-655ec4443a1b  dea82811  nginx                               12-27-2026  12-27-2026
