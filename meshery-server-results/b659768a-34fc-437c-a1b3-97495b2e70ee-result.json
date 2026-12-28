@@ -1,0 +1,46 @@
+{
+  "uuid": "b659768a-34fc-437c-a1b3-97495b2e70ee",
+  "name": "TestSaveAndUpdateConnection_RejectUnsafeKubeCredential/matching_server_kubeconfig_remains_untrusted_on_direct_writes/PUT",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestSaveAndUpdateConnection_RejectUnsafeKubeCredential/matching_server_kubeconfig_remains_untrusted_on_direct_writes/PUT",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798443331519,
+  "stop": 1798443332632,
+  "statusDetails": {
+    "message": "2026/12/28 07:35:31 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:56 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[420.975ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `connections` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/28 07:35:32 \u001b[32m/home/runner/work/meshery/meshery/server/handlers/delete_connection_test.go:56 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[397.410ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `k8s_contexts` (`id` text,`name` text,`auth` text,`cluster` text,`server` text,`meshery_instance_id` text,`kubernetes_server_id` text,`deployment_type` text,`version` text,`updated_at` datetime,`created_at` datetime,`connection_id` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/28 07:35:32 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.113ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"c23ce33a-a3d0-43a3-b141-2be070f161ca\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestSaveAndUpdateConnection_RejectUnsafeKubeCredential/matching_server_kubeconfig_remains_untrusted_on_direct_writes/PUT"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
