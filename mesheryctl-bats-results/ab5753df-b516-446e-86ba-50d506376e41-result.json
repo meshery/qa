@@ -1,0 +1,45 @@
+{
+  "uuid": "ab5753df-b516-446e-86ba-50d506376e41",
+  "name": "mesheryctl perf apply runs successfully with test-profile and valid URL",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798487935359,
+  "stop": 1798487935360,
+  "statusDetails": {
+    "message": "`assert_success' failed",
+    "trace": "(from function `assert_success' in file /usr/lib/bats-assert/src/assert_success.bash, line 42,\n in test file 004-perf/00-perf-apply.bats, line 20)\n  `assert_success' failed\n\n-- command failed --\nstatus : 1\noutput (2 lines):\n  Error: Access to this resource is unauthorized. | Short Description: Unauthenticated User | Probable Cause: You haven't logged in to Meshery. | Suggested Remediation: To proceed, log in using `mesheryctl system login`.\n  Error code: mesheryctl-1101\n--\n\nLast output:\nError: Access to this resource is unauthorized. | Short Description: Unauthenticated User | Probable Cause: You haven't logged in to Meshery. | Suggested Remediation: To proceed, log in using `mesheryctl system login`.\nError code: mesheryctl-1101"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Performance"
+    },
+    {
+      "name": "testGroup",
+      "value": "Performance Apply"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "ab5753df-b516-446e-86ba-50d506376e41-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
