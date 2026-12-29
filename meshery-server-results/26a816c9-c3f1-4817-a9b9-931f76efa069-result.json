@@ -1,0 +1,46 @@
+{
+  "uuid": "26a816c9-c3f1-4817-a9b9-931f76efa069",
+  "name": "TestGetComponentMetadata_ConcurrentRace",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetComponentMetadata_ConcurrentRace",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798550263632,
+  "stop": 1798550263819,
+  "statusDetails": {
+    "message": "2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[1.980ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-0\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[9.438ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-4\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[8.829ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-4\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.084ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-1\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[13.541ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-3\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[18.463ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-1\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[20.935ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-0\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[24.019ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-0\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[33.009ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-4\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[34.631ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-1\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[34.402ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-2\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[37.077ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-2\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[36.989ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-1\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[37.911ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-3\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[37.814ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-3\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[36.745ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-2\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[37.737ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-0\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.133ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-3\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.075ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-1\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2026/12/29 13:17:43 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:705 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.087ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Kind-3\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetComponentMetadata_ConcurrentRace"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
