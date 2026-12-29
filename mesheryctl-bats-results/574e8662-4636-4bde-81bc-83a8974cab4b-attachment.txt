@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 55075
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                  CREATED     UPDATED
+  749b35cd-60c8-49dd-8c3c-b861d805cb25  dea82811  nginx                                 12-29-2026  12-29-2026
+  21612fe3-f262-4f81-aa3b-3f8d1a87d923  dea82811  nginx                                 12-29-2026  12-29-2026
+  38936788-36e6-474a-b39d-7e4b57905742  dea82811  nginx                                 12-29-2026  12-29-2026
+  0644b960-d4f6-462d-8272-20ccba549e3b  7e9f9c09  my-first-kubernetes-web-architecture  12-29-2026  12-29-2026
+  0ea44b16-5210-4dcc-82db-d9f393ecc284  eb1e8914  nginx-web-stac                        12-29-2026  12-29-2026
+  db5be51b-a778-4d4b-964c-9c527514a4f1  dea82811  nginx                                 12-29-2026  12-29-2026
+  3666625c-a7d7-4d47-900d-83df2da21a1d  dea82811  nginx                                 12-29-2026  12-29-2026
+  7dc9b118-b4e3-44fd-8236-752b14ac161c  dea82811  nginx                                 12-29-2026  12-29-2026
+  9fb7492b-deb9-4aa0-91b5-5587f71fd1ec  dea82811  nginx                                 12-29-2026  12-29-2026
+  5748476c-87cd-4c2e-b0a0-3db0b4d6eee2  dea82811  nginx                                 12-29-2026  12-29-2026
+--
+
+Last output:
+Total number of designs: 55075
+Page: 1
+DESIGN ID                             OWNER     NAME                                  CREATED     UPDATED
+749b35cd-60c8-49dd-8c3c-b861d805cb25  dea82811  nginx                                 12-29-2026  12-29-2026
+21612fe3-f262-4f81-aa3b-3f8d1a87d923  dea82811  nginx                                 12-29-2026  12-29-2026
+38936788-36e6-474a-b39d-7e4b57905742  dea82811  nginx                                 12-29-2026  12-29-2026
+0644b960-d4f6-462d-8272-20ccba549e3b  7e9f9c09  my-first-kubernetes-web-architecture  12-29-2026  12-29-2026
+0ea44b16-5210-4dcc-82db-d9f393ecc284  eb1e8914  nginx-web-stac                        12-29-2026  12-29-2026
+db5be51b-a778-4d4b-964c-9c527514a4f1  dea82811  nginx                                 12-29-2026  12-29-2026
+3666625c-a7d7-4d47-900d-83df2da21a1d  dea82811  nginx                                 12-29-2026  12-29-2026
+7dc9b118-b4e3-44fd-8236-752b14ac161c  dea82811  nginx                                 12-29-2026  12-29-2026
+9fb7492b-deb9-4aa0-91b5-5587f71fd1ec  dea82811  nginx                                 12-29-2026  12-29-2026
+5748476c-87cd-4c2e-b0a0-3db0b4d6eee2  dea82811  nginx                                 12-29-2026  12-29-2026
