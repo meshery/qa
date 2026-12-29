@@ -1,0 +1,46 @@
+{
+  "uuid": "1e68ebd3-ac96-4aa9-9ce1-bc1e27f6ae3f",
+  "name": "TestConnectFailureDoesNotExposeCredentialsInTheURL",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConnectFailureDoesNotExposeCredentialsInTheURL",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798547856729,
+  "stop": 1798547856904,
+  "statusDetails": {
+    "message": "2026/12/29 12:37:36 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/events_persister.go:141 \u001b[35;1mattempt to write a readonly database\n\u001b[0m\u001b[33m[0.364ms] \u001b[34;1m[rows:0]\u001b[0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"c3e3462e-7b6b-4d2d-8904-80c4f8a4b27c\",\"update\",\"connection\",\"2026-12-29 12:37:36.727\",NULL,\"Failed to interact with the connection.\",\"ee12e485-043c-445a-adfa-c3a21cfd2957\",\"{\"\"error\"\":{\"\"Code\"\":\"\"meshery-server-1546\"\",\"\"Severity\"\":2,\"\"ShortDescription\"\":[\"\"Unable to read the stored connection to check it before connecting\"\"],\"\"LongDescription\"\":[\"\"Connection fbb0866d-8cab-4db5-9fc4-bd6484b160e6: credential with id 98bb823b-11f8-41e6-9fdd-22e6663c8781 not found\"\"],\"\"ProbableCause\"\":[\"\"The connection was not registered, was deleted, or its credential could not be read\"\"],\"\"SuggestedRemediation\"\":[\"\"Register the connection again, then connect it\"\"]}}\",\"b1a933de-ab06-4bf0-a485-9e33bcee8c61\",\"error\",\"unread\",\"f563e650-6b3a-44ea-a744-c338c6c291e8\",\"2026-12-29 12:37:36.727\",\"c3e3462e-7b6b-4d2d-8904-80c4f8a4b27c\",NULL,NULL,NULL,NULL,NULL,NULL,\"meshery-server\",NULL,NULL,NULL,NULL)"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConnectFailureDoesNotExposeCredentialsInTheURL"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
