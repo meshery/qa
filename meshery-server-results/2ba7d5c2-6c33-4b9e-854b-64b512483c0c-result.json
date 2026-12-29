@@ -1,0 +1,46 @@
+{
+  "uuid": "2ba7d5c2-6c33-4b9e-854b-64b512483c0c",
+  "name": "TestConnectWithSkipCredentialVerification/grafana",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConnectWithSkipCredentialVerification/grafana",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798531909380,
+  "stop": 1798531909444,
+  "statusDetails": {
+    "message": "2026/12/29 08:11:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/events_persister.go:141 \u001b[35;1mattempt to write a readonly database\n\u001b[0m\u001b[33m[0.331ms] \u001b[34;1m[rows:0]\u001b[0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"7c875249-acb9-406e-9a3e-641b7d0196f8\",\"update\",\"connection\",\"2026-12-29 08:11:49.349\",NULL,\"Failed to interact with the connection.\",\"9960ac49-af29-482d-8268-e21554705331\",\"{\"\"error\"\":{\"\"Code\"\":\"\"meshery-server-1547\"\",\"\"Severity\"\":2,\"\"ShortDescription\"\":[\"\"The connection's health check failed\"\"],\"\"LongDescription\"\":[\"\"The health check of http://127.0.0.1:42743 failed\"\"],\"\"ProbableCause\"\":[\"\"The URL is incorrect or not reachable from Meshery\"\",\"\"The service rejected the linked credential\"\"],\"\"SuggestedRemediation\"\":[\"\"Check the connection's URL and credential, register the connection again with the corrected details, then connect it\"\"]}}\",\"3c8b6380-87e7-4478-bf26-628443d208e6\",\"error\",\"unread\",\"eedeabb7-1240-4cc8-a802-29734dd18c92\",\"2026-12-29 08:11:49.384\",\"7c875249-acb9-406e-9a3e-641b7d0196f8\",NULL,NULL,NULL,NULL,NULL,NULL,\"meshery-server\",NULL,NULL,NULL,NULL)\n\r\n2026/12/29 08:11:49 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:293 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[2.733ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"efaf30b7-e1a6-42cd-853e-52a755fe8788\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConnectWithSkipCredentialVerification/grafana"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
