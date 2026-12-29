@@ -1,0 +1,46 @@
+{
+  "uuid": "f808bbf8-6e4f-4ba8-b76c-cfde8c726153",
+  "name": "TestMapModelRelatedDataSurfacesRegistryErrors",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestMapModelRelatedDataSurfacesRegistryErrors",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798535302485,
+  "stop": 1798535303322,
+  "statusDetails": {
+    "message": "2026/12/29 09:08:22 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[296.631ms] \u001b[33m[rows:0]\u001b[35m CREATE INDEX `idx_component_definition_dbs_model_id` ON `component_definition_dbs`(`model_id`)\u001b[0m\n\r\n2026/12/29 09:08:23 \u001b[32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/registry.go:99 \u001b[33mSLOW SQL >= 200ms\n\u001b[0m\u001b[31;1m[212.301ms] \u001b[33m[rows:0]\u001b[35m CREATE TABLE `relationship_definition_dbs` (`id` text,`capabilities` blob,`evaluation_query` text,`kind` text,`metadata` blob,`model` blob,`model_id` text,`schema_version` text,`selectors` blob,`sub_type` text,`status` text,`type` text,`version` text,PRIMARY KEY (`id`))\u001b[0m\n\r\n2026/12/29 09:08:23 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/v1beta1/component_filter.go:155 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.100ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `component_definition_dbs` JOIN model_dbs ON component_definition_dbs.model_id = model_dbs.id JOIN category_dbs ON model_dbs.category_id = category_dbs.id JOIN connections ON connections.id = model_dbs.connection_id WHERE component_definition_dbs.status = \"enabled\" AND component_definition_dbs.component->>'kind'  = \"Comment\" AND model_dbs.name = \"meshery-core\" AND component_definition_dbs.component->>'version'  = \"core.meshery.io/v1alpha1\"\n\r\n2026/12/29 09:08:23 \u001b[31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.33/models/meshmodel/registry/v1beta1/component_filter.go:155 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.060ms] \u001b[34;1m[rows:0]\u001b[0m SELECT count(*) FROM `component_definition_dbs` JOIN model_dbs ON component_definition_dbs.model_id = model_dbs.id JOIN category_dbs ON model_dbs.category_id = category_dbs.id JOIN connections ON connections.id = model_dbs.connection_id WHERE component_definition_dbs.status = \"enabled\" AND component_definition_dbs.component->>'kind'  = \"Comment\" AND component_definition_dbs.component->>'version'  = \"core.meshery.io/v1alpha1\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestMapModelRelatedDataSurfacesRegistryErrors"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
