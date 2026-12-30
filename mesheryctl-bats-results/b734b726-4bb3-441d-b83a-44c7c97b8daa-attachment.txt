@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 55471
+  Page: 1
+  DESIGN ID                             OWNER     NAME                                         CREATED     UPDATED
+  574f869c-37d0-4de4-851c-cf1cb4630451  dea82811  nginx                                        12-30-2026  12-30-2026
+  9c4c83f3-7184-4bab-87fa-daf69b0bf077  dea82811  nginx                                        12-30-2026  12-30-2026
+  d730646e-9907-4744-9926-6e244ca71a1b  dea82811  nginx                                        12-30-2026  12-30-2026
+  9aed13b7-54e5-4371-82b0-45276121104c  21f6f4a6  Untitled Design                              12-30-2026  12-30-2026
+  90ac46c7-e16c-4c33-b243-3e140f2e9fca  dea82811  nginx                                        12-30-2026  12-30-2026
+  6b4f9bb6-af60-4b16-863f-3c42e7517610  dea82811  nginx                                        12-30-2026  12-30-2026
+  19775575-3bae-48de-b42d-2d263126fdcf  dea82811  nginx                                        12-30-2026  12-30-2026
+  af846133-1ac0-4867-8864-d56e571bfd2d  dea82811  nginx                                        12-30-2026  12-30-2026
+  da01d2b2-41ff-4516-8275-7fc411400b45  e876f5d2  Prisca's-aws-3-tier-web-architecture-design  12-30-2026  12-30-2026
+  c0247db8-a5bf-44d2-bc7f-bd7817cdca91  2dc122d6  Prince Kumar Singh                           12-30-2026  12-30-2026
+--
+
+Last output:
+Total number of designs: 55471
+Page: 1
+DESIGN ID                             OWNER     NAME                                         CREATED     UPDATED
+574f869c-37d0-4de4-851c-cf1cb4630451  dea82811  nginx                                        12-30-2026  12-30-2026
+9c4c83f3-7184-4bab-87fa-daf69b0bf077  dea82811  nginx                                        12-30-2026  12-30-2026
+d730646e-9907-4744-9926-6e244ca71a1b  dea82811  nginx                                        12-30-2026  12-30-2026
+9aed13b7-54e5-4371-82b0-45276121104c  21f6f4a6  Untitled Design                              12-30-2026  12-30-2026
+90ac46c7-e16c-4c33-b243-3e140f2e9fca  dea82811  nginx                                        12-30-2026  12-30-2026
+6b4f9bb6-af60-4b16-863f-3c42e7517610  dea82811  nginx                                        12-30-2026  12-30-2026
+19775575-3bae-48de-b42d-2d263126fdcf  dea82811  nginx                                        12-30-2026  12-30-2026
+af846133-1ac0-4867-8864-d56e571bfd2d  dea82811  nginx                                        12-30-2026  12-30-2026
+da01d2b2-41ff-4516-8275-7fc411400b45  e876f5d2  Prisca's-aws-3-tier-web-architecture-design  12-30-2026  12-30-2026
+c0247db8-a5bf-44d2-bc7f-bd7817cdca91  2dc122d6  Prince Kumar Singh                           12-30-2026  12-30-2026
