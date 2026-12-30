@@ -1,0 +1,37 @@
+{
+  "uuid": "80a7a662-da5d-4caf-8cfb-086069b3cdcd",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798649303590,
+  "stop": 1798649303591,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 55387\n  Page: 1\n  DESIGN ID                             OWNER     NAME                                  CREATED     UPDATED\n  f63393b5-5931-472b-8cf6-a9eb546b41dc  ab3e1ab1  Request flow                          12-30-2026  12-30-2026\n  d48e7698-6038-4a78-947f-020f4294363c  240c4040  Scalable AI Model Inference Platform  12-30-2026  12-30-2026\n  f87bb4d3-6a20-4b07-baef-5e3f27ff4874  dea82811  nginx                                 12-30-2026  12-30-2026\n  5a06edc6-a513-44c9-b02f-5ed21157e95f  dea82811  nginx                                 12-30-2026  12-30-2026\n  124f5def-7215-49cf-b370-c4ffafca014b  1d1080ed  Configuring Prometheus-               12-23-2026  12-30-2026\n  27865282-306e-4cb1-8654-457d9738a02f  1af06620  online-shop                           12-30-2026  12-30-2026\n  8b89cfd1-36ad-4de2-9692-4754c40cd520  1af06620  online-shop                           12-30-2026  12-30-2026\n  aeec3522-a8d9-4bb7-825f-2d3c0894c441  1af06620  online-shop                           12-30-2026  12-30-2026\n  96e1f78d-70ad-4cd8-af96-c90da3223220  3d6f674c  Untitled Design                       12-30-2026  12-30-2026\n  bf34d99b-2a6c-45e8-8fba-abbef71b79a3  d296574b  first-design                          12-30-2026  12-30-2026\n--\n\nLast output:\nTotal number of designs: 55387\nPage: 1\nDESIGN ID                             OWNER     NAME                                  CREATED     UPDATED\nf63393b5-5931-472b-8cf6-a9eb546b41dc  ab3e1ab1  Request flow                          12-30-2026  12-30-2026\nd48e7698-6038-4a78-947f-020f4294363c  240c4040  Scalable AI Model Inference Platform  12-30-2026  12-30-2026\nf87bb4d3-6a20-4b07-baef-5e3f27ff4874  dea82811  nginx                                 12-30-2026  12-30-2026\n5a06edc6-a513-44c9-b02f-5ed21157e95f  dea82811  nginx                                 12-30-2026  12-30-2026\n124f5def-7215-49cf-b370-c4ffafca014b  1d1080ed  Configuring Prometheus-               12-23-2026  12-30-2026\n27865282-306e-4cb1-8654-457d9738a02f  1af06620  online-shop                           12-30-2026  12-30-2026\n8b89cfd1-36ad-4de2-9692-4754c40cd520  1af06620  online-shop                           12-30-2026  12-30-2026\naeec3522-a8d9-4bb7-825f-2d3c0894c441  1af06620  online-shop                           12-30-2026  12-30-2026\n96e1f78d-70ad-4cd8-af96-c90da3223220  3d6f674c  Untitled Design                       12-30-2026  12-30-2026\nbf34d99b-2a6c-45e8-8fba-abbef71b79a3  d296574b  first-design                          12-30-2026  12-30-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "80a7a662-da5d-4caf-8cfb-086069b3cdcd-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
