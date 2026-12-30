@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 55351
+  Page: 1
+  DESIGN ID                             OWNER     NAME                         CREATED     UPDATED
+  315d05f1-bfb1-4ca1-b840-529d1073f729  d5f15b7b  NGINX kubernetes Deployment  12-30-2026  12-30-2026
+  8d10da4a-5170-472c-9ad6-691a278b326d  dea82811  nginx                        12-30-2026  12-30-2026
+  52482140-97de-4cdc-95ef-9480eee1749d  dea82811  nginx                        12-30-2026  12-30-2026
+  bf34d99b-2a6c-45e8-8fba-abbef71b79a3  d296574b  first-design                 12-30-2026  12-30-2026
+  fc219776-8e4d-4346-8c91-18e201e20e55  dea82811  nginx                        12-30-2026  12-30-2026
+  f72879a2-5337-43fc-94ff-2eb144c57f77  dea82811  nginx                        12-30-2026  12-30-2026
+  f9b3c7b2-2b60-478f-96a4-e8e035a7b51c  dea82811  nginx                        12-30-2026  12-30-2026
+  097cc9f0-c1db-48b0-add2-336ac387e96a  dea82811  nginx                        12-30-2026  12-30-2026
+  5a75e698-63b9-4b09-b2e3-6bbe696e7779  dea82811  nginx                        12-30-2026  12-30-2026
+  1ee21cc4-cca5-4363-b052-657456501dee  dea82811  nginx                        12-30-2026  12-30-2026
+--
+
+Last output:
+Total number of designs: 55351
+Page: 1
+DESIGN ID                             OWNER     NAME                         CREATED     UPDATED
+315d05f1-bfb1-4ca1-b840-529d1073f729  d5f15b7b  NGINX kubernetes Deployment  12-30-2026  12-30-2026
+8d10da4a-5170-472c-9ad6-691a278b326d  dea82811  nginx                        12-30-2026  12-30-2026
+52482140-97de-4cdc-95ef-9480eee1749d  dea82811  nginx                        12-30-2026  12-30-2026
+bf34d99b-2a6c-45e8-8fba-abbef71b79a3  d296574b  first-design                 12-30-2026  12-30-2026
+fc219776-8e4d-4346-8c91-18e201e20e55  dea82811  nginx                        12-30-2026  12-30-2026
+f72879a2-5337-43fc-94ff-2eb144c57f77  dea82811  nginx                        12-30-2026  12-30-2026
+f9b3c7b2-2b60-478f-96a4-e8e035a7b51c  dea82811  nginx                        12-30-2026  12-30-2026
+097cc9f0-c1db-48b0-add2-336ac387e96a  dea82811  nginx                        12-30-2026  12-30-2026
+5a75e698-63b9-4b09-b2e3-6bbe696e7779  dea82811  nginx                        12-30-2026  12-30-2026
+1ee21cc4-cca5-4363-b052-657456501dee  dea82811  nginx                        12-30-2026  12-30-2026
