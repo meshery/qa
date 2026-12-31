@@ -1,0 +1,46 @@
+{
+  "uuid": "3edba863-119e-41b6-a492-751333ed3a23",
+  "name": "TestAddConnectionToEnvironmentRestoreConflictReReadsActive",
+  "fullName": "github.com/meshery/meshery/server/models::TestAddConnectionToEnvironmentRestoreConflictReReadsActive",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798750529233,
+  "stop": 1798750529273,
+  "statusDetails": {
+    "message": "2026/12/31 20:55:29 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/environment_persister.go:327 \u001b[35;1mUNIQUE constraint failed: environment_connection_mappings.environment_id, environment_connection_mappings.connection_id\n\u001b[0m\u001b[33m[0.147ms] \u001b[34;1m[rows:0]\u001b[0m UPDATE `environment_connection_mappings` SET `deleted_at`=NULL,`updated_at`=\"2026-12-31 20:55:29.272\" WHERE `id` = \"8bea64b5-466c-4288-982c-ded5942d72a1\"\n\r\n2026/12/31 20:55:29 \u001b[34;1m/home/runner/work/meshery/meshery/server/models/mapping_active_unique_test.go:534\n\u001b[0m\u001b[35m[warn] \u001b[0mremoving callback `test:inject_active_before_restore` from /home/runner/work/meshery/meshery/server/models/mapping_active_unique_test.go:534"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestAddConnectionToEnvironmentRestoreConflictReReadsActive"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
