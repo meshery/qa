@@ -1,0 +1,36 @@
+(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,
+ in test file 003-design/03-design-list.bats, line 17)
+  `assert_line --regexp "$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN"' failed
+
+-- no output line matches regular expression --
+regexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$
+output (13 lines):
+  Total number of designs: 55532
+  Page: 1
+  DESIGN ID                             OWNER     NAME                CREATED     UPDATED
+  8fc606d6-a404-452f-9fc2-28d49a52a47c  503da2d1  website-monitoring  12-31-2026  12-31-2026
+  4d3e2d8d-e098-48f4-acfd-c817dd155d9c  dea82811  nginx               12-31-2026  12-31-2026
+  077053a1-445c-44fb-b777-b8e228f81328  dea82811  nginx               12-31-2026  12-31-2026
+  7bc14cfa-c13e-4e5f-acd6-c66a06fbbbf8  dea82811  nginx               12-31-2026  12-31-2026
+  1d403538-e16a-41b2-8f08-73c5cfa7db9c  dea82811  nginx               12-31-2026  12-31-2026
+  60bfdf61-c280-4e6d-978c-cb6fc00c1879  dea82811  nginx               12-31-2026  12-31-2026
+  122055a3-5262-47c2-90fb-b5597c030dd1  dea82811  nginx               12-31-2026  12-31-2026
+  8a323526-379d-417d-accc-581bf3a5f6d6  dea82811  nginx               12-31-2026  12-31-2026
+  bc4ecb93-b656-40c9-a513-e59d0a49086d  dea82811  nginx               12-31-2026  12-31-2026
+  35a108fa-6125-43c5-a05e-9e91da0223ab  503da2d1  my-first-design     12-31-2026  12-31-2026
+--
+
+Last output:
+Total number of designs: 55532
+Page: 1
+DESIGN ID                             OWNER     NAME                CREATED     UPDATED
+8fc606d6-a404-452f-9fc2-28d49a52a47c  503da2d1  website-monitoring  12-31-2026  12-31-2026
+4d3e2d8d-e098-48f4-acfd-c817dd155d9c  dea82811  nginx               12-31-2026  12-31-2026
+077053a1-445c-44fb-b777-b8e228f81328  dea82811  nginx               12-31-2026  12-31-2026
+7bc14cfa-c13e-4e5f-acd6-c66a06fbbbf8  dea82811  nginx               12-31-2026  12-31-2026
+1d403538-e16a-41b2-8f08-73c5cfa7db9c  dea82811  nginx               12-31-2026  12-31-2026
+60bfdf61-c280-4e6d-978c-cb6fc00c1879  dea82811  nginx               12-31-2026  12-31-2026
+122055a3-5262-47c2-90fb-b5597c030dd1  dea82811  nginx               12-31-2026  12-31-2026
+8a323526-379d-417d-accc-581bf3a5f6d6  dea82811  nginx               12-31-2026  12-31-2026
+bc4ecb93-b656-40c9-a513-e59d0a49086d  dea82811  nginx               12-31-2026  12-31-2026
+35a108fa-6125-43c5-a05e-9e91da0223ab  503da2d1  my-first-design     12-31-2026  12-31-2026

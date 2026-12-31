@@ -1,0 +1,16 @@
+(from function `assert_success' in file /usr/lib/bats-assert/src/assert_success.bash, line 42,
+ in test file 007-connection/01-connection-create.bats, line 42)
+  `assert_success' failed
+
+-- command failed --
+status : 1
+output (3 lines):
+  Configuring Meshery to access Minikube...
+  Error: the server did not report context "minikube" as registered or connected; it may have changed since it was discovered, or its existing connection may be in another state such as disconnected (see `mesheryctl connection list`) | Short Description: Unable to set kubernetes context | Probable Cause: The specified Kubernetes context does not exist.  | Suggested Remediation: Verify that the Kubernetes context provided is valid and try again.
+  Error code: mesheryctl-1166
+--
+
+Last output:
+Configuring Meshery to access Minikube...
+Error: the server did not report context "minikube" as registered or connected; it may have changed since it was discovered, or its existing connection may be in another state such as disconnected (see `mesheryctl connection list`) | Short Description: Unable to set kubernetes context | Probable Cause: The specified Kubernetes context does not exist.  | Suggested Remediation: Verify that the Kubernetes context provided is valid and try again.
+Error code: mesheryctl-1166
