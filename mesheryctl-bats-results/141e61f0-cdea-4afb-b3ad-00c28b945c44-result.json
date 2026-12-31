@@ -1,0 +1,37 @@
+{
+  "uuid": "141e61f0-cdea-4afb-b3ad-00c28b945c44",
+  "name": "given all requirements met when running mesheryctl design list --page 1 then the total numbers of designs and a list of designs are displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798695109597,
+  "stop": 1798695109598,
+  "statusDetails": {
+    "message": "`assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed",
+    "trace": "(from function `assert_line' in file /usr/lib/bats-assert/src/assert_line.bash, line 219,\n in test file 003-design/03-design-list.bats, line 17)\n  `assert_line --regexp \"$DESIGN_LIST_OUTPUT__HEADER_REGEX_PATTERN\"' failed\n\n-- no output line matches regular expression --\nregexp : ^DESIGN[[:space:]]ID[[:space:]]+(USER[[:space:]]ID)?[[:space:]]+NAME[[:space:]]+CREATED[[:space:]]+UPDATED[[:space:]]+$\noutput (13 lines):\n  Total number of designs: 55525\n  Page: 1\n  DESIGN ID                             OWNER     NAME                                            CREATED     UPDATED\n  8a323526-379d-417d-accc-581bf3a5f6d6  dea82811  nginx                                           12-31-2026  12-31-2026\n  bc4ecb93-b656-40c9-a513-e59d0a49086d  dea82811  nginx                                           12-31-2026  12-31-2026\n  35a108fa-6125-43c5-a05e-9e91da0223ab  503da2d1  my-first-design                                 12-31-2026  12-31-2026\n  da335c72-e71d-45d5-819a-26700a34f2cb  dea82811  nginx                                           12-31-2026  12-31-2026\n  3d317da0-b503-45cf-be3e-6d1dce86a4b6  dea82811  nginx                                           12-31-2026  12-31-2026\n  42b4ee11-ef69-47d8-8602-112e54975eb8  8e014406  Meshery Playground - Request Flow               12-31-2026  12-31-2026\n  085643e5-afb2-44f2-af1f-193064224c60  062d24da  Meshery Design for Kubernetes Workshop Image-6  12-31-2026  12-31-2026\n  d4f6e4d3-05a9-41f9-8815-c73c8aed2bb9  cff0cc05  meshery-sglang-design-1                         12-31-2026  12-31-2026\n  f0aa63d9-50b6-4b7a-8ed4-cd62c26ff1fa  dea82811  nginx                                           12-31-2026  12-31-2026\n  9d0e2926-858d-414f-948a-8b2006a7949f  dea82811  nginx                                           12-31-2026  12-31-2026\n--\n\nLast output:\nTotal number of designs: 55525\nPage: 1\nDESIGN ID                             OWNER     NAME                                            CREATED     UPDATED\n8a323526-379d-417d-accc-581bf3a5f6d6  dea82811  nginx                                           12-31-2026  12-31-2026\nbc4ecb93-b656-40c9-a513-e59d0a49086d  dea82811  nginx                                           12-31-2026  12-31-2026\n35a108fa-6125-43c5-a05e-9e91da0223ab  503da2d1  my-first-design                                 12-31-2026  12-31-2026\nda335c72-e71d-45d5-819a-26700a34f2cb  dea82811  nginx                                           12-31-2026  12-31-2026\n3d317da0-b503-45cf-be3e-6d1dce86a4b6  dea82811  nginx                                           12-31-2026  12-31-2026\n42b4ee11-ef69-47d8-8602-112e54975eb8  8e014406  Meshery Playground - Request Flow               12-31-2026  12-31-2026\n085643e5-afb2-44f2-af1f-193064224c60  062d24da  Meshery Design for Kubernetes Workshop Image-6  12-31-2026  12-31-2026\nd4f6e4d3-05a9-41f9-8815-c73c8aed2bb9  cff0cc05  meshery-sglang-design-1                         12-31-2026  12-31-2026\nf0aa63d9-50b6-4b7a-8ed4-cd62c26ff1fa  dea82811  nginx                                           12-31-2026  12-31-2026\n9d0e2926-858d-414f-948a-8b2006a7949f  dea82811  nginx                                           12-31-2026  12-31-2026"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "141e61f0-cdea-4afb-b3ad-00c28b945c44-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
