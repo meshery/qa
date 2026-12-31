@@ -1,0 +1,75 @@
+(from function `assert_output' in file /usr/lib/bats-assert/src/assert_output.bash, line 186,
+ in test file 011-relationship/04-relationship-generate.bats, line 19)
+  `assert_output --partial "Generate relationships documents from a CSV file or Google Spreadsheet"' failed
+
+-- output does not contain substring --
+substring (1 lines):
+  Generate relationships documents from a CSV file or Google Spreadsheet
+output (32 lines):
+  Generate relationships documents from the repository models directory, a CSV file, or a Google Spreadsheet.
+  	Find more information at: https://docs.meshery.io/reference/mesheryctl/relationship/generate
+
+  Usage:
+    mesheryctl relationship generate [flags]
+
+  Examples:
+
+  // Generate relationships documents from the repository models directory
+  mesheryctl relationship generate --models-dir ./models
+
+  // Generate relationships documents from a CSV file
+  mesheryctl relationship generate --file <path-to-relationships.csv>
+
+  // Generate relationships documents with a custom output path
+  mesheryctl relationship generate --file <path-to-relationships.csv> --output <path-to-output.json>
+
+  // Generate relationships documents from a Google Spreadsheet
+  mesheryctl relationship generate --spreadsheet-id [Spreadsheet ID] --spreadsheet-cred $CRED
+
+
+  Flags:
+    -f, --file string               path to the relationships CSV file
+    -h, --help                      help for generate
+    -d, --models-dir string         path to the repository models directory containing relationship definitions
+    -o, --output string             path to the output JSON file (default: docs/data/RelationshipsData.json in the repository root)
+        --spreadsheet-cred string   base64 encoded credential to download the spreadsheet
+        --spreadsheet-id string     spreadsheet ID for the integration spreadsheet
+
+  Global Flags:
+        --config string   path to config file (default "/home/runner/.meshery/config.yaml")
+    -v, --verbose         verbose output
+--
+
+Last output:
+Generate relationships documents from the repository models directory, a CSV file, or a Google Spreadsheet.
+	Find more information at: https://docs.meshery.io/reference/mesheryctl/relationship/generate
+
+Usage:
+  mesheryctl relationship generate [flags]
+
+Examples:
+
+// Generate relationships documents from the repository models directory
+mesheryctl relationship generate --models-dir ./models
+
+// Generate relationships documents from a CSV file
+mesheryctl relationship generate --file <path-to-relationships.csv>
+
+// Generate relationships documents with a custom output path
+mesheryctl relationship generate --file <path-to-relationships.csv> --output <path-to-output.json>
+
+// Generate relationships documents from a Google Spreadsheet
+mesheryctl relationship generate --spreadsheet-id [Spreadsheet ID] --spreadsheet-cred $CRED
+
+
+Flags:
+  -f, --file string               path to the relationships CSV file
+  -h, --help                      help for generate
+  -d, --models-dir string         path to the repository models directory containing relationship definitions
+  -o, --output string             path to the output JSON file (default: docs/data/RelationshipsData.json in the repository root)
+      --spreadsheet-cred string   base64 encoded credential to download the spreadsheet
+      --spreadsheet-id string     spreadsheet ID for the integration spreadsheet
+
+Global Flags:
+      --config string   path to config file (default "/home/runner/.meshery/config.yaml")
+  -v, --verbose         verbose output
