@@ -1,0 +1,46 @@
+{
+  "uuid": "8bc407a2-38f6-4516-be0e-17afd96b7ea4",
+  "name": "TestUpdateConnectionById_NilSystemID_DoesNotPanic",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestUpdateConnectionById_NilSystemID_DoesNotPanic",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798741260161,
+  "stop": 1798741260194,
+  "statusDetails": {
+    "message": "2026/12/31 18:21:00 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:297 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.088ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"b08e4810-9aa0-4c2e-bbe2-97c5be2c84f1\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2026/12/31 18:21:00 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.093ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"b08e4810-9aa0-4c2e-bbe2-97c5be2c84f1\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/31 18:21:00 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.122ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"b08e4810-9aa0-4c2e-bbe2-97c5be2c84f1\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/31 18:21:00 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.085ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"b08e48109aa04c2ebbe297c5be2c84f1\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2026/12/31 18:21:00 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.086ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"b08e48109aa04c2ebbe297c5be2c84f1\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestUpdateConnectionById_NilSystemID_DoesNotPanic"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
