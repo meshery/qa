@@ -1,0 +1,46 @@
+{
+  "uuid": "9e40a446-ad9b-41ec-b5cd-3bf450b03195",
+  "name": "TestDeleteConnectionTeardownFailure/machine_context_never_assigned",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnectionTeardownFailure/machine_context_never_assigned",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798774001609,
+  "stop": 1798774001621,
+  "statusDetails": {
+    "message": "2027/01/01 03:26:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:298 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.074ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"bb0af84f-6b57-88f4-211c-6ef8b7f5c23e\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/01 03:26:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.050ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"bb0af84f-6b57-88f4-211c-6ef8b7f5c23e\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/01 03:26:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.066ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"bb0af84f-6b57-88f4-211c-6ef8b7f5c23e\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/01 03:26:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.061ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"bb0af84f6b5788f4211c6ef8b7f5c23e\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/01 03:26:41 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.056ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"bb0af84f6b5788f4211c6ef8b7f5c23e\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnectionTeardownFailure/machine_context_never_assigned"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
