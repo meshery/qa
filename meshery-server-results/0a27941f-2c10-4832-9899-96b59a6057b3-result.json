@@ -1,0 +1,46 @@
+{
+  "uuid": "0a27941f-2c10-4832-9899-96b59a6057b3",
+  "name": "TestConnectFailsWhenTheLinkedCredentialIsGone",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConnectFailsWhenTheLinkedCredentialIsGone",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798800398402,
+  "stop": 1798800398420,
+  "statusDetails": {
+    "message": "2027/01/01 10:46:38 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.138ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"a51a6377-6afa-413b-8483-61234084f12f\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/01 10:46:38 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/default_local_provider.go:2120 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.114ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `credentials` WHERE id = \"3638e327-da9b-499c-ba7d-4e708fd806fe\" AND deleted_at is NULL ORDER BY `credentials`.`id` LIMIT 1\n    testing.go:1464: TempDir RemoveAll cleanup: unlinkat /tmp/TestConnectFailsWhenTheLinkedCredentialIsGone2133073513/001: directory not empty"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConnectFailsWhenTheLinkedCredentialIsGone"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
