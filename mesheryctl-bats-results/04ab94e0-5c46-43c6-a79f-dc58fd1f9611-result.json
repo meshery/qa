@@ -1,0 +1,45 @@
+{
+  "uuid": "04ab94e0-5c46-43c6-a79f-dc58fd1f9611",
+  "name": "given no source flag when running mesheryctl relationship generate then an error message is displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798834962454,
+  "stop": 1798834962455,
+  "statusDetails": {
+    "message": "`assert_output --partial \"at least one of the flags in the group [spreadsheet-id file] is required\"' failed",
+    "trace": "(from function `assert_output' in file /usr/lib/bats-assert/src/assert_output.bash, line 186,\n in test file 011-relationship/04-relationship-generate.bats, line 27)\n  `assert_output --partial \"at least one of the flags in the group [spreadsheet-id file] is required\"' failed\n\n-- output does not contain substring --\nsubstring : at least one of the flags in the group [spreadsheet-id file] is required\noutput    : Error: at least one of the flags in the group [spreadsheet-id file models-dir] is required\n--\n\nLast output:\nError: at least one of the flags in the group [spreadsheet-id file models-dir] is required"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Relationship"
+    },
+    {
+      "name": "testGroup",
+      "value": "Relationship Generate"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "04ab94e0-5c46-43c6-a79f-dc58fd1f9611-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
