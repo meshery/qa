@@ -1,0 +1,46 @@
+{
+  "uuid": "addd1af1-e0c4-4ed4-acec-11e071afe4d3",
+  "name": "TestGetPerformanceProfile_DBError",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetPerformanceProfile_DBError",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798825055125,
+  "stop": 1798825055129,
+  "statusDetails": {
+    "message": "2027/01/01 17:37:35 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/performance_profile_persister.go:155 \u001b[35;1mno such table: performance_profiles\n\u001b[0m\u001b[33m[1.744ms] \u001b[34;1m[rows:0]\u001b[0m SELECT \n\t\t\tid, name, COALESCE(owner, \"00000000-0000-0000-0000-000000000000\") as owner, schedule, load_generators,\n\t\t\tendpoints, service_mesh, concurrent_request, qps, duration,\n\t\t\trequest_headers, request_cookies, request_body, content_type,\n\t\t\tmetadata, last_run, total_results, created_at, updated_at FROM `performance_profiles` WHERE id = \"92460fc6-5c86-47c2-83d1-0d191e67c1d8\" ORDER BY `performance_profiles`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetPerformanceProfile_DBError"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
