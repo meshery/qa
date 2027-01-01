@@ -1,0 +1,46 @@
+{
+  "uuid": "5815adf9-9efe-4d40-9b00-d45f9de561d0",
+  "name": "TestProcessConnectionRegistration_KubernetesKind_PersistNilPersisterReturns500",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestProcessConnectionRegistration_KubernetesKind_PersistNilPersisterReturns500",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798809267704,
+  "stop": 1798809267714,
+  "statusDetails": {
+    "message": "2027/01/01 13:14:27 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.059ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `connections` WHERE id = \"270cf58f-e7b6-4f90-8583-04365628d55d\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/01 13:14:27 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:107 \u001b[35;1mrecord not found\n\u001b[0m\u001b[33m[0.086ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"ctx-nilpersister-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestProcessConnectionRegistration_KubernetesKind_PersistNilPersisterReturns500"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

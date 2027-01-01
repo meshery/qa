@@ -1,0 +1,46 @@
+{
+  "uuid": "e1f3bd35-b8b2-4775-8136-2ebfb478d9d5",
+  "name": "TestKubernetesPingHandler_LocalProviderContextErrors/closed_database_returns_500",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestKubernetesPingHandler_LocalProviderContextErrors/closed_database_returns_500",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798809328367,
+  "stop": 1798809328370,
+  "statusDetails": {
+    "message": "2027/01/01 13:15:28 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.031ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"3a7d3713-7666-41db-89cc-764b730a196e\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/01 13:15:28 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.018ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"3a7d3713-7666-41db-89cc-764b730a196e\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/01 13:15:28 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.031ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE id = \"3a7d3713766641db89cc764b730a196e\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/01 13:15:28 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 \u001b[35;1msql: database is closed\n\u001b[0m\u001b[33m[0.015ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"3a7d3713766641db89cc764b730a196e\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestKubernetesPingHandler_LocalProviderContextErrors/closed_database_returns_500"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
