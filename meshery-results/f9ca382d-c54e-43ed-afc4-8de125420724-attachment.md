@@ -1,0 +1,729 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: connections.spec.ts >> Connection Management Tests >> Transition a Kubernetes connection between lifecycle states
+- Location: tests/e2e/connections.spec.ts:278:7
+
+# Error details
+
+```
+Error: Required-in-CI precondition failed: No connected Kubernetes cluster found to transition.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e8] [cursor=pointer]:
+          - img [ref=e9]
+          - img [ref=e10]
+        - list [ref=e11]:
+          - link "Dashboard" [ref=e13] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e14]:
+              - img [ref=e16]
+              - generic [ref=e21]: Dashboard
+          - generic [ref=e22]:
+            - link "Lifecycle Collapse" [ref=e23] [cursor=pointer]:
+              - /url: /management/connections
+              - generic [ref=e24]:
+                - img [ref=e26]
+                - generic [ref=e29]: Lifecycle
+              - button "Collapse" [expanded] [ref=e30]
+            - list [ref=e34]:
+              - button "Connections" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]:
+                  - img [ref=e39]
+                  - generic [ref=e74]: Connections
+              - button "Credentials" [ref=e76] [cursor=pointer]:
+                - generic [ref=e77]:
+                  - img [ref=e79]
+                  - generic [ref=e83]: Credentials
+              - button "Environments" [ref=e85] [cursor=pointer]:
+                - generic [ref=e86]:
+                  - img [ref=e88]
+                  - generic [ref=e94]: Environments
+              - button "Workspaces" [ref=e96] [cursor=pointer]:
+                - generic [ref=e97]:
+                  - img [ref=e99]
+                  - generic [ref=e103]: Workspaces
+              - button "Adapters" [ref=e105] [cursor=pointer]:
+                - generic [ref=e106]:
+                  - img [ref=e108]
+                  - generic [ref=e121]: Adapters
+          - generic [ref=e122]:
+            - link "Configuration Expand" [ref=e123] [cursor=pointer]:
+              - /url: /configuration/designs
+              - generic [ref=e124]:
+                - img [ref=e126]
+                - generic [ref=e131]: Configuration
+              - button "Expand" [ref=e132]
+            - generic [ref=e134] [cursor=pointer]: Catalog
+            - generic [ref=e136] [cursor=pointer]: Designs
+          - generic [ref=e137]:
+            - link "Telemetry Expand" [ref=e138] [cursor=pointer]:
+              - /url: /telemetry
+              - generic [ref=e139]:
+                - img [ref=e141]
+                - generic [ref=e145]: Telemetry
+              - button "Expand" [ref=e146]
+            - generic [ref=e148] [cursor=pointer]: Charts
+            - generic [ref=e150] [cursor=pointer]: Metrics
+          - generic [ref=e151]:
+            - link "Performance Expand" [ref=e152] [cursor=pointer]:
+              - /url: /performance
+              - generic [ref=e153]:
+                - img [ref=e155]
+                - generic [ref=e181]: Performance
+              - button "Expand" [ref=e182]
+            - generic [ref=e184] [cursor=pointer]: Profiles
+          - link "Extensions" [ref=e186] [cursor=pointer]:
+            - /url: /extensions
+            - generic [ref=e187]:
+              - img [ref=e189]
+              - generic [ref=e216]: Extensions
+          - generic [ref=e217]:
+            - separator [ref=e218]
+            - button "Kanvas icon Kanvas" [ref=e220] [cursor=pointer]:
+              - link "Kanvas icon Kanvas" [ref=e221]:
+                - /url: /extension/meshmap
+                - generic [ref=e223]:
+                  - img "Kanvas icon" [ref=e225]
+                  - generic [ref=e227]: Kanvas
+          - separator [ref=e228]
+        - generic [ref=e229]:
+          - button "Toggle sidebar navigation" [expanded] [ref=e230] [cursor=pointer]:
+            - img [ref=e232]
+          - group [ref=e234]:
+            - listitem [ref=e235]:
+              - link [ref=e236] [cursor=pointer]:
+                - /url: https://docs.meshery.io
+                - img [ref=e238]
+            - listitem [ref=e240]:
+              - link [ref=e241] [cursor=pointer]:
+                - /url: https://slack.meshery.io
+                - img [ref=e243]
+            - listitem [ref=e252]:
+              - link [ref=e253] [cursor=pointer]:
+                - /url: https://discuss.meshery.io
+                - img [ref=e255]
+            - listitem [ref=e257]:
+              - link [ref=e258] [cursor=pointer]:
+                - /url: https://github.com/meshery/meshery/issues/new/choose
+                - img [ref=e260]
+          - listitem [ref=e262]:
+            - generic [ref=e263]:
+              - text: undefined
+              - link [ref=e265] [cursor=pointer]:
+                - /url: https://docs.meshery.io/project/releases/undefined
+                - img [ref=e266]
+              - generic [ref=e268]:
+                - text: Update available
+                - link [ref=e269] [cursor=pointer]:
+                  - /url: https://docs.meshery.io/project/releases/v1.0.88
+                  - img [ref=e270]
+    - generic [ref=e272]:
+      - banner [ref=e273]:
+        - generic [ref=e275]:
+          - generic [ref=e277]:
+            - button [ref=e279] [cursor=pointer]:
+              - img [ref=e280]
+            - text: /
+            - button [ref=e289] [cursor=pointer]:
+              - img [ref=e290]
+            - group [ref=e294]:
+              - generic [ref=e299]:
+                - combobox [ref=e300] [cursor=pointer]:
+                  - generic [ref=e301]: My Workspace
+                - textbox: 47e67b82-133f-4c4a-aaab-534e83afd8b5
+                - img
+                - group
+            - heading "Connections" [level=5] [ref=e302]
+          - generic [ref=e304]:
+            - button "contexts" [ref=e307] [cursor=pointer]:
+              - generic [ref=e308]:
+                - img [ref=e309]
+                - generic [ref=e310]: "563"
+            - button [ref=e313] [cursor=pointer]:
+              - generic [ref=e314]:
+                - img [ref=e315]
+                - generic [ref=e318]: 99+
+            - button [ref=e322] [cursor=pointer]:
+              - img [ref=e324]
+            - button [ref=e326] [cursor=pointer]:
+              - img [ref=e327]
+      - generic [ref=e329]:
+        - main [ref=e330]:
+          - generic [ref=e331]:
+            - tablist [ref=e335]:
+              - tab "Connections" [selected] [ref=e336] [cursor=pointer]:
+                - generic [ref=e337]:
+                  - generic [ref=e338]: Connections
+                  - img [ref=e339]
+              - tab "MeshSync" [ref=e373] [cursor=pointer]:
+                - generic [ref=e374]:
+                  - generic [ref=e375]: MeshSync
+                  - img [ref=e376]
+                  - img [ref=e387]
+            - generic [ref=e390]:
+              - button "Create Connection" [ref=e393] [cursor=pointer]:
+                - img [ref=e394]
+                - paragraph [ref=e397]: Create Connection
+              - generic [ref=e399]:
+                - generic [ref=e402]:
+                  - textbox "Search Connections..." [active] [ref=e405]: kind-kind-cluster
+                  - button [ref=e407] [cursor=pointer]:
+                    - img [ref=e408]
+                - generic [ref=e411]:
+                  - button [ref=e415] [cursor=pointer]:
+                    - img [ref=e416]
+                  - button [ref=e421] [cursor=pointer]:
+                    - img [ref=e422]
+            - generic [ref=e424]:
+              - grid [ref=e426]:
+                - caption [ref=e427]
+                - rowgroup [ref=e428]:
+                  - row "Name Learn more about Name Environments Learn more about Environments Kind Learn more about Kind Category Learn more about Category Discovered At Learn more about Discovered At Status Learn more about Status Actions" [ref=e429]:
+                    - columnheader [ref=e430]:
+                      - generic [ref=e432] [cursor=pointer]:
+                        - checkbox [ref=e433]
+                        - img [ref=e434]
+                    - columnheader "Name Learn more about Name" [ref=e436]:
+                      - generic [ref=e437]:
+                        - generic [ref=e438]:
+                          - paragraph [ref=e439]: Name
+                          - button "Learn more about Name" [ref=e441] [cursor=pointer]:
+                            - img [ref=e442]
+                        - button [ref=e444] [cursor=pointer]:
+                          - img [ref=e445]
+                    - columnheader "Environments Learn more about Environments" [ref=e447]:
+                      - generic [ref=e449]:
+                        - paragraph [ref=e450]: Environments
+                        - button "Learn more about Environments" [ref=e452] [cursor=pointer]:
+                          - img [ref=e453]
+                    - columnheader "Kind Learn more about Kind" [ref=e455]:
+                      - generic [ref=e456]:
+                        - generic [ref=e457]:
+                          - paragraph [ref=e458]: Kind
+                          - button "Learn more about Kind" [ref=e460] [cursor=pointer]:
+                            - img [ref=e461]
+                        - button [ref=e463] [cursor=pointer]:
+                          - img [ref=e464]
+                    - columnheader "Category Learn more about Category" [ref=e466]:
+                      - generic [ref=e467]:
+                        - generic [ref=e468]:
+                          - paragraph [ref=e469]: Category
+                          - button "Learn more about Category" [ref=e471] [cursor=pointer]:
+                            - img [ref=e472]
+                        - button [ref=e474] [cursor=pointer]:
+                          - img [ref=e475]
+                    - columnheader "Discovered At Learn more about Discovered At" [ref=e477]:
+                      - generic [ref=e478]:
+                        - generic [ref=e479]:
+                          - paragraph [ref=e480]: Discovered At
+                          - button "Learn more about Discovered At" [ref=e482] [cursor=pointer]:
+                            - img [ref=e483]
+                        - button [ref=e485] [cursor=pointer]:
+                          - img [ref=e486]
+                    - columnheader "Status Learn more about Status" [ref=e488]:
+                      - generic [ref=e489]:
+                        - generic [ref=e490]:
+                          - paragraph [ref=e491]: Status
+                          - button "Learn more about Status" [ref=e493] [cursor=pointer]:
+                            - img [ref=e494]
+                        - button [ref=e496] [cursor=pointer]:
+                          - img [ref=e497]
+                    - columnheader "Actions" [ref=e499]
+                - rowgroup [ref=e500]:
+                  - row "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform a few seconds ago more" [ref=e501] [cursor=pointer]:
+                    - gridcell [ref=e502]:
+                      - generic [ref=e504]:
+                        - checkbox [ref=e505]
+                        - img [ref=e506]
+                    - gridcell "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status" [ref=e508]:
+                      - generic [ref=e509]:
+                        - generic [ref=e510]:
+                          - button "kind-kind-cluster" [ref=e512]:
+                            - img [ref=e516]
+                            - generic [ref=e518]: kind-kind-cluster
+                            - img [ref=e519]
+                          - button "Rename connection kind-kind-cluster" [ref=e521]:
+                            - img [ref=e522]
+                        - button "Learn more about Kubernetes connection status" [ref=e525]:
+                          - img [ref=e526]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e528]:
+                      - generic [ref=e531]:
+                        - generic [ref=e532]: Type a name to create and assign an environment
+                        - generic [ref=e533]:
+                          - log [ref=e535]
+                          - generic [ref=e536]:
+                            - generic [ref=e537]:
+                              - generic [ref=e538]: Select or create...
+                              - combobox [ref=e540]
+                            - img [ref=e544]
+                    - gridcell "kubernetes" [ref=e546]:
+                      - generic [ref=e547]: kubernetes
+                    - gridcell "platform" [ref=e548]:
+                      - generic [ref=e549]: platform
+                    - gridcell "a few seconds ago" [ref=e550]:
+                      - generic [ref=e552]: a few seconds ago
+                    - gridcell [ref=e553]:
+                      - generic [ref=e556]:
+                        - combobox "Connection status" [ref=e557]:
+                          - generic [ref=e558]:
+                            - img [ref=e559]
+                            - generic [ref=e561]: not found
+                        - textbox: not found
+                        - img
+                        - group
+                    - gridcell "more" [ref=e562]:
+                      - button "more" [ref=e565]:
+                        - img [ref=e566]
+                  - row "kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform 22 minutes ago more" [ref=e568] [cursor=pointer]:
+                    - gridcell [ref=e569]:
+                      - generic [ref=e571]:
+                        - checkbox [ref=e572]
+                        - img [ref=e573]
+                    - gridcell "kind-kind-cluster Learn more about Kubernetes connection status" [ref=e575]:
+                      - generic [ref=e576]:
+                        - button "kind-kind-cluster" [ref=e579]:
+                          - img [ref=e583]
+                          - generic [ref=e585]: kind-kind-cluster
+                          - img [ref=e586]
+                        - button "Learn more about Kubernetes connection status" [ref=e589]:
+                          - img [ref=e590]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e592]:
+                      - generic [ref=e595]:
+                        - generic [ref=e596]: Type a name to create and assign an environment
+                        - generic [ref=e597]:
+                          - log [ref=e599]
+                          - generic [ref=e600]:
+                            - generic [ref=e601]:
+                              - generic [ref=e602]: Select or create...
+                              - combobox [ref=e604]
+                            - img [ref=e608]
+                    - gridcell "kubernetes" [ref=e610]:
+                      - generic [ref=e611]: kubernetes
+                    - gridcell "platform" [ref=e612]:
+                      - generic [ref=e613]: platform
+                    - gridcell "22 minutes ago" [ref=e614]:
+                      - generic [ref=e616]: 22 minutes ago
+                    - gridcell [ref=e617]:
+                      - generic [ref=e620]:
+                        - combobox "Connection status" [disabled] [ref=e621]:
+                          - generic [ref=e622]:
+                            - img [ref=e623]
+                            - generic [ref=e625]: deleted
+                        - textbox [disabled]: deleted
+                        - img
+                        - group
+                    - gridcell "more" [ref=e626]:
+                      - button "more" [ref=e629]:
+                        - img [ref=e630]
+                  - row "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform 26 minutes ago more" [ref=e632] [cursor=pointer]:
+                    - gridcell [ref=e633]:
+                      - generic [ref=e635]:
+                        - checkbox [ref=e636]
+                        - img [ref=e637]
+                    - gridcell "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status" [ref=e639]:
+                      - generic [ref=e640]:
+                        - generic [ref=e641]:
+                          - button "kind-kind-cluster" [ref=e643]:
+                            - img [ref=e647]
+                            - generic [ref=e649]: kind-kind-cluster
+                            - img [ref=e650]
+                          - button "Rename connection kind-kind-cluster" [ref=e652]:
+                            - img [ref=e653]
+                        - button "Learn more about Kubernetes connection status" [ref=e656]:
+                          - img [ref=e657]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e659]:
+                      - generic [ref=e662]:
+                        - generic [ref=e663]: Type a name to create and assign an environment
+                        - generic [ref=e664]:
+                          - log [ref=e666]
+                          - generic [ref=e667]:
+                            - generic [ref=e668]:
+                              - generic [ref=e669]: Select or create...
+                              - combobox [ref=e671]
+                            - img [ref=e675]
+                    - gridcell "kubernetes" [ref=e677]:
+                      - generic [ref=e678]: kubernetes
+                    - gridcell "platform" [ref=e679]:
+                      - generic [ref=e680]: platform
+                    - gridcell "26 minutes ago" [ref=e681]:
+                      - generic [ref=e683]: 26 minutes ago
+                    - gridcell [ref=e684]:
+                      - generic [ref=e687]:
+                        - combobox "Connection status" [ref=e688]:
+                          - generic [ref=e689]:
+                            - img [ref=e690]
+                            - generic [ref=e692]: not found
+                        - textbox: not found
+                        - img
+                        - group
+                    - gridcell "more" [ref=e693]:
+                      - button "more" [ref=e696]:
+                        - img [ref=e697]
+                  - row "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform 43 minutes ago more" [ref=e699] [cursor=pointer]:
+                    - gridcell [ref=e700]:
+                      - generic [ref=e702]:
+                        - checkbox [ref=e703]
+                        - img [ref=e704]
+                    - gridcell "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status" [ref=e706]:
+                      - generic [ref=e707]:
+                        - generic [ref=e708]:
+                          - button "kind-kind-cluster" [ref=e710]:
+                            - img [ref=e714]
+                            - generic [ref=e716]: kind-kind-cluster
+                            - img [ref=e717]
+                          - button "Rename connection kind-kind-cluster" [ref=e719]:
+                            - img [ref=e720]
+                        - button "Learn more about Kubernetes connection status" [ref=e723]:
+                          - img [ref=e724]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e726]:
+                      - generic [ref=e729]:
+                        - generic [ref=e730]: Type a name to create and assign an environment
+                        - generic [ref=e731]:
+                          - log [ref=e733]
+                          - generic [ref=e734]:
+                            - generic [ref=e735]:
+                              - generic [ref=e736]: Select or create...
+                              - combobox [ref=e738]
+                            - img [ref=e742]
+                    - gridcell "kubernetes" [ref=e744]:
+                      - generic [ref=e745]: kubernetes
+                    - gridcell "platform" [ref=e746]:
+                      - generic [ref=e747]: platform
+                    - gridcell "43 minutes ago" [ref=e748]:
+                      - generic [ref=e750]: 43 minutes ago
+                    - gridcell [ref=e751]:
+                      - generic [ref=e754]:
+                        - combobox "Connection status" [ref=e755]:
+                          - generic [ref=e756]:
+                            - img [ref=e757]
+                            - generic [ref=e759]: not found
+                        - textbox: not found
+                        - img
+                        - group
+                    - gridcell "more" [ref=e760]:
+                      - button "more" [ref=e763]:
+                        - img [ref=e764]
+                  - row "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform 44 minutes ago more" [ref=e766] [cursor=pointer]:
+                    - gridcell [ref=e767]:
+                      - generic [ref=e769]:
+                        - checkbox [ref=e770]
+                        - img [ref=e771]
+                    - gridcell "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status" [ref=e773]:
+                      - generic [ref=e774]:
+                        - generic [ref=e775]:
+                          - button "kind-kind-cluster" [ref=e777]:
+                            - img [ref=e781]
+                            - generic [ref=e783]: kind-kind-cluster
+                            - img [ref=e784]
+                          - button "Rename connection kind-kind-cluster" [ref=e786]:
+                            - img [ref=e787]
+                        - button "Learn more about Kubernetes connection status" [ref=e790]:
+                          - img [ref=e791]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e793]:
+                      - generic [ref=e796]:
+                        - generic [ref=e797]: Type a name to create and assign an environment
+                        - generic [ref=e798]:
+                          - log [ref=e800]
+                          - generic [ref=e801]:
+                            - generic [ref=e802]:
+                              - generic [ref=e803]: Select or create...
+                              - combobox [ref=e805]
+                            - img [ref=e809]
+                    - gridcell "kubernetes" [ref=e811]:
+                      - generic [ref=e812]: kubernetes
+                    - gridcell "platform" [ref=e813]:
+                      - generic [ref=e814]: platform
+                    - gridcell "44 minutes ago" [ref=e815]:
+                      - generic [ref=e817]: 44 minutes ago
+                    - gridcell [ref=e818]:
+                      - generic [ref=e821]:
+                        - combobox "Connection status" [ref=e822]:
+                          - generic [ref=e823]:
+                            - img [ref=e824]
+                            - generic [ref=e826]: not found
+                        - textbox: not found
+                        - img
+                        - group
+                    - gridcell "more" [ref=e827]:
+                      - button "more" [ref=e830]:
+                        - img [ref=e831]
+                  - row "kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform an hour ago more" [ref=e833] [cursor=pointer]:
+                    - gridcell [ref=e834]:
+                      - generic [ref=e836]:
+                        - checkbox [ref=e837]
+                        - img [ref=e838]
+                    - gridcell "kind-kind-cluster Learn more about Kubernetes connection status" [ref=e840]:
+                      - generic [ref=e841]:
+                        - button "kind-kind-cluster" [ref=e844]:
+                          - img [ref=e848]
+                          - generic [ref=e850]: kind-kind-cluster
+                          - img [ref=e851]
+                        - button "Learn more about Kubernetes connection status" [ref=e854]:
+                          - img [ref=e855]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e857]:
+                      - generic [ref=e860]:
+                        - generic [ref=e861]: Type a name to create and assign an environment
+                        - generic [ref=e862]:
+                          - log [ref=e864]
+                          - generic [ref=e865]:
+                            - generic [ref=e866]:
+                              - generic [ref=e867]: Select or create...
+                              - combobox [ref=e869]
+                            - img [ref=e873]
+                    - gridcell "kubernetes" [ref=e875]:
+                      - generic [ref=e876]: kubernetes
+                    - gridcell "platform" [ref=e877]:
+                      - generic [ref=e878]: platform
+                    - gridcell "an hour ago" [ref=e879]:
+                      - generic [ref=e881]: an hour ago
+                    - gridcell [ref=e882]:
+                      - generic [ref=e885]:
+                        - combobox "Connection status" [disabled] [ref=e886]:
+                          - generic [ref=e887]:
+                            - img [ref=e888]
+                            - generic [ref=e890]: deleted
+                        - textbox [disabled]: deleted
+                        - img
+                        - group
+                    - gridcell "more" [ref=e891]:
+                      - button "more" [ref=e894]:
+                        - img [ref=e895]
+                  - row "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform an hour ago more" [ref=e897] [cursor=pointer]:
+                    - gridcell [ref=e898]:
+                      - generic [ref=e900]:
+                        - checkbox [ref=e901]
+                        - img [ref=e902]
+                    - gridcell "kind-kind-cluster Rename connection kind-kind-cluster Learn more about Kubernetes connection status" [ref=e904]:
+                      - generic [ref=e905]:
+                        - generic [ref=e906]:
+                          - button "kind-kind-cluster" [ref=e908]:
+                            - img [ref=e912]
+                            - generic [ref=e914]: kind-kind-cluster
+                            - img [ref=e915]
+                          - button "Rename connection kind-kind-cluster" [ref=e917]:
+                            - img [ref=e918]
+                        - button "Learn more about Kubernetes connection status" [ref=e921]:
+                          - img [ref=e922]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e924]:
+                      - generic [ref=e927]:
+                        - generic [ref=e928]: Type a name to create and assign an environment
+                        - generic [ref=e929]:
+                          - log [ref=e931]
+                          - generic [ref=e932]:
+                            - generic [ref=e933]:
+                              - generic [ref=e934]: Select or create...
+                              - combobox [ref=e936]
+                            - img [ref=e940]
+                    - gridcell "kubernetes" [ref=e942]:
+                      - generic [ref=e943]: kubernetes
+                    - gridcell "platform" [ref=e944]:
+                      - generic [ref=e945]: platform
+                    - gridcell "an hour ago" [ref=e946]:
+                      - generic [ref=e948]: an hour ago
+                    - gridcell [ref=e949]:
+                      - generic [ref=e952]:
+                        - combobox "Connection status" [ref=e953]:
+                          - generic [ref=e954]:
+                            - img [ref=e955]
+                            - generic [ref=e957]: not found
+                        - textbox: not found
+                        - img
+                        - group
+                    - gridcell "more" [ref=e958]:
+                      - button "more" [ref=e961]:
+                        - img [ref=e962]
+                  - row "controllers-config-e2e Rename connection controllers-config-e2e Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform an hour ago more" [ref=e964] [cursor=pointer]:
+                    - gridcell [ref=e965]:
+                      - generic [ref=e967]:
+                        - checkbox [ref=e968]
+                        - img [ref=e969]
+                    - gridcell "controllers-config-e2e Rename connection controllers-config-e2e Learn more about Kubernetes connection status" [ref=e971]:
+                      - generic [ref=e972]:
+                        - generic [ref=e973]:
+                          - button "controllers-config-e2e" [ref=e975]:
+                            - img [ref=e979]
+                            - generic [ref=e981]: controllers-config-e2e
+                            - img [ref=e982]
+                          - button "Rename connection controllers-config-e2e" [ref=e984]:
+                            - img [ref=e985]
+                        - button "Learn more about Kubernetes connection status" [ref=e988]:
+                          - img [ref=e989]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e991]:
+                      - generic [ref=e994]:
+                        - generic [ref=e995]: Type a name to create and assign an environment
+                        - generic [ref=e996]:
+                          - log [ref=e998]
+                          - generic [ref=e999]:
+                            - generic [ref=e1000]:
+                              - generic [ref=e1001]: Select or create...
+                              - combobox [ref=e1003]
+                            - img [ref=e1007]
+                    - gridcell "kubernetes" [ref=e1009]:
+                      - generic [ref=e1010]: kubernetes
+                    - gridcell "platform" [ref=e1011]:
+                      - generic [ref=e1012]: platform
+                    - gridcell "an hour ago" [ref=e1013]:
+                      - generic [ref=e1015]: an hour ago
+                    - gridcell [ref=e1016]:
+                      - generic [ref=e1019]:
+                        - combobox "Connection status" [ref=e1020]:
+                          - generic [ref=e1021]:
+                            - img [ref=e1022]
+                            - generic [ref=e1024]: not found
+                        - textbox: not found
+                        - img
+                        - group
+                    - gridcell "more" [ref=e1025]:
+                      - button "more" [ref=e1028]:
+                        - img [ref=e1029]
+                  - row "kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform 2 hours ago more" [ref=e1031] [cursor=pointer]:
+                    - gridcell [ref=e1032]:
+                      - generic [ref=e1034]:
+                        - checkbox [ref=e1035]
+                        - img [ref=e1036]
+                    - gridcell "kind-kind-cluster Learn more about Kubernetes connection status" [ref=e1038]:
+                      - generic [ref=e1039]:
+                        - button "kind-kind-cluster" [ref=e1042]:
+                          - img [ref=e1046]
+                          - generic [ref=e1048]: kind-kind-cluster
+                          - img [ref=e1049]
+                        - button "Learn more about Kubernetes connection status" [ref=e1052]:
+                          - img [ref=e1053]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e1055]:
+                      - generic [ref=e1058]:
+                        - generic [ref=e1059]: Type a name to create and assign an environment
+                        - generic [ref=e1060]:
+                          - log [ref=e1062]
+                          - generic [ref=e1063]:
+                            - generic [ref=e1064]:
+                              - generic [ref=e1065]: Select or create...
+                              - combobox [ref=e1067]
+                            - img [ref=e1071]
+                    - gridcell "kubernetes" [ref=e1073]:
+                      - generic [ref=e1074]: kubernetes
+                    - gridcell "platform" [ref=e1075]:
+                      - generic [ref=e1076]: platform
+                    - gridcell "2 hours ago" [ref=e1077]:
+                      - generic [ref=e1079]: 2 hours ago
+                    - gridcell [ref=e1080]:
+                      - generic [ref=e1083]:
+                        - combobox "Connection status" [disabled] [ref=e1084]:
+                          - generic [ref=e1085]:
+                            - img [ref=e1086]
+                            - generic [ref=e1088]: deleted
+                        - textbox [disabled]: deleted
+                        - img
+                        - group
+                    - gridcell "more" [ref=e1089]:
+                      - button "more" [ref=e1092]:
+                        - img [ref=e1093]
+                  - row "kind-kind-cluster Learn more about Kubernetes connection status Type a name to create and assign an environment Select or create... kubernetes platform 2 hours ago more" [ref=e1095] [cursor=pointer]:
+                    - gridcell [ref=e1096]:
+                      - generic [ref=e1098]:
+                        - checkbox [ref=e1099]
+                        - img [ref=e1100]
+                    - gridcell "kind-kind-cluster Learn more about Kubernetes connection status" [ref=e1102]:
+                      - generic [ref=e1103]:
+                        - button "kind-kind-cluster" [ref=e1106]:
+                          - img [ref=e1110]
+                          - generic [ref=e1112]: kind-kind-cluster
+                          - img [ref=e1113]
+                        - button "Learn more about Kubernetes connection status" [ref=e1116]:
+                          - img [ref=e1117]
+                    - gridcell "Type a name to create and assign an environment Select or create..." [ref=e1119]:
+                      - generic [ref=e1122]:
+                        - generic [ref=e1123]: Type a name to create and assign an environment
+                        - generic [ref=e1124]:
+                          - log [ref=e1126]
+                          - generic [ref=e1127]:
+                            - generic [ref=e1128]:
+                              - generic [ref=e1129]: Select or create...
+                              - combobox [ref=e1131]
+                            - img [ref=e1135]
+                    - gridcell "kubernetes" [ref=e1137]:
+                      - generic [ref=e1138]: kubernetes
+                    - gridcell "platform" [ref=e1139]:
+                      - generic [ref=e1140]: platform
+                    - gridcell "2 hours ago" [ref=e1141]:
+                      - generic [ref=e1143]: 2 hours ago
+                    - gridcell [ref=e1144]:
+                      - generic [ref=e1147]:
+                        - combobox "Connection status" [disabled] [ref=e1148]:
+                          - generic [ref=e1149]:
+                            - img [ref=e1150]
+                            - generic [ref=e1152]: deleted
+                        - textbox [disabled]: deleted
+                        - img
+                        - group
+                    - gridcell "more" [ref=e1153]:
+                      - button "more" [ref=e1156]:
+                        - img [ref=e1157]
+              - table [ref=e1159]:
+                - rowgroup [ref=e1160]:
+                  - 'row "Rows per page: 1-10 of 415 Previous Page Next Page" [ref=e1161]':
+                    - 'cell "Rows per page: 1-10 of 415 Previous Page Next Page" [ref=e1162]':
+                      - generic [ref=e1165]:
+                        - paragraph [ref=e1166]: "Rows per page:"
+                        - generic [ref=e1167]:
+                          - combobox "Rows per page:" [ref=e1168] [cursor=pointer]: "10"
+                          - textbox: "10"
+                          - img
+                        - paragraph [ref=e1169]: 1-10 of 415
+                        - generic [ref=e1170]:
+                          - button "Previous Page" [disabled]:
+                            - img
+                          - button "Next Page" [ref=e1171] [cursor=pointer]:
+                            - img [ref=e1172]
+        - contentinfo [ref=e1175]:
+          - paragraph [ref=e1176]:
+            - generic [ref=e1177] [cursor=pointer]:
+              - text: Built with
+              - img [ref=e1178]
+              - text: by the Meshery Community
+  - alert [ref=e1181]: Connections | Meshery
+```
+
+# Test source
+
+```ts
+  1  | import { test } from '../fixtures/project';
+  2  | 
+  3  | /**
+  4  |  * Report a failed precondition for a `@required-in-ci` test.
+  5  |  *
+  6  |  * In CI the precondition is provisioned by the job (Kind cluster, host
+  7  |  * kubeconfig, running server), so failing to meet it is a broken flow and
+  8  |  * the test must fail, not skip itself green. Locally the same precondition
+  9  |  * may legitimately be absent - no cluster on a contributor's machine - so
+  10 |  * the test self-skips there instead of blocking the run.
+  11 |  *
+  12 |  * Call this instead of `test.skip(true, reason)` at every precondition
+  13 |  * check in a required-in-CI test, then return. In CI it throws; locally
+  14 |  * `test.skip` throws Playwright's skip signal. Either way the lines after
+  15 |  * the call do not run.
+  16 |  */
+  17 | export function requirePrecondition(reason: string): never {
+  18 |   if (process.env.CI) {
+> 19 |     throw new Error(`Required-in-CI precondition failed: ${reason}`);
+     |           ^ Error: Required-in-CI precondition failed: No connected Kubernetes cluster found to transition.
+  20 |   }
+  21 |   test.skip(true, reason);
+  22 |   // test.skip(true, ...) always throws the skip signal; this only satisfies
+  23 |   // the `never` return type if that ever changes.
+  24 |   throw new Error(reason);
+  25 | }
+  26 | 
+```
