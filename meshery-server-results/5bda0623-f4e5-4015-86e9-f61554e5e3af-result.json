@@ -1,0 +1,46 @@
+{
+  "uuid": "5bda0623-f4e5-4015-86e9-f61554e5e3af",
+  "name": "TestMeshsyncDeleteEventRemovesChildRows",
+  "fullName": "github.com/meshery/meshery/server/models::TestMeshsyncDeleteEventRemovesChildRows",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798815508846,
+  "stop": 1798815508905,
+  "statusDetails": {
+    "message": "2027/01/01 14:58:28 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[3.240ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n\r\n2027/01/01 14:58:28 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[0.109ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestMeshsyncDeleteEventRemovesChildRows"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
