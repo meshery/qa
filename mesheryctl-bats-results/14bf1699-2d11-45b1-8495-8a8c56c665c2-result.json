@@ -1,0 +1,45 @@
+{
+  "uuid": "14bf1699-2d11-45b1-8495-8a8c56c665c2",
+  "name": "given both --file and --spreadsheet-id when running mesheryctl relationship generate then an error message is displayed",
+  "status": "failed",
+  "stage": "finished",
+  "start": 1798829517052,
+  "stop": 1798829517053,
+  "statusDetails": {
+    "message": "`assert_output --partial \"if any flags in the group [spreadsheet-id file] are set none of the others can be\"' failed",
+    "trace": "(from function `assert_output' in file /usr/lib/bats-assert/src/assert_output.bash, line 186,\n in test file 011-relationship/04-relationship-generate.bats, line 42)\n  `assert_output --partial \"if any flags in the group [spreadsheet-id file] are set none of the others can be\"' failed\n\n-- output does not contain substring --\nsubstring : if any flags in the group [spreadsheet-id file] are set none of the others can be\noutput    : Error: if any flags in the group [spreadsheet-id file models-dir] are set none of the others can be; [file spreadsheet-id] were all set\n--\n\nLast output:\nError: if any flags in the group [spreadsheet-id file models-dir] are set none of the others can be; [file spreadsheet-id] were all set"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "bats"
+    },
+    {
+      "name": "language",
+      "value": "bash"
+    },
+    {
+      "name": "project",
+      "value": "mesheryctl"
+    },
+    {
+      "name": "client",
+      "value": "CLI"
+    },
+    {
+      "name": "componentUnderTest",
+      "value": "Relationship"
+    },
+    {
+      "name": "testGroup",
+      "value": "Relationship Generate"
+    }
+  ],
+  "attachments": [
+    {
+      "name": "CLI output (bats)",
+      "source": "14bf1699-2d11-45b1-8495-8a8c56c665c2-attachment.txt",
+      "type": "text/plain"
+    }
+  ]
+}
