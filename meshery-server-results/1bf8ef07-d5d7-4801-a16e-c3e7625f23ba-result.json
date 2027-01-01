@@ -1,0 +1,46 @@
+{
+  "uuid": "1bf8ef07-d5d7-4801-a16e-c3e7625f23ba",
+  "name": "TestPersistStoreUpdateFreshness/seed_missing_row_with_opaque_version",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistStoreUpdateFreshness/seed_missing_row_with_opaque_version",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798778353015,
+  "stop": 1798778353060,
+  "statusDetails": {
+    "message": "2027/01/01 04:39:13 \u001b[31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 \u001b[35;1mno such table: component_definition_dbs\n\u001b[0m\u001b[33m[2.470ms] \u001b[34;1m[rows:0]\u001b[0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1463: stored resourceVersion=\"opaque\" binaryData=\"{\\\"blob\\\":\\\"AQI=\\\"}\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistStoreUpdateFreshness/seed_missing_row_with_opaque_version"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
