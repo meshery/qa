@@ -1,0 +1,46 @@
+{
+  "uuid": "bfdaa684-37a0-420d-a5fe-f23f20b3b262",
+  "name": "TestRelationshipClassificationIsCaseInsensitive/package_import",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestRelationshipClassificationIsCaseInsensitive/package_import",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798888400932,
+  "stop": 1798888401418,
+  "statusDetails": {
+    "message": "2027/01/02 11:13:21 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[208.066ms] [33m[rows:0][35m CREATE TABLE `registries` (`id` text,`registrant_id` text,`entity` text,`type` text,`created_at` datetime,`updated_at` datetime,PRIMARY KEY (`id`))[0m\n\r\n2027/01/02 11:13:21 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/connection/connection_helper.go:60 [35;1mrecord not found\n[0m[33m[0.215ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"7354615e-674e-5cd2-7073-8806f89efd8a\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 11:13:21 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/model/model_helper.go:75 [35;1mrecord not found\n[0m[33m[0.156ms] [34;1m[rows:0][0m SELECT * FROM `model_dbs` WHERE id = \"3c55b520-e15c-7640-a3a2-c71af072f211\" and connection_id = \"7354615e-674e-5cd2-7073-8806f89efd8a\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2027/01/02 11:13:21 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/category/category_helper.go:63 [35;1mrecord not found\n[0m[33m[0.124ms] [34;1m[rows:0][0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1\n\r\n2027/01/02 11:13:21 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:155 [33mSLOW SQL >= 200ms\n[0m[31;1m[210.709ms] [33m[rows:1][35m INSERT INTO `registries` (`id`,`registrant_id`,`entity`,`type`,`created_at`,`updated_at`) VALUES (\"de5898f7-9d8f-4e23-8672-3a2dea3b9f0b\",\"7354615e-674e-5cd2-7073-8806f89efd8a\",\"bc5f31b4-1692-435c-9d40-9b415c439577\",\"relationship\",\"2027-01-02 11:13:21.195\",\"2027-01-02 11:13:21.195\")[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestRelationshipClassificationIsCaseInsensitive/package_import"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "uuid": "4fb6d04d-81c4-47c5-8e8b-aae963716d66",
+  "name": "TestGetComponentMetadataWithoutRegistryTablesFallsBackSilently",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetComponentMetadataWithoutRegistryTablesFallsBackSilently",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798888296023,
+  "stop": 1798888296040,
+  "statusDetails": {
+    "message": "2027/01/02 11:11:36 [31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 [35;1mno such table: component_definition_dbs\n[0m[33m[3.011ms] [34;1m[rows:0][0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"Pod\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetComponentMetadataWithoutRegistryTablesFallsBackSilently"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

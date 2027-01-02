@@ -1,0 +1,46 @@
+{
+  "uuid": "4d5566cd-ee6e-415e-be6e-7456068bffce",
+  "name": "TestDeleteConnection_KubernetesKindContextLookupFails_LogsWarningAndDeletes",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_KubernetesKindContextLookupFails_LogsWarningAndDeletes",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798888314106,
+  "stop": 1798888314131,
+  "statusDetails": {
+    "message": "2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.135ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"9fee7670-cff3-46ba-85c9-8e39cc5a5373\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.174ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"non-existent-context-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.188ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"non-existent-context-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.118ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"nonexistentcontextid\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.133ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"nonexistentcontextid\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.105ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"9fee7670-cff3-46ba-85c9-8e39cc5a5373\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.108ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"9fee7670-cff3-46ba-85c9-8e39cc5a5373\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.095ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"9fee7670cff346ba85c98e39cc5a5373\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 11:11:54 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.105ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"9fee7670cff346ba85c98e39cc5a5373\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_KubernetesKindContextLookupFails_LogsWarningAndDeletes"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

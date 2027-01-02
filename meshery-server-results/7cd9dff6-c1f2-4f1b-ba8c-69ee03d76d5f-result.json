@@ -1,0 +1,46 @@
+{
+  "uuid": "7cd9dff6-c1f2-4f1b-ba8c-69ee03d76d5f",
+  "name": "TestConnectFailsWhenTheLinkedCredentialIsGone",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConnectFailsWhenTheLinkedCredentialIsGone",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798888236706,
+  "stop": 1798888236727,
+  "statusDetails": {
+    "message": "2027/01/02 11:10:36 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.156ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"29c85094-3960-4446-a466-6395089496e6\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 11:10:36 [31;1m/home/runner/work/meshery/meshery/server/models/default_local_provider.go:2120 [35;1mrecord not found\n[0m[33m[0.122ms] [34;1m[rows:0][0m SELECT * FROM `credentials` WHERE id = \"17e0caa3-d4f1-46b2-843f-987640bea44f\" AND deleted_at is NULL ORDER BY `credentials`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConnectFailsWhenTheLinkedCredentialIsGone"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
