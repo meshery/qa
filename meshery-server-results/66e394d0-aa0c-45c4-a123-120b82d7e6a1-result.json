@@ -1,0 +1,46 @@
+{
+  "uuid": "66e394d0-aa0c-45c4-a123-120b82d7e6a1",
+  "name": "TestExportModel_ByID",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestExportModel_ByID",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798900681776,
+  "stop": 1798900684627,
+  "statusDetails": {
+    "message": "2027/01/02 14:38:02 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[243.630ms] [33m[rows:0][35m CREATE TABLE `registries` (`id` text,`registrant_id` text,`entity` text,`type` text,`created_at` datetime,`updated_at` datetime,PRIMARY KEY (`id`))[0m\n\r\n2027/01/02 14:38:02 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[244.831ms] [33m[rows:0][35m CREATE TABLE `component_definition_dbs` (`id` text,`schema_version` text,`version` text,`display_name` text,`description` text,`format` text,`styles` blob,`capabilities` blob,`status` text,`metadata` blob,`configuration` blob,`component` blob,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`model_id` text,PRIMARY KEY (`id`),CONSTRAINT `fk_component_definition_dbs_model` FOREIGN KEY (`model_id`) REFERENCES `model_dbs`(`id`))[0m\n\r\n2027/01/02 14:38:03 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[338.094ms] [33m[rows:0][35m CREATE INDEX `idx_component_definition_dbs_model_id` ON `component_definition_dbs`(`model_id`)[0m\n\r\n2027/01/02 14:38:03 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[260.895ms] [33m[rows:0][35m CREATE TABLE `relationship_definition_dbs` (`id` text,`capabilities` blob,`evaluation_query` text,`kind` text,`metadata` blob,`model` blob,`model_id` text,`schema_version` text,`selectors` blob,`sub_type` text,`status` text,`type` text,`version` text,PRIMARY KEY (`id`))[0m\n\r\n2027/01/02 14:38:04 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[375.123ms] [33m[rows:0][35m CREATE TABLE `policy_definitions` (`id` text,`kind` text,`version` text,`modelID` text,`sub_type` text,`expression` blob,`created_at` datetime,`updated_at` datetime,PRIMARY KEY (`id`),CONSTRAINT `fk_policy_definitions_model` FOREIGN KEY (`modelID`) REFERENCES `model_dbs`(`id`))[0m\n\r\n2027/01/02 14:38:04 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/connection/connection_helper.go:60 [35;1mrecord not found\n[0m[33m[0.230ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 14:38:04 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/model/model_helper.go:75 [35;1mrecord not found\n[0m[33m[0.228ms] [34;1m[rows:0][0m SELECT * FROM `model_dbs` WHERE id = \"18fb6c6f-b19e-a379-357e-0a21d56ac829\" and connection_id = \"d00054ef-b87a-3cdc-315c-7110d050c573\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2027/01/02 14:38:04 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/category/category_helper.go:63 [35;1mrecord not found\n[0m[33m[0.078ms] [34;1m[rows:0][0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1\n\r\n2027/01/02 14:38:04 [32m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/category/category_helper.go:69 [33mSLOW SQL >= 200ms\n[0m[31;1m[287.705ms] [33m[rows:1][35m INSERT INTO `category_dbs` (`id`,`name`,`metadata`) VALUES (\"3514ec74-8381-c4eb-c822-89ad0ac66e39\",\"Orchestration\",NULL)[0m\n\r\n2027/01/02 14:38:04 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/connection/connection_helper.go:60 [35;1mrecord not found\n[0m[33m[0.240ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"ca16c757-aa12-32f2-efa9-3372ac43f021\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 14:38:04 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/model/model_helper.go:75 [35;1mrecord not found\n[0m[33m[0.179ms] [34;1m[rows:0][0m SELECT * FROM `model_dbs` WHERE id = \"fe742160-8bef-8665-7ffc-b50afc79cb74\" and connection_id = \"ca16c757-aa12-32f2-efa9-3372ac43f021\" ORDER BY `model_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestExportModel_ByID"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

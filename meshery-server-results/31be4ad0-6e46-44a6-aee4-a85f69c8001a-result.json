@@ -1,0 +1,46 @@
+{
+  "uuid": "31be4ad0-6e46-44a6-aee4-a85f69c8001a",
+  "name": "TestNestedRegistryLookupsReturn500OnReadFailure/models_by_name",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestNestedRegistryLookupsReturn500OnReadFailure/models_by_name",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798900805974,
+  "stop": 1798900805975,
+  "statusDetails": {
+    "message": "2027/01/02 14:40:05 [31;1m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/v1beta1/model_filter.go:161 [35;1msql: database is closed\n[0m[33m[0.040ms] [34;1m[rows:0][0m SELECT count(*) FROM `model_dbs` JOIN category_dbs ON model_dbs.category_id = category_dbs.id JOIN registries ON registries.entity = model_dbs.id JOIN connections ON connections.id = registries.registrant_id"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestNestedRegistryLookupsReturn500OnReadFailure/models_by_name"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
