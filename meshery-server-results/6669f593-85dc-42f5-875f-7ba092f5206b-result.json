@@ -1,0 +1,46 @@
+{
+  "uuid": "6669f593-85dc-42f5-875f-7ba092f5206b",
+  "name": "TestDeleteConnection_KubernetesKindMetadataOwnershipMismatchFallsBackToLinkedContext",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_KubernetesKindMetadataOwnershipMismatchFallsBackToLinkedContext",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798927412121,
+  "stop": 1798927412151,
+  "statusDetails": {
+    "message": "2027/01/02 22:03:32 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.122ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"0820fff8-6b10-4337-ad09-fce8186ecb68\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 22:03:32 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.135ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"3bf180c5-05a3-42c1-bb67-6677cfd226b3\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 22:03:32 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.115ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"0820fff8-6b10-4337-ad09-fce8186ecb68\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_KubernetesKindMetadataOwnershipMismatchFallsBackToLinkedContext"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
