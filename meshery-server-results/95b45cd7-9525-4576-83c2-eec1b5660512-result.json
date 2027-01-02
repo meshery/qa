@@ -1,0 +1,46 @@
+{
+  "uuid": "95b45cd7-9525-4576-83c2-eec1b5660512",
+  "name": "TestPatternResourcePersistenceLifecycle",
+  "fullName": "github.com/meshery/meshery/server/models::TestPatternResourcePersistenceLifecycle",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798879787280,
+  "stop": 1798879787375,
+  "statusDetails": {
+    "message": "2027/01/02 08:49:47 [31;1m/home/runner/work/meshery/meshery/server/models/pattern_resource_persister.go:63 [35;1mrecord not found\n[0m[33m[0.115ms] [34;1m[rows:0][0m SELECT * FROM `pattern_resources` WHERE deleted = false AND id = \"11d2600b-c8d4-4acc-b656-6c9944e2bb76\" ORDER BY `pattern_resources`.`id` LIMIT 1\n\r\n2027/01/02 08:49:47 [31;1m/home/runner/work/meshery/meshery/server/models/pattern_resource_persister.go:78 [35;1mrecord not found\n[0m[33m[0.160ms] [34;1m[rows:0][0m SELECT * FROM `pattern_resources` WHERE name = \"resource\" AND namespace = \"ns\" AND type = \"type\" AND oam_type = \"oam\" AND deleted = false ORDER BY `pattern_resources`.`id` LIMIT 1\n\r\n2027/01/02 08:49:47 [31;1m/home/runner/work/meshery/meshery/server/models/pattern_resource_persister.go:120 [35;1mno such table: pattern_resources\n[0m[33m[0.047ms] [34;1m[rows:0][0m SELECT count(*) FROM `pattern_resources` WHERE deleted = false"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPatternResourcePersistenceLifecycle"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
