@@ -1,0 +1,46 @@
+{
+  "uuid": "6eb99506-7848-4737-8687-db18ed96c872",
+  "name": "TestKubernetesPingHandler_LocalProviderContextErrors/missing_context_returns_404",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestKubernetesPingHandler_LocalProviderContextErrors/missing_context_returns_404",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798923663162,
+  "stop": 1798923663171,
+  "statusDetails": {
+    "message": "2027/01/02 21:01:03 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.210ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"73d64b01-b1ba-472d-900d-3d7a2cec7060\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 21:01:03 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.196ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"73d64b01-b1ba-472d-900d-3d7a2cec7060\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 21:01:03 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.182ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"73d64b01b1ba472d900d3d7a2cec7060\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 21:01:03 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.189ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"73d64b01b1ba472d900d3d7a2cec7060\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestKubernetesPingHandler_LocalProviderContextErrors/missing_context_returns_404"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
