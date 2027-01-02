@@ -1,0 +1,46 @@
+{
+  "uuid": "6b779f93-09f6-49d4-bb57-f5b9eb6eb61c",
+  "name": "TestPersistEventConcurrentCreatesOverAStaleBindingRecordOnce",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistEventConcurrentCreatesOverAStaleBindingRecordOnce",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798912484794,
+  "stop": 1798912484878,
+  "statusDetails": {
+    "message": "2027/01/02 17:54:44 [31;1m/home/runner/work/meshery/meshery/server/models/event_idempotency.go:49 [35;1mUNIQUE constraint failed: event_idempotency_bindings.owner, event_idempotency_bindings.idempotency_key\n[0m[33m[0.097ms] [34;1m[rows:0][0m INSERT INTO `event_idempotency_bindings` (`owner`,`idempotency_key`,`event_id`,`created_at`) VALUES (\"6a247233-99e2-4b83-a1c2-318ed8911dd4\",\"run-1\",\"7e0cba69-51e7-4d8e-90f0-22eaafe70ea6\",\"2027-01-02 17:54:44.876\")"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistEventConcurrentCreatesOverAStaleBindingRecordOnce"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
