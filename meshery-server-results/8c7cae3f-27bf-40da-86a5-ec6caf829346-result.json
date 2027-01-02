@@ -1,0 +1,46 @@
+{
+  "uuid": "8c7cae3f-27bf-40da-86a5-ec6caf829346",
+  "name": "TestGetPerformanceProfile_NotFound",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetPerformanceProfile_NotFound",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798917837947,
+  "stop": 1798917838034,
+  "statusDetails": {
+    "message": "2027/01/02 19:23:58 [31;1m/home/runner/work/meshery/meshery/server/models/performance_profile_persister.go:243 [35;1mrecord not found\n[0m[33m[0.156ms] [34;1m[rows:0][0m SELECT \n\t\t\tid, name, COALESCE(owner, \"00000000-0000-0000-0000-000000000000\") as owner, schedule, load_generators,\n\t\t\tendpoints, service_mesh, concurrent_request, qps, duration,\n\t\t\trequest_headers, request_cookies, request_body, content_type,\n\t\t\tmetadata, last_run, total_results, created_at, updated_at FROM `performance_profiles` WHERE id = \"7e5d5349-92a7-43ed-bc78-b9eeb4e6fea6\" ORDER BY `performance_profiles`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetPerformanceProfile_NotFound"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

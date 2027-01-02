@@ -1,0 +1,46 @@
+{
+  "uuid": "d065a9db-a7f2-4ba7-a8f6-98f9d561fb8b",
+  "name": "TestDeleteConnection_KubernetesKindWithoutMachineContext_SafelyEvicts",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_KubernetesKindWithoutMachineContext_SafelyEvicts",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798917841815,
+  "stop": 1798917841861,
+  "statusDetails": {
+    "message": "2027/01/02 19:24:01 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.133ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"5273b28c-6acb-4990-961a-ead7c27dfd2a\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 19:24:01 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.110ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"5273b28c-6acb-4990-961a-ead7c27dfd2a\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 19:24:01 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.133ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"5273b28c-6acb-4990-961a-ead7c27dfd2a\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 19:24:01 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.107ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"5273b28c6acb4990961aead7c27dfd2a\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 19:24:01 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1mrecord not found\n[0m[33m[0.110ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"5273b28c6acb4990961aead7c27dfd2a\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_KubernetesKindWithoutMachineContext_SafelyEvicts"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
