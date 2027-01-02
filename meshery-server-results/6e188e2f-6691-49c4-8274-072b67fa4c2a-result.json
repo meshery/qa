@@ -1,0 +1,46 @@
+{
+  "uuid": "6e188e2f-6691-49c4-8274-072b67fa4c2a",
+  "name": "TestExportModel_OCIReadError",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestExportModel_OCIReadError",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798906475809,
+  "stop": 1798906477614,
+  "statusDetails": {
+    "message": "2027/01/02 16:14:36 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[330.508ms] [33m[rows:0][35m CREATE TABLE `connection_definition_dbs` (`id` text,`name` text,`description` text,`url` text,`credential_id` text,`type` text,`sub_type` text,`kind` text,`model_reference` text,`connection_schema` text,`credential_schema` text,`metadata` text,`status` text,`owner` text,`created_at` datetime,`updated_at` datetime,`deleted_at` datetime,`styles` blob,`transition_map` blob,`organization_id` text,PRIMARY KEY (`id`))[0m\n\r\n2027/01/02 16:14:36 [32m/home/runner/go/pkg/mod/github.com/meshery/meshkit@v1.0.35-0.20261231025055-9cba46c61729/models/meshmodel/registry/registry.go:99 [33mSLOW SQL >= 200ms\n[0m[31;1m[279.197ms] [33m[rows:0][35m CREATE TABLE `policy_definitions` (`id` text,`kind` text,`version` text,`modelID` text,`sub_type` text,`expression` blob,`created_at` datetime,`updated_at` datetime,PRIMARY KEY (`id`),CONSTRAINT `fk_policy_definitions_model` FOREIGN KEY (`modelID`) REFERENCES `model_dbs`(`id`))[0m\n\r\n2027/01/02 16:14:36 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/connection/connection_helper.go:60 [35;1mrecord not found\n[0m[33m[0.233ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"52bbae5b-e398-cd82-efdc-f902ec64a344\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 16:14:37 [32m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/connection/connection_helper.go:68 [33mSLOW SQL >= 200ms\n[0m[31;1m[411.817ms] [33m[rows:1][35m INSERT INTO `connections` (`id`,`name`,`credential_id`,`type`,`sub_type`,`kind`,`metadata`,`status`,`user_id`,`created_at`,`updated_at`,`deleted_at`,`organization_id`) VALUES (\"52bbae5b-e398-cd82-efdc-f902ec64a344\",\"test-registrant\",NULL,\"platform\",\"orchestration\",\"oci-read-error-model\",\"null\",\"connected\",NULL,\"2027-01-02 16:14:36.6\",\"2027-01-02 16:14:36.6\",NULL,NULL)[0m\n\r\n2027/01/02 16:14:37 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/model/model_helper.go:75 [35;1mrecord not found\n[0m[33m[0.236ms] [34;1m[rows:0][0m SELECT * FROM `model_dbs` WHERE id = \"9b061e13-d7e9-8c13-c9c1-2f072c73fa25\" and connection_id = \"52bbae5b-e398-cd82-efdc-f902ec64a344\" ORDER BY `model_dbs`.`id` LIMIT 1\n\r\n2027/01/02 16:14:37 [31;1m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/category/category_helper.go:63 [35;1mrecord not found\n[0m[33m[0.074ms] [34;1m[rows:0][0m SELECT * FROM `category_dbs` WHERE id = \"3514ec74-8381-c4eb-c822-89ad0ac66e39\" ORDER BY `category_dbs`.`id` LIMIT 1\n\r\n2027/01/02 16:14:37 [32m/home/runner/go/pkg/mod/github.com/meshery/schemas@v1.3.184/models/v1beta1/model/model_helper.go:100 [33mSLOW SQL >= 200ms\n[0m[31;1m[281.353ms] [33m[rows:1][35m INSERT INTO `model_dbs` (`id`,`schema_version`,`version`,`name`,`display_name`,`description`,`status`,`category_id`,`connection_id`,`sub_category`,`metadata`,`model`,`created_at`,`updated_at`) VALUES (\"9b061e13-d7e9-8c13-c9c1-2f072c73fa25\",\"models.meshery.io/v1beta1\",\"v1.0.0\",\"oci-read-error-model\",\"Test Model\",\"\",\"enabled\",\"3514ec74-8381-c4eb-c822-89ad0ac66e39\",\"52bbae5b-e398-cd82-efdc-f902ec64a344\",\"\",\"{\"\"svgColor\"\":\"\"\"\",\"\"svgWhite\"\":\"\"\"\"}\",\"{\"\"version\"\":\"\"v1.0.0\"\"}\",\"2027-01-02 16:14:37.112\",\"2027-01-02 16:14:37.112\") ON CONFLICT DO NOTHING[0m"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestExportModel_OCIReadError"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

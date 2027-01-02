@@ -1,0 +1,46 @@
+{
+  "uuid": "26bf2f92-665a-43fe-b57d-333a6cd16b2e",
+  "name": "TestOpenEventCorrelationIndexAllowsOneOpenEventPerOwnerAndKey",
+  "fullName": "github.com/meshery/meshery/server/models::TestOpenEventCorrelationIndexAllowsOneOpenEventPerOwnerAndKey",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798906509018,
+  "stop": 1798906509043,
+  "statusDetails": {
+    "message": "2027/01/02 16:15:09 [31;1m/home/runner/work/meshery/meshery/server/models/events_persister_correlation_test.go:812 [35;1mUNIQUE constraint failed: events.owner, events.correlation_key\n[0m[33m[0.173ms] [34;1m[rows:0][0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"00000000-0000-0000-0000-000000000000\",\"update\",\"connection\",\"2027-01-02 16:15:09.042\",NULL,\"second open\",\"b66b1e2b-5317-4bbf-a410-6219a5c02ae7\",NULL,\"4c2b021b-808b-4bf4-a107-dd93b4ba5ba9\",\"error\",\"unread\",\"00000000-0000-0000-0000-000000000000\",\"2027-01-02 16:15:09.042\",\"ecc3647e-a74c-461e-8319-50fc2b3df378\",NULL,\"meshery-server/k8s-connection/f/unreachable\",NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL)"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestOpenEventCorrelationIndexAllowsOneOpenEventPerOwnerAndKey"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
