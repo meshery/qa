@@ -1,0 +1,46 @@
+{
+  "uuid": "c285c9b6-551c-41c8-9d7e-bf3035d2e446",
+  "name": "TestConnectFailureDoesNotExposeCredentialsInTheURL/grafana_unreachable",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestConnectFailureDoesNotExposeCredentialsInTheURL/grafana_unreachable",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798869404004,
+  "stop": 1798869404049,
+  "statusDetails": {
+    "message": "2027/01/02 05:56:44 [31;1m/home/runner/work/meshery/meshery/server/models/events_persister.go:141 [35;1mattempt to write a readonly database\n[0m[33m[0.361ms] [34;1m[rows:0][0m INSERT INTO `events` (`acted_upon`,`action`,`category`,`created_at`,`deleted_at`,`description`,`id`,`metadata`,`operation_id`,`severity`,`status`,`system_id`,`updated_at`,`owner`,`idempotency_key`,`correlation_key`,`occurrence_count`,`first_seen_at`,`last_seen_at`,`resolved_at`,`source`,`type`,`specversion`,`trace_id`,`parent_id`) VALUES (\"b772d97a-2277-4902-852e-5f8d0338f0ec\",\"update\",\"connection\",\"2027-01-02 05:56:44.001\",NULL,\"Failed to interact with the connection.\",\"ab69ab8f-6feb-488e-8dbb-24deec88c38f\",\"{\"\"error\"\":{\"\"Code\"\":\"\"meshery-server-1546\"\",\"\"Severity\"\":2,\"\"ShortDescription\"\":[\"\"Unable to read the stored connection to check it before connecting\"\"],\"\"LongDescription\"\":[\"\"Connection cced225a-c041-4237-ae50-e0d0299d11c6: credential with id b46e2d01-7f1f-4499-aec4-82dfeb1b0c49 not found\"\"],\"\"ProbableCause\"\":[\"\"The connection was not registered, was deleted, or its credential could not be read\"\"],\"\"SuggestedRemediation\"\":[\"\"Register the connection again, then connect it\"\"]}}\",\"472f1890-fc8e-41ba-8103-821b81c3dae0\",\"error\",\"unread\",\"347f714b-7279-473f-b46f-e7f9a4b6561c\",\"2027-01-02 05:56:44.003\",\"b772d97a-2277-4902-852e-5f8d0338f0ec\",NULL,NULL,NULL,NULL,NULL,NULL,\"meshery-server\",NULL,NULL,NULL,NULL)\n\r\n2027/01/02 05:56:44 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.134ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"b42844eb-a6af-40e9-8d4f-fe9f26964b72\" ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestConnectFailureDoesNotExposeCredentialsInTheURL/grafana_unreachable"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
