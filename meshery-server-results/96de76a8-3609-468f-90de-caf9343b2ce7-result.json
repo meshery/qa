@@ -1,0 +1,46 @@
+{
+  "uuid": "96de76a8-3609-468f-90de-caf9343b2ce7",
+  "name": "TestPersistStoreUpdateFreshness/newer_version_exceeds_uint64",
+  "fullName": "github.com/meshery/meshery/server/models::TestPersistStoreUpdateFreshness/newer_version_exceeds_uint64",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798889081067,
+  "stop": 1798889081096,
+  "statusDetails": {
+    "message": "2027/01/02 11:24:41 [31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 [35;1mno such table: component_definition_dbs\n[0m[33m[2.320ms] [34;1m[rows:0][0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1458: stored resourceVersion=\"18446744073709551615\" binaryData=\"\"\n\r\n2027/01/02 11:24:41 [31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 [35;1mno such table: component_definition_dbs\n[0m[33m[0.051ms] [34;1m[rows:0][0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1\n    meshsync_events_test.go:1463: stored resourceVersion=\"18446744073709551616\" binaryData=\"{\\\"blob\\\":\\\"AQI=\\\"}\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestPersistStoreUpdateFreshness/newer_version_exceeds_uint64"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
