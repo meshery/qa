@@ -1,0 +1,46 @@
+{
+  "uuid": "fc6e345a-6e4b-4439-b4b5-8af724639f17",
+  "name": "TestMeshsyncDeleteEventFreshness/delete_with_same_UID_and_uint64-overflow_RV_removes_object",
+  "fullName": "github.com/meshery/meshery/server/models::TestMeshsyncDeleteEventFreshness/delete_with_same_UID_and_uint64-overflow_RV_removes_object",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798897522679,
+  "stop": 1798897522706,
+  "statusDetails": {
+    "message": "2027/01/02 13:45:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 [35;1mno such table: component_definition_dbs\n[0m[33m[2.598ms] [34;1m[rows:0][0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"v1\" AND component->>'kind' = \"ConfigMap\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestMeshsyncDeleteEventFreshness/delete_with_same_UID_and_uint64-overflow_RV_removes_object"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
