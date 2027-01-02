@@ -1,0 +1,46 @@
+{
+  "uuid": "34593555-9bb1-485b-9444-e377eb06dae1",
+  "name": "TestDeletedConnectionHiddenFromOperationalLookupAndBackgroundSave",
+  "fullName": "github.com/meshery/meshery/server/models::TestDeletedConnectionHiddenFromOperationalLookupAndBackgroundSave",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798923114079,
+  "stop": 1798923114120,
+  "statusDetails": {
+    "message": "2027/01/02 20:51:54 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.113ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"cc3f7283-5cbf-4fe0-bae2-d9b1d0ae1fe3\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 20:51:54 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:785 [35;1mrecord not found\n[0m[33m[0.069ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"cc3f7283-5cbf-4fe0-bae2-d9b1d0ae1fe3\" AND deleted_at IS NULL ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 20:51:54 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:785 [35;1mrecord not found\n[0m[33m[0.085ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"cc3f7283-5cbf-4fe0-bae2-d9b1d0ae1fe3\" AND deleted_at IS NULL ORDER BY `connections`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeletedConnectionHiddenFromOperationalLookupAndBackgroundSave"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
