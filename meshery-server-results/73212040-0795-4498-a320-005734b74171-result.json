@@ -1,0 +1,46 @@
+{
+  "uuid": "73212040-0795-4498-a320-005734b74171",
+  "name": "TestListPersisters_PropagatesCountError/GetWorkspaceEnvironments",
+  "fullName": "github.com/meshery/meshery/server/models::TestListPersisters_PropagatesCountError/GetWorkspaceEnvironments",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798903362603,
+  "stop": 1798903362606,
+  "statusDetails": {
+    "message": "2027/01/02 15:22:42 [31;1m/home/runner/work/meshery/meshery/server/models/workspace_persister.go:460 [35;1mno such table: environments\n[0m[33m[0.071ms] [34;1m[rows:0][0m SELECT count(*) FROM environments AS e WHERE (EXISTS (SELECT 1 FROM workspaces_environments_mappings AS wem WHERE e.id = wem.environment_id AND wem.workspace_id = \"73c96458-f4fe-478a-a96e-e0be0fddb201\" AND wem.deleted_at IS NULL)) AND e.deleted_at IS NULL"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestListPersisters_PropagatesCountError/GetWorkspaceEnvironments"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
