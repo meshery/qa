@@ -1,0 +1,46 @@
+{
+  "uuid": "162581b7-23d1-4204-ac8d-1dc71f82f3dc",
+  "name": "TestSaveConnectionReadsTheStoredRowUnderTheWriteLock",
+  "fullName": "github.com/meshery/meshery/server/models::TestSaveConnectionReadsTheStoredRowUnderTheWriteLock",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798902698987,
+  "stop": 1798902699144,
+  "statusDetails": {
+    "message": "2027/01/02 15:11:39 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.219ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"dc82fbbb-7047-4b07-9b6d-82c4d902ffcc\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 15:11:39 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.168ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"b84a350c-20b5-4447-aabd-5e14077107fd\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 15:11:39 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister_existing_test.go:463 [35;1mdatabase is locked\n[0m[33m[52.565ms] [34;1m[rows:0][0m UPDATE `connections` SET `name`=\"concurrent\" WHERE id = \"b84a350c-20b5-4447-aabd-5e14077107fd\""
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestSaveConnectionReadsTheStoredRowUnderTheWriteLock"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

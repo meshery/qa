@@ -1,0 +1,46 @@
+{
+  "uuid": "4a4feed0-5e94-475c-b56e-676b697400fd",
+  "name": "TestListPersisters_PropagatesFindError/GetWorkspaceEnvironments/pagesize=all",
+  "fullName": "github.com/meshery/meshery/server/models::TestListPersisters_PropagatesFindError/GetWorkspaceEnvironments/pagesize=all",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798902712932,
+  "stop": 1798902713025,
+  "statusDetails": {
+    "message": "2027/01/02 15:11:53 [31;1m/home/runner/work/meshery/meshery/server/models/workspace_persister.go:466 [35;1msql: Scan error on column index 6, name \"metadata\": invalid character 'o' in literal null (expecting 'u')\n[0m[33m[0.299ms] [34;1m[rows:1][0m SELECT * FROM environments AS e WHERE (EXISTS (SELECT 1 FROM workspaces_environments_mappings AS wem WHERE e.id = wem.environment_id AND wem.workspace_id = \"6f608592-e885-440b-b7a7-8d8cff0b7072\" AND wem.deleted_at IS NULL)) AND e.deleted_at IS NULL ORDER BY updated_at desc"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestListPersisters_PropagatesFindError/GetWorkspaceEnvironments/pagesize=all"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

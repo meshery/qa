@@ -1,0 +1,46 @@
+{
+  "uuid": "09db39fd-8ec6-45ee-a393-fafdd45f9a1f",
+  "name": "TestGetComponentMetadataWithNilModel/RecordNotFound",
+  "fullName": "github.com/meshery/meshery/server/models::TestGetComponentMetadataWithNilModel/RecordNotFound",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798902741131,
+  "stop": 1798902741136,
+  "statusDetails": {
+    "message": "2027/01/02 15:12:21 [31;1m/home/runner/work/meshery/meshery/server/models/meshsync_events.go:820 [35;1mrecord not found\n[0m[33m[0.258ms] [34;1m[rows:0][0m SELECT * FROM `component_definition_dbs` WHERE component->>'version' = \"non/existent/v1\" AND component->>'kind' = \"NonExistentKind\" ORDER BY created_at DESC, id ASC,`component_definition_dbs`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestGetComponentMetadataWithNilModel/RecordNotFound"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
