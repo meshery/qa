@@ -1,0 +1,46 @@
+{
+  "uuid": "e8d5e0f4-2d4f-4716-b60f-895081e8b6bb",
+  "name": "TestKubernetesPingHandler_LocalProviderContextErrors/closed_database_returns_500",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestKubernetesPingHandler_LocalProviderContextErrors/closed_database_returns_500",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798913207753,
+  "stop": 1798913207759,
+  "statusDetails": {
+    "message": "2027/01/02 18:06:47 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1msql: database is closed\n[0m[33m[0.034ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"65de505f-1306-409d-b35d-bad5b92cd468\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 18:06:47 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1msql: database is closed\n[0m[33m[0.031ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"65de505f-1306-409d-b35d-bad5b92cd468\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 18:06:47 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1msql: database is closed\n[0m[33m[0.024ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"65de505f1306409db35dbad5b92cd468\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 18:06:47 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1msql: database is closed\n[0m[33m[0.030ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"65de505f1306409db35dbad5b92cd468\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestKubernetesPingHandler_LocalProviderContextErrors/closed_database_returns_500"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
