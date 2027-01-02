@@ -1,0 +1,46 @@
+{
+  "uuid": "fe43400e-2a35-465a-afa5-c0718b97b981",
+  "name": "TestListPersisters_PropagatesFindError/GetWorkspaceDesigns/pagesize=10",
+  "fullName": "github.com/meshery/meshery/server/models::TestListPersisters_PropagatesFindError/GetWorkspaceDesigns/pagesize=10",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798872154534,
+  "stop": 1798872154607,
+  "statusDetails": {
+    "message": "2027/01/02 06:42:34 [31;1m/home/runner/work/meshery/meshery/server/models/workspace_persister.go:647 [35;1msql: Scan error on column index 3, name \"location\": invalid character 'o' in literal null (expecting 'u')\n[0m[33m[0.366ms] [34;1m[rows:1][0m SELECT * FROM meshery_patterns AS d WHERE EXISTS (SELECT 1 FROM workspaces_designs_mappings AS wdm WHERE d.id = wdm.design_id AND wdm.workspace_id = \"52f92ee6-127f-4946-9226-92ebf3943110\" AND wdm.deleted_at IS NULL) ORDER BY updated_at desc LIMIT 10"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/models"
+    },
+    {
+      "name": "suite",
+      "value": "server/models"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestListPersisters_PropagatesFindError/GetWorkspaceDesigns/pagesize=10"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}

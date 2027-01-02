@@ -1,0 +1,46 @@
+{
+  "uuid": "06896373-5b05-40e1-8146-26e6ea2d46e5",
+  "name": "TestDeleteConnection_ProviderDeleteFails_AllowsRetry",
+  "fullName": "github.com/meshery/meshery/server/handlers::TestDeleteConnection_ProviderDeleteFails_AllowsRetry",
+  "status": "passed",
+  "stage": "finished",
+  "start": 1798872202728,
+  "stop": 1798872202768,
+  "statusDetails": {
+    "message": "2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[19.495ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"linked-to-saved-context-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1msql: database is closed\n[0m[33m[0.042ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"linked-to-saved-context-id\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1msql: database is closed\n[0m[33m[0.032ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"linkedtosavedcontextid\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:126 [35;1msql: database is closed\n[0m[33m[0.029ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE connection_id = \"linkedtosavedcontextid\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/connection_persister.go:302 [35;1mrecord not found\n[0m[33m[0.134ms] [34;1m[rows:0][0m SELECT * FROM `connections` WHERE id = \"0d7cf0b8-ed23-47a6-9f44-a3f71a649f84\" ORDER BY `connections`.`id` LIMIT 1\n\r\n2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.120ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"0d7cf0b8-ed23-47a6-9f44-a3f71a649f84\" ORDER BY `k8s_contexts`.`id` LIMIT 1\n\r\n2027/01/02 06:43:22 [31;1m/home/runner/work/meshery/meshery/server/models/meshery_k8scontext_persister.go:122 [35;1mrecord not found\n[0m[33m[0.086ms] [34;1m[rows:0][0m SELECT * FROM `k8s_contexts` WHERE id = \"0d7cf0b8-ed23-47a6-9f44-a3f71a649f84\" ORDER BY `k8s_contexts`.`id` LIMIT 1"
+  },
+  "labels": [
+    {
+      "name": "framework",
+      "value": "go-test"
+    },
+    {
+      "name": "language",
+      "value": "golang"
+    },
+    {
+      "name": "parentSuite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "suite",
+      "value": "server/handlers"
+    },
+    {
+      "name": "subSuite",
+      "value": "TestDeleteConnection_ProviderDeleteFails_AllowsRetry"
+    },
+    {
+      "name": "project",
+      "value": "Meshery"
+    },
+    {
+      "name": "type",
+      "value": "unit"
+    },
+    {
+      "name": "env",
+      "value": "ci"
+    }
+  ]
+}
